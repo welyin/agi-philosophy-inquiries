@@ -1,0 +1,20 @@
+{
+  "source": {
+    "paper": "S.-P. Wang et al., Nature Communications 16, 8730 (2025)",
+    "url": "https://doi.org/10.1038/s41467-025-63783-7",
+    "pdf": "https://www.nature.com/articles/s41467-025-63783-7.pdf",
+    "where": "Fig. 1 and effective Hamiltonian, Fig. 2b and caption, Fig. 3 and Discussion",
+    "half_minimum_separation_MHz": 59,
+    "port_loss_over_2pi_MHz": 2.6,
+    "internal_loss_over_2pi_MHz": 10.4,
+    "temperature_mK": 20,
+    "SHG_input_mean_photons": 0.25,
+    "SHG_signal_ratio_about": 0.1
+  },
+  "predecessor": "../1974/independent_check.py",
+  "mode_order": ["one high photon H", "two low photons A", "two low photons B"],
+  "stable_phase_test_rad": [0.0, 0.37, 1.31, 3.141592653589793],
+  "relative_route_phase_test_rad": [0.0, 1.0471975511965976, 1.5707963267948966, 3.141592653589793],
+  "coherence_tests": [1.0, 0.6, 0.0],
+  "error_example_only": {"per_pulse_area_error_rad": 0.005, "per_pulse_axis_error_rad": 0.01}
+}

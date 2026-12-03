@@ -1,0 +1,72 @@
+{
+  "terminal_units": {
+    "ordinary": {
+      "terminal_loss": "0",
+      "raw_double_return_per_two_ready_roots": {
+        "plus": "9/1024",
+        "minus": "9/4096"
+      },
+      "same_address_terminal_output": {
+        "0": 0,
+        "1": 1,
+        "2": 2
+      }
+    },
+    "cycled": {
+      "terminal_loss": "1",
+      "raw_double_return_per_two_ready_roots": {
+        "plus": "0",
+        "minus": "0"
+      },
+      "same_address_terminal_output": {
+        "0": 1,
+        "1": 2,
+        "2": 0
+      }
+    }
+  },
+  "mixed_words_blind_probe": {
+    "words": [
+      [
+        "plus",
+        "minus",
+        "plus",
+        "minus"
+      ],
+      [
+        "minus",
+        "plus",
+        "minus",
+        "plus"
+      ]
+    ],
+    "terminal_loss_each": "4/81",
+    "terminal_correct_work_and_partner_per_final_pair_conditional_prefix_ready": {
+      "plus": "77/9216",
+      "minus": "77/36864"
+    },
+    "forced_first_word_detection_vs_reverse": [
+      1,
+      0
+    ]
+  },
+  "resource_per_two_ready_trees": {
+    "each_reusable_chosen_standard": "3/64",
+    "terminal_named_equal_address": "1/64",
+    "terminal_any_known_equal_address": "3/64",
+    "both_reusable_standards_first_attempts": "9/4096",
+    "raw_first_attempt_both_standards_and_terminal_any_equal_address": "27/262144",
+    "expected_two_root_attempts_for_both_buffered_standards": "128/3"
+  },
+  "six_early_calls_20_restarts": {
+    "total_public_histories": 64,
+    "fresh_unbiased_source_min_weight": "1/729",
+    "one_uniformly_programmed_history": "1/64",
+    "single_fault_detection_with_fair_replacement": "359140315918566156112837840900203775/1329227995784915872903807060280344576",
+    "single_fault_detection_uniform_start_no_replacement": "5/16",
+    "at_least_one_opportunity_blind_worst": 0.0270802491888,
+    "at_least_one_opportunity_balanced_with_replacement": 0.270187144009,
+    "blind_worst_min_trials_for_95_percent_opportunity": 2183,
+    "without_replacement_min_trials_for_95_percent": 61
+  }
+}

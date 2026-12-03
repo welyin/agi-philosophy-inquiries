@@ -91,11 +91,94 @@ def compact(o):
     return o
 
 
+def integer_certificate():
+    """Outward tests of the slopes and equal-clock gap, using integer arithmetic."""
+    unit = 10**22
+    scale = 3200
+    def atan_inv(q):
+        return sum((Fraction((-1)**i, (2*i+1)*q**(2*i+1)) for i in range(30)), Fraction())
+    pi = 16*atan_inv(5)-4*atan_inv(239)
+    assert Fraction(16,61*5**61) + Fraction(4,61*239**61) < Fraction(1,unit**1)
+    pi_fix = (pi.numerator*unit)//pi.denominator
+    sin, cos = [], []
+    for j in range(N):
+        angle = 2*pi_fix*(j if j <= N//2 else j-N)//N
+        x,y,rx,ry = unit,0,unit,0
+        for n in range(1,61):
+            x,y = (-y*angle)//(unit*n),(x*angle)//(unit*n)
+            rx+=x
+            ry+=y
+        cos.append(rx)
+        sin.append(ry)
+    wave_x,wave_y = np.array(cos,dtype=object),np.array(sin,dtype=object)
+    def raw(mass, d, time):
+        x = np.zeros((2,2,N),dtype=object)
+        y = np.zeros_like(x)
+        if mass:
+            x[:,0,:]=unit
+        else:
+            x[:,:,:]=unit+wave_x
+            y[:,:,:]=wave_y
+        vx,vy=x.copy(),y.copy()
+        # scale multiplies H so all entries are Gaussian integers.
+        kinetic = scale*Fraction(65,32)
+        tag = kinetic*Fraction(7,20)
+        local = scale*mass*Fraction(3,20)
+        assert all(j.denominator==1 for j in (kinetic,tag,local,scale*mass))
+        def real_ht(a):
+            b=scale*(-a[::-1] + d*Z*a) + int(scale*mass)*SPIN_Z*a
+            b[:,:,0]+=int(local)*(Z*SPIN_Z*a)[:,:,0]
+            return b
+        def imag_ht(a):
+            s=a[:,::-1]
+            b=-int(kinetic)*(np.roll(s,-1,axis=2)-np.roll(s,1,axis=2))
+            b[:,:,0]-=int(tag)*(Z*s)[:,:,1]
+            b[:,:,1]+=int(tag)*(Z*s)[:,:,0]
+            return b
+        for n in reversed(range(1,ORDER+1)):
+            denom=time.denominator*n*scale
+            dx=real_ht(vy)+imag_ht(vx)
+            dy=-real_ht(vx)+imag_ht(vy)
+            vx,vy=x+time.numerator*dx//denom, y+time.numerator*dy//denom
+        return vx,vy
+    def cert(d,t):
+        xl,yl=raw(Fraction(3,10),d,t)
+        xh,yh=raw(Fraction(1,2),d,t)
+        xp,yp=raw(Fraction(0),d,t)
+        clock=Fraction(1,2)-Fraction(int(np.sum(xl*yh-yl*xh)),4*N*unit**2)
+        space=Fraction(int(np.sum((xp*xp+yp*yp)*(unit+wave_y))),16*N*unit**3)
+        return clock,space
+    end=Fraction(1,8)
+    low,high=Fraction("0.124995525"), Fraction("0.124995528")
+    diff=lambda a,b: tuple(x-y for x,y in zip(a,b))
+    mix=lambda a,b: tuple((3*x+y)/4 for x,y in zip(a,b))
+    s0,sm,sp=cert(0,end),cert(-1,end),cert(1,end)
+    dc,dx=diff(sp,sm)
+    err=Fraction(1,10**15)  # see proof: includes trigonometry, Horner and exact tail.
+    assert Fraction("-.000000596023") < dc-2*err < dc+2*err < Fraction("-.000000596020")
+    assert Fraction("-.000005441195") < dx-2*err < dx+2*err < Fraction("-.000005441192")
+    target=mix(sp,s0)
+    a=mix(cert(-1,low),cert(0,low))
+    b=mix(cert(-1,high),cert(0,high))
+    assert a[0]+2*err < target[0] < b[0]-2*err
+    # Every position probability obeys |p'| <= 2||H|| < 15.
+    pad=15*(high-low)+2*err
+    assert Fraction("-.00000370") < target[1]-a[1]-pad < target[1]-a[1]+pad < Fraction("-.00000359")
+    return {"single_probability_error_bound":float(err),
+            "per_unit_heat_clock_outer":[-0.000000596023,-0.000000596020],
+            "per_unit_heat_position_outer":[-0.000005441195,-0.000005441192],
+            "equal_clock_time_outer":[float(low),float(high)],
+            "equal_clock_position_outer":[-0.00000370,-0.00000359]}
+
+
 def run():
     old = runpy.run_path(str(HERE.parent/'1818'/'independent_check.py'))
     src_t = HERE.parents[1]/"archive_1234_1280"/"1278"/"check.py"
     previous = runpy.run_path(str(src_t))
     assert callable(previous["series"]) and previous["T"] == Fraction(1,8)
+    assert previous["EPS"] == Fraction(PARAM["clock_gain"])
+    assert previous["NU"] == Fraction(PARAM["bond_gain"])
+    assert previous["ELL"] == Fraction(PARAM["spacing"])
     old_source = old['run']()
     assert old_source['conditional_maps_checked_on_four_matrix_units'] == 24
     spec = prepare()
@@ -158,7 +241,8 @@ def run():
                             central_derivative=local_derivative,minimum_derivative_in_bracket=monotonic_lower,
                             delta_position=target[1]-matched[1],delta_clock=target[0]-matched[0]),
                         neutral_free_reference=free,
-                        hamiltonian_norm_bound=hcap, analytic_state_tail_at_time_0126=tail))
+                        hamiltonian_norm_bound=hcap, analytic_state_tail_at_time_0126=tail,
+                        integer_certificate=integer_certificate()))
 
 
 if __name__=="__main__":

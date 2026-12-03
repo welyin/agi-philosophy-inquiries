@@ -1,0 +1,137 @@
+{
+  "round": 2205,
+  "observable": "Inclusive analogue branching fraction (positron plus orbital electron capture). a is Tz=-1 to 0, b is Tz=0 to +1.",
+  "sources": {
+    "mirror_models": "https://arxiv.org/pdf/1401.2114",
+    "model_publication": "https://doi.org/10.1103/PhysRevLett.112.102502",
+    "prior_rates": "https://arxiv.org/pdf/1411.5987",
+    "Si_publication": "https://doi.org/10.1103/PhysRevC.100.015503",
+    "Si_author_tables": "https://www.osti.gov/servlets/purl/1614589",
+    "Ca_tables": "https://link.aps.org/accepted/10.1103/PhysRevC.92.015502",
+    "Ca_GANIL_abstract": "https://doi.org/10.1140/epja/i2015-15008-1",
+    "Alm_decay_experiment": "https://doi.org/10.1103/PhysRevC.85.055501",
+    "Si_Q_Penning_trap": "https://doi.org/10.1103/PhysRevC.79.032802",
+    "Si_half_life": "https://doi.org/10.1103/PhysRevC.82.035502"
+  },
+  "records": {
+    "A26": {
+      "chain": [
+        "26Si",
+        "26mAl (228.3 keV)",
+        "26Mg"
+      ],
+      "f_a": [
+        1028.03,
+        0.12
+      ],
+      "electron_capture_ratio_a": 0.00064,
+      "t_half_a_s": [
+        2.2453,
+        0.0007
+      ],
+      "ft_b_s": [
+        3037.38,
+        0.58
+      ],
+      "prior_WS_ratio": [
+        1.00389,
+        0.00026
+      ],
+      "prior_HF_ratio": [
+        1.00189,
+        0.00026
+      ],
+      "absolute_fraction": [
+        0.7569,
+        0.0014
+      ],
+      "printed_ft_a_s": 3051.5,
+      "printed_mirror_ratio": [
+        1.0046,
+        0.0019
+      ]
+    },
+    "A38": {
+      "chain": [
+        "38Ca",
+        "38mK (130 keV)",
+        "38Ar"
+      ],
+      "f_a": [
+        5328.88,
+        0.3
+      ],
+      "electron_capture_ratio_a": 0.00075,
+      "t_half_a_s": [
+        0.44377,
+        0.00035
+      ],
+      "ft_b_s": [
+        3051.45,
+        0.92
+      ],
+      "prior_WS_ratio": [
+        1.00196,
+        0.00039
+      ],
+      "prior_HF_ratio": [
+        0.99976,
+        0.00043
+      ],
+      "absolute_fraction": [
+        0.7728,
+        0.0016
+      ],
+      "printed_ft_a_s": 3062.3,
+      "printed_mirror_ratio": [
+        1.0036,
+        0.0022
+      ]
+    }
+  },
+  "count_receipt_2019": {
+    "source": "Bencomo Tables I-V and eqs (2)-(3); central values as printed, uncertainties for the final comparison are those of the authors, including correlated efficiencies. Relative GT populations normalized to the 1058-keV level, not independent absolute yields.",
+    "all_beta_counts": 527226000,
+    "background": 69820,
+    "gamma_events_in_beta_multiplier": 0.99883,
+    "parent_fraction": 0.5688,
+    "corrected_parent_beta_printed": 299496000,
+    "all_rate_classes_829_peak_pre_summing": 169168,
+    "annihilation_summing_factor": 1.031,
+    "brems_summing_factor": 1.002,
+    "corrected_829_coinc_printed": 174756,
+    "e_gamma_829": 0.002763,
+    "beta_eff_over_1058": 1.0029,
+    "ec_over_beta_1058": 0.00132,
+    "ec_over_beta_total": 0.00088,
+    "relative_GT_levels": [
+      1,
+      0.131,
+      0.0134,
+      0.0029,
+      0
+    ]
+  },
+  "GANIL_independent": {
+    "half_life_s": [
+      0.44363,
+      0.00035
+    ],
+    "branch_fraction": [
+      0.7714,
+      0.0035
+    ],
+    "source": "Blank et al. 2015 abstract; independent LISE3 sample. No assumption of independent errors between its two estimates."
+  },
+  "delayed_test": {
+    "time_from_parent_birth_s": 5,
+    "t_half_Alm_s": 6.34602,
+    "electron_capture_ratio_b": 0.00083,
+    "max_nonanalogue_Alm_90pct": 0.000015,
+    "scope": "Conditional stationary neutral-atom rates, retained isomer, stable calibrated detectors and direct-branch tag. Not the published cycle from end of implantation."
+  },
+  "alternative": {
+    "Si_a_amplitude_multiplier": 1.001
+  },
+  "precision_note": "Entries [central, marginal width]. Endpoint boxes conditional on all inputs lying in them; no assigned joint coverage. P_EC values fixed at printed tabulation; historical prediction uses no 2019 Fermi yield."
+}

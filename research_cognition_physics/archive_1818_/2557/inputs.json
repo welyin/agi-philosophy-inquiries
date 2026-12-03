@@ -1,0 +1,46 @@
+{
+  "round": 2557,
+  "sources": {
+    "journal": "https://doi.org/10.1038/s41586-025-09051-6",
+    "fulltext": "https://arxiv.org/html/2410.16558v1",
+    "digitization": "No image extraction. Figure 4 captions and Methods; no raw shots."
+  },
+  "experimental": {
+    "figure_4": {
+      "time_us": 0.4,
+      "r_b_over_a": 1.2,
+      "delta_over_omega": 2.3,
+      "entries": [
+        {
+          "geometry_d": 2,
+          "atoms": 31,
+          "peak": 1.4,
+          "quoted_error": 0.1,
+          "fit_points": 6,
+          "numerical_peak": 1
+        },
+        {
+          "geometry_d": 3,
+          "atoms": 39,
+          "peak": 1,
+          "quoted_error": 0.1,
+          "fit_points": 5,
+          "numerical_peak": 0.7
+        }
+      ]
+    },
+    "methods": {
+      "omega_over_2pi_MHz": 2.5,
+      "C6_over_2pi_MHz_um6": 862690,
+      "quoted_blockade_radius_um": 8.4,
+      "correct_r_readout": 0.95,
+      "correct_g_readout": 0.99
+    }
+  },
+  "design": {
+    "probe_ns": 5,
+    "delta0_over_omega": 1,
+    "dimensionless_cutoff": 12,
+    "assumptions": "Nominal atom spacing inferred from rounded 8.4 um and Rb/a. Ideal frozen Kagome, all pairs. Finite probe much shorter than implemented quench samples, not reported operation."
+  }
+}

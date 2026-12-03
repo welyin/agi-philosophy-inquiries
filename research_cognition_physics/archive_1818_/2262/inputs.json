@@ -1,0 +1,17 @@
+{
+  "upstream_material": "../2261/inputs.json",
+  "upstream_holdout": "../2261/results.json",
+  "flavour_pairs": [["L_e","e_R"],["L_mu","mu_R"],["L_tau","tau_R"]],
+  "slow_species": "e_R",
+  "fast_sphaleron_displacement": [9,0,0,1,1,1,0,0,0,0],
+  "disjoint_correlated_displacement": [0,6,3,0,0,0,1,1,1,0],
+  "competitor_epsilons": ["-1/10","0","1/10"],
+  "residual_projection_abs_error": ["1/500","1/500","1/500","1/100"],
+  "references": {
+    "ideal_equilibrium": "https://doi.org/10.1103/PhysRevD.42.3344",
+    "slow_charge": "https://arxiv.org/abs/1902.07220",
+    "interacting_plasma": "https://arxiv.org/abs/1501.03151",
+    "quantum_static_response": "https://doi.org/10.1143/JPSJ.12.570"
+  },
+  "scope": "Dimensionless tangent response about a centred fast-equilibrium state. Covariances refer to physical sample fluctuations only with a calibrated ensemble, normalization and time window. Finite competitors are response examples, not data from cosmology."
+}

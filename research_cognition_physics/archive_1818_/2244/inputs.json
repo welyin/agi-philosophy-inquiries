@@ -1,0 +1,135 @@
+{
+  "experiment": {
+    "reference": "https://arxiv.org/html/1803.02903v2",
+    "journal": "https://doi.org/10.1016/j.nima.2018.07.028",
+    "chip_pair": [
+      "T4Z1 (Si)",
+      "T4Z2 (Ge)"
+    ],
+    "source_locations": [
+      "SW",
+      "NW",
+      "NE"
+    ],
+    "bias_V": 4,
+    "pair_creation_eV": 3.82,
+    "table1_columns": [
+      "detector",
+      "min_chi2",
+      "df",
+      "printed_p"
+    ],
+    "table1": [
+      [
+        "T1Z4",
+        40.1,
+        42,
+        0.554
+      ],
+      [
+        "T2Z1",
+        50,
+        48,
+        0.394
+      ],
+      [
+        "T2Z2",
+        72.7,
+        48,
+        0.012
+      ],
+      [
+        "T2Z4",
+        75,
+        48,
+        0.008
+      ],
+      [
+        "T3Z3",
+        57.5,
+        48,
+        0.164
+      ],
+      [
+        "T4Z1",
+        53.3,
+        42,
+        0.113
+      ],
+      [
+        "T4Z3",
+        33.6,
+        37,
+        0.629
+      ],
+      [
+        "T5Z3",
+        81.6,
+        48,
+        0.002
+      ]
+    ],
+    "eta_NR_95_percent": [
+      94.5,
+      95.2,
+      96.1
+    ],
+    "mean_shared_356_peak_variation_lt_percent": 5,
+    "resonance_text_keV": 183,
+    "representative_mass_ratio": 28
+  },
+  "nuclear_data": {
+    "reference": "https://www.lnhb.fr/nuclides/Ba-133_tables.pdf",
+    "sections": "2.1, 2.2; section 5.2 lists actual photons (not photons plus conversion electrons), level scheme p8",
+    "rates_unit": "central and printed halfwidth per 100 total 133Ba disintegrations, integrated over all directions",
+    "EC_to_level3": [
+      14.46,
+      0.51
+    ],
+    "all_transitions_4_to_3": [
+      14.25,
+      0.46
+    ],
+    "gamma_4_to_3": [
+      2.14,
+      0.06
+    ],
+    "gamma_3_to_0": [
+      8.94,
+      0.06
+    ],
+    "gamma_keV": {
+      "4_to_3": [
+        53.1622,
+        0.0018
+      ],
+      "3_to_0": [
+        383.8485,
+        0.0012
+      ],
+      "4_to_1": [
+        356.0129,
+        0.0007
+      ],
+      "1_to_0": [
+        80.9979,
+        0.0011
+      ]
+    },
+    "level3_keV": 383.8491
+  },
+  "designed_holdout": {
+    "Ge_gate_keV": [
+      362,
+      367
+    ],
+    "Ge_example_keV": 365,
+    "mean_relative_target": 0.01,
+    "endpoint_example": {
+      "pairs": 1,
+      "assumed_min_weighting_loss": 0.05,
+      "mean_loss_upper": 0.005
+    }
+  },
+  "scope": "Only table 1 and cited published summaries are observed. The 53-keV external tag plus new Ge window and dual Si residuals are prospective. No event rows were extracted from plots."
+}

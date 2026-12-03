@@ -1,0 +1,24 @@
+{
+  "round": 2564,
+  "tracks": ["plus", "minus"],
+  "coordinates": [0, 1, 2, 0, 1, 2],
+  "occupations": [0, 1, 2],
+  "target": "111111",
+  "fixed_extreme_source": "002220",
+  "reversed_extreme_source": "220002",
+  "core_gates": [
+    {"name": "pair", "sites": [0, 1, 3, 4], "states": ["1111", "0220"]},
+    {"name": "plus", "sites": [0, 1, 2], "states": ["021", "102"]},
+    {"name": "minus", "sites": [3, 4, 5], "states": ["201", "120"]}
+  ],
+  "station_gates": [
+    {"name": "station0", "sites": [0, 3], "states": ["11", "02"]},
+    {"name": "station1", "sites": [1, 4], "states": ["11", "20"]}
+  ],
+  "deterministic_sequence": ["station0", "plus", "minus", "pair"],
+  "phase_control": "The calibrated single-site occupation-1 phase of round 2516.",
+  "readout": "A registered all-start terminal occupation measurement on the same six named bins, with no intermediate material measurement or adaptive reloading in the unitary maximum.",
+  "balanced_source": "At each distinct longitudinal position, a pair of qutrits with sum two. The coherent calibration example is (|02>+|11>+|20>)/sqrt(3); an external record may mark none, one position, or all alternatives.",
+  "resource": "The known six extreme-loaded bins are supplied at total bare energy 6 Delta, first moment 6 Delta a; apparatus, resonant phases, timing and any residual source records separately accounted.",
+  "history": [2397, 2490, 2516, 2517, 2519, 2520, 2562]
+}

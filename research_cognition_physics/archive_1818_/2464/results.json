@@ -1,0 +1,63 @@
+{
+  "eph_fW_per_K6": 67500.0,
+  "conditional_nominal_scales": [
+    {
+      "bath_K": 0.2,
+      "quoted_magnitude_K": 0.04,
+      "quoted_source_nW": 10.4,
+      "nominal_min_eph_contrast_fW": 8.57945088,
+      "scale_to_input_not_efficiency": 8.25e-07
+    },
+    {
+      "bath_K": 0.4,
+      "quoted_magnitude_K": 0.004,
+      "quoted_source_nW": 6.6,
+      "nominal_min_eph_contrast_fW": 17.009091238,
+      "scale_to_input_not_efficiency": 2.577e-06
+    }
+  ],
+  "example_with_same_mean_temperatures": {
+    "hot_K": 0.406,
+    "cold_mean_K": 0.402,
+    "rare_hot_fraction": 0.01,
+    "cold_temperature_rms_mK": 19.899748742,
+    "quiet_eph_difference_fW": 17.436419818,
+    "intermittent_eph_difference_fW": -2.892806385
+  },
+  "stable_temperature_certificates": [
+    {
+      "calibrated_max_K": 0.5,
+      "sufficient_cold_rms_mK": 16.394683264
+    },
+    {
+      "calibrated_max_K": 0.6,
+      "sufficient_cold_rms_mK": 11.385196711
+    }
+  ],
+  "same_total_different_recipient": [
+    {
+      "net_other_inputs_fW": [
+        7.0,
+        -10.0
+      ],
+      "arriving_from_two_branches_fW": [
+        18.835193615,
+        18.398773797
+      ],
+      "total_fW": 37.233967412,
+      "difference_fW": 0.436419818
+    },
+    {
+      "net_other_inputs_fW": [
+        7.5,
+        -10.5
+      ],
+      "arriving_from_two_branches_fW": [
+        18.335193615,
+        18.898773797
+      ],
+      "total_fW": 37.233967412,
+      "difference_fW": -0.563580182
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "source_sha256": "1d7baef0e229f99292a39713dee0e1983c3246d317e416307894bb9968db7568",
+  "number_of_heating_settings": 7,
+  "training_matlab_rows": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "heldout_matlab_rows": [
+    2,
+    4,
+    6
+  ],
+  "mode_curvature_moments": [
+    1.0,
+    0.193461954987,
+    0.061507244054,
+    0.024995577942
+  ],
+  "training_scale_tip_minus_clamp_K": 303.528898696413,
+  "quadratic_global_loss_scaled_coefficients": [
+    0.000452305757,
+    -0.000333620148,
+    0.000527252566
+  ],
+  "minimum_local_loss_window": 0.000365577429,
+  "heldout_loss_rms": 2.7039611e-05,
+  "heldout_noise_rmse_K": {
+    "spatial_inferred": 68.473058072638,
+    "uniform_material_loss": 54.775437726162,
+    "whole_rod_arithmetic_temperature": 117.55233856743,
+    "all_dissipation_at_clamp": 25.313642641049
+  },
+  "heldout_noise_mean_signed_prediction_minus_measured_K": 56.118906026274,
+  "heldout_rows": [
+    {
+      "row": 2,
+      "Ttip_K": 407.304053798225,
+      "Tavg_K": 353.652026899112,
+      "Tfluc_K": 316.077546221544,
+      "Tfluc_author_error_K": 48.841100882642,
+      "Tpred_K": 316.727822658258,
+      "loss_input_observed": 0.000387382865,
+      "loss_pred_from_training": 0.000401046873,
+      "prediction_if_training_loss_in_author_error_box_K": [
+        307.616006702196,
+        323.769227115049
+      ],
+      "gap_from_upper_noise_bar_to_cold_clamp_K": 0.0,
+      "distance_between_training_box_and_measured_noise_bar_K": 0.0
+    },
+    {
+      "row": 4,
+      "Ttip_K": 491.335111282831,
+      "Tavg_K": 395.667555641415,
+      "Tfluc_K": 256.643445512027,
+      "Tfluc_author_error_K": 34.719210768885,
+      "Tpred_K": 341.621588971137,
+      "loss_input_observed": 0.000469136804,
+      "loss_pred_from_training": 0.00045711097,
+      "prediction_if_training_loss_in_author_error_box_K": [
+        332.517514986623,
+        351.287009983939
+      ],
+      "gap_from_upper_noise_bar_to_cold_clamp_K": 3.637343719088,
+      "distance_between_training_box_and_measured_noise_bar_K": 41.154858705712
+    },
+    {
+      "row": 6,
+      "Ttip_K": 572.626100866564,
+      "Tavg_K": 436.313050433282,
+      "Tfluc_K": 292.382122163652,
+      "Tfluc_author_error_K": 39.71098843457,
+      "Tpred_K": 375.11042034665,
+      "loss_input_observed": 0.000545106521,
+      "loss_pred_from_training": 0.000588258531,
+      "prediction_if_training_loss_in_author_error_box_K": [
+        315.047781214948,
+        405.306003381743
+      ],
+      "gap_from_upper_noise_bar_to_cold_clamp_K": 0.0,
+      "distance_between_training_box_and_measured_noise_bar_K": 0.0
+    }
+  ],
+  "positive_equal_damping_alternatives": {
+    "defect_amplitude": 0.000453267433,
+    "split_K_at_hottest_heldout": 10.302151508207,
+    "same_global_damping_for_continuum": true
+  },
+  "temperature_profile_intercept_sensitivity": {
+    "two_Tavg_minus_Tmax_K": [
+      299.141068371341,
+      300.0,
+      300.0,
+      300.0,
+      300.0,
+      300.0,
+      300.0
+    ],
+    "predictions_if_profile_intercept_300_K_observations_unchanged": [
+      320.789988666034,
+      345.30243823911,
+      378.330941902605
+    ],
+    "rms_at_300_K": 71.343824118823
+  }
+}

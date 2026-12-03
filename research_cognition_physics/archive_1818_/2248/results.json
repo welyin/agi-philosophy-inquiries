@@ -1,0 +1,116 @@
+{
+  "three_bond_tests": {
+    "1.0": {
+      "fixed_R": {
+        "wrong_P_Q_R_all_ready": [
+          0.0625,
+          0.0625,
+          0.0
+        ],
+        "arrived_and_Bell": 0.91666666667
+      },
+      "perpendicular_to_R_in_plane": {
+        "wrong_P_Q_R_all_ready": [
+          0.0625,
+          0.0625,
+          0.25
+        ],
+        "arrived_and_Bell": 0.75
+      },
+      "normal_to_plane": {
+        "wrong_P_Q_R_all_ready": [
+          0.0625,
+          0.0625,
+          0.0625
+        ],
+        "arrived_and_Bell": 0.9375
+      }
+    },
+    "0.75": {
+      "fixed_R": {
+        "wrong_P_Q_R_all_ready": [
+          0.0625,
+          0.0625,
+          0.0
+        ],
+        "arrived_and_Bell": 0.66666666667
+      },
+      "perpendicular_to_R_in_plane": {
+        "wrong_P_Q_R_all_ready": [
+          0.0625,
+          0.0625,
+          0.25
+        ],
+        "arrived_and_Bell": 0.5
+      },
+      "normal_to_plane": {
+        "wrong_P_Q_R_all_ready": [
+          0.0625,
+          0.0625,
+          0.0625
+        ],
+        "arrived_and_Bell": 0.6875
+      }
+    },
+    "input_dependent_arrival": {
+      "arrival_for_Q_plus_minus": [
+        0.64145321399,
+        0.33227631861
+      ],
+      "balanced_arrival": 0.4868647663,
+      "wrong_P_Q_R": [
+        0.06041387611,
+        0.14557876985,
+        0.20713165391
+      ],
+      "arrived_and_Bell": 0.24165550444
+    }
+  },
+  "direction_and_work": {
+    "1": {
+      "Q_plus_after_directed_P": 0.4885390494,
+      "bare_energy_before_over_J": 0.75,
+      "bare_energy_after_over_J": 0.5114609506,
+      "mean_pulse_work_to_spins_over_J": -0.2385390494,
+      "wrong_P_Q_R": [
+        0.0625,
+        0.0,
+        0.0625
+      ]
+    },
+    "-1": {
+      "Q_plus_after_directed_P": 0.0739609506,
+      "bare_energy_before_over_J": 0.75,
+      "bare_energy_after_over_J": 0.9260390494,
+      "mean_pulse_work_to_spins_over_J": 0.1760390494,
+      "wrong_P_Q_R": [
+        0.0625,
+        0.0,
+        0.0625
+      ]
+    },
+    "unread_sign_each_once_fresh_twice_locked_twice_anticorrelated_twice_Bell": [
+      0.91666666667,
+      0.84722222222,
+      0.69444444444,
+      1.0
+    ],
+    "partially_dephased_lossy": {
+      "arrival": 0.75,
+      "wrong_P_all_ready": 0.046875,
+      "directed_Q_plus_given_arrival": 0.40562342964,
+      "recovered_Re_Im_z": [
+        0.83333333333,
+        -0.33166247904
+      ],
+      "corrected_joint_Bell": 0.71134060118
+    }
+  },
+  "zero_count_design": {
+    "trials_each": 600,
+    "family_coverage_at_least": 0.95,
+    "each_wrong_upper": 0.00612927133,
+    "untrained_R_wrong_upper": 0.02451708532,
+    "arrived_and_Bell_shortfall_from_s_upper": 0.02451708532
+  }
+}

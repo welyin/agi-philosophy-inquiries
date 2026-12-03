@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "authors": ["M. Oldham", "F. J. Lowes", "R. J. Edge"],
+    "title": "A decametric scale investigation of the gravitational constant",
+    "journal": "Geophysical Journal International 113 (1993) 83–94",
+    "doi": "10.1111/j.1365-246X.1993.tb02530.x",
+    "full_text": "https://academic.oup.com/gji/article-pdf/113/1/83/2183401/113-1-83.pdf",
+    "observations": "Llyn Stwlan, Ffestiniog, both instruments at the upper reservoir; 8 weeks",
+    "same_basin_levels": "Only levels before and after the pumping/generating change were used; days, clock times and individual jump data are not in these tables."
+  },
+  "slope_increment_unit": 0.0001,
+  "table4_origin_fixed": {
+    "fields": ["count", "(slope-1) in 1e-4", "formal standard error in 1e-4"],
+    "upper_fill": [56, -16, 9],
+    "upper_empty": [61, -11, 8],
+    "lower_fill": [58, 118, 35],
+    "lower_empty": [61, -12, 36],
+    "difference_fill": [54, 5, 8],
+    "difference_empty": [59, -10, 5]
+  },
+  "table3_free_intercept_upper_fill": {
+    "count": 56, "intercept_microgal": 2.0, "formal_error_microgal": 0.8,
+    "slope_increment": -96, "formal_error_increment": 33
+  },
+  "table5": {
+    "columns": ["upper", "lower", "upper_minus_lower"],
+    "effective_distances_m": [26, 94, 36], "approx_integration_uncertainty_m": 3,
+    "typical_signed_signal_microgal": [240, -50, 290],
+    "geometric_model_error_percent": [0.16, 0.44, 0.18],
+    "calibration_error_percent": [0.12, 0.12, 0.10],
+    "combined_observational_slopes_percent": [-0.13, 0.46, -0.03],
+    "formal_standard_errors_percent": [0.06, 0.26, 0.05],
+    "published_total_errors_percent": [0.22, 0.53, 0.22]
+  },
+  "section7": {
+    "residual_cross_station_correlation_fills": 0.5,
+    "residual_cross_station_correlation_empties": 0.7,
+    "discarded_abnormal_jumps": 9,
+    "typical_differenced_rms_microgal_fills_empties": [1.7, 1.3]
+  },
+  "section3_1_lower_reservoir_correction": {
+    "magnitude_microgal_for_full_rise_at_upper_lower": [1.00, 1.12],
+    "uncertainty_each_microgal": 0.06, "full_rise_m": 22.86
+  }
+}

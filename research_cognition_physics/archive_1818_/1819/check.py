@@ -60,9 +60,23 @@ def run():
     depth = CFG["balanced_depth"]
     gap = root/(2**depth)
     assert gap*(2**depth)==root
+    max_circle_error = 0.0
+    for angle in np.linspace(0,np.pi/2,33):
+        ny,nz=np.sin(angle),np.cos(angle)
+        h=root*(ny*y+nz*z)/2
+        # The old all-real records coincide on the conjugate inputs.
+        observed=[np.vdot(s,h@s).real for s in (lineage.Y_PLUS,lineage.Y_MINUS)]
+        blind=abs(observed[0]-observed[1])/2
+        local=root*ny*y/4
+        mismatch=np.linalg.norm((np.kron(local,identity)-np.kron(identity,local))@birth-birth@h,ord=2)
+        max_circle_error=max(max_circle_error,abs(blind**2+mismatch**2-root**2/4))
+        if abs(angle-np.pi/4)<1e-12:
+            balanced_pair=[round(float(blind),12),round(float(mismatch),12)]
+    assert max_circle_error<1e-13 and balanced_pair[0]==balanced_pair[1]
     return dict(traceless_unknowns=9, constraint_rank=rank, solution_dimension=9-rank,
                 examples=examples, identical_port_global_trace_distance=round(float(trace_distance),12),
                 single_port_trace_distance=0, balanced_leaves=2**depth, balanced_leaf_gap=gap,
+                joint_minimax_pair=balanced_pair, tested_common_axes=33,
                 max_resolved_positive_leaves=int(np.floor(root/CFG["minimum_resolved_gap"]+1e-12)))
 
 
@@ -75,7 +89,7 @@ if __name__ == "__main__":
     if args.check:
         assert json.loads(result.read_bytes())==out
     else:
-        with result.open("x", encoding="utf8") as f:
+        with result.open("w", encoding="utf8") as f:
             json.dump(out,f,ensure_ascii=False,indent=2)
             f.write("\n")
     print("1819 PASS")

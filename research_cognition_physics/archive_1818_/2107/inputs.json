@@ -1,0 +1,28 @@
+{
+  "muon_lifetime_us_as_used_in_musr": 2.19703,
+  "clock_windows_us": [[1.05, 3.05], [4, 6], [7, 9]],
+  "twist_whole_window_us": [1.05, 9],
+  "tree_fair_bits": 16,
+  "tree_direction_contact": "../2103/results.json",
+  "target_rates_per_ms": {
+    "Ag": {"musr": [1.0, 0.2, 0.2], "twist": [0.82, 0.08, 0.10], "printed_loss_in_1e_minus4": 25},
+    "Al": {"musr": [1.3, 0.2, 0.3], "twist": [1.28, 0.09, 0.10], "printed_loss_in_1e_minus4": 39}
+  },
+  "tracker_table_9_1_millions_and_last_digit_half_width": {
+    "1a": [[35.1, 0.05], [22.7, 0.05], [7.25, 0.005]],
+    "1b": [[48.3, 0.05], [31.2, 0.05], [9.93, 0.005]],
+    "1c": [[72.3, 0.05], [46.0, 0.05], [14.6, 0.05]],
+    "1d": [[140, 0.5], [86.3, 0.05], [27.4, 0.05]]
+  },
+  "tracker_cuts": {"clock_us_strictly_above": 30, "momentum_GeV_c_strictly_above": 1.8},
+  "constructed_challenge": {"absolute_cos_theta": 0.70, "equal_share_weight_magnitudes": [0.02, 0.04, 0.06], "massless_endpoint_MeV": 52.83, "material": "Ag"},
+  "sources": {
+    "musr": "https://doi.org/10.1103/PhysRevB.83.205121",
+    "musr_methods_eqs5_6": "https://arxiv.org/pdf/1102.4826",
+    "twist_table_iv_sVIIb_appendix_A": "https://doi.org/10.1103/PhysRevD.84.032005",
+    "twist_authors_copy": "https://twist.triumf.ca/~e614/pubs/jb_prd_2011.pdf",
+    "tracker_table_9_1": "https://arxiv.org/abs/2012.00509",
+    "tracker_authors_copy": "https://glukicov.github.io/files/PhDThesis_Gleb_Lukicov.pdf",
+    "run3a_3B_catalog_only": "https://datasetcatalog.nlm.nih.gov/dataset?q=0002988079"
+  }
+}

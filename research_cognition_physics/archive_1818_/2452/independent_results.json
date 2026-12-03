@@ -1,0 +1,83 @@
+{
+  "parameters": {
+    "C": 1.0,
+    "K": 1.0,
+    "M": 1.0,
+    "T0": 1.0,
+    "lam": 2.0,
+    "G": 0.1,
+    "damping": 0.1,
+    "Cb": 10.0,
+    "absorbed": 0.05
+  },
+  "branch": "one absorbed photon of known energy",
+  "tolerance": "RK4 1024/2048 steps per time and conservation errors <1e-11",
+  "models": [
+    {
+      "interpatch_g": 0.0,
+      "at_1_75": {
+        "x": 0.0313172512,
+        "T": 0.9858252732,
+        "Tb": 1.0000684386,
+        "D_plus": 0.0394245415,
+        "g_from_one_read": -0.0,
+        "S_two_minus_lumped": -0.0008002965
+      },
+      "windows": [
+        {
+          "t": [
+            0,
+            0.5
+          ],
+          "Q_total": 0.0020414165,
+          "Q1_if_patch1": 0.0022308537,
+          "Q1_if_patch2": -0.0001894372,
+          "covariance_contrast_per_pabs_pdark": -0.002420291
+        },
+        {
+          "t": [
+            1,
+            1.75
+          ],
+          "Q_total": -0.0016027747,
+          "Q1_if_patch1": 0.000724206,
+          "Q1_if_patch2": -0.0023269807,
+          "covariance_contrast_per_pabs_pdark": -0.0030511867
+        }
+      ]
+    },
+    {
+      "interpatch_g": 0.2,
+      "at_1_75": {
+        "x": 0.0313172512,
+        "T": 0.9858252732,
+        "Tb": 1.0000684386,
+        "D_plus": 0.0097219722,
+        "g_from_one_read": 0.2,
+        "S_two_minus_lumped": -4.86295e-05
+      },
+      "windows": [
+        {
+          "t": [
+            0,
+            0.5
+          ],
+          "Q_total": 0.0020414165,
+          "Q1_if_patch1": 0.0020204948,
+          "Q1_if_patch2": 2.09217e-05,
+          "covariance_contrast_per_pabs_pdark": -0.0019995732
+        },
+        {
+          "t": [
+            1,
+            1.75
+          ],
+          "Q_total": -0.0016027747,
+          "Q1_if_patch1": -0.0002838954,
+          "Q1_if_patch2": -0.0013188793,
+          "covariance_contrast_per_pabs_pdark": -0.0010349839
+        }
+      ]
+    }
+  ]
+}

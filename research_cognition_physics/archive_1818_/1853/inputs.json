@@ -1,0 +1,19 @@
+{
+  "old_source": "../1836/check.py",
+  "old_converter": "../1838/check.py",
+  "old_insertions": "../1835/check.py",
+  "mechanical_model": "The radar frame and the periodic KG material share the same static principal-axis length change. Set and settle before preparing each run. x changes by 1+q, y and z are fixed; the periods in the old box are 2 pi. Vacuum-subtract in each geometry, label momentum by the same integer.",
+  "length_strain_tests": [0.0, 0.05, 0.1],
+  "holdout": {
+    "length_strain": 0.1,
+    "length_strain_absolute_error": 0.002,
+    "relative_beta_error": 0.002,
+    "spectral_error_per_line_KG_units": 0.005,
+    "one_tagged_transition_probability_absolute_error": 0.001,
+    "per_four_rate_family_failure_probability": 0.05
+  },
+  "baseline": "hbar=kB=1; one frequency/energy unit within the 1838 KG box; original 1835 clock is expressed in calibrated contact coupling units. Match original boundary gap 2e and original source kappa to the KG pair at unstrained length. Derive the temperature from the old 2/5 microscopic population ratio; do not recalibrate it using a stretched direction.",
+  "tagged_input": "Use the four-leg direction perpendicular to the actual common spectator pair. The two normalized bright/dark images of that same direction in six legs are independent observable/preparable tags if licensed. Use the original duration pi/(2 sqrt(2) g), not the outgoing resonant converter duration pi/(2 g_KG).",
+  "conditional_repair": "Assign both true mode gaps to the old two source eigenvectors and the images of the old seven-state raising operators. For the primary example put both untouched six-leg shape energies at the unstrained gap, and for the competitor put them at the stretched x gap. Sectorwise Gibbs initialization, energy-conditioned preparation of the source, an authenticated same-temperature source and dark-state preparation/thermalization are distinct requirements.",
+  "work_access": "In a separate explicitly driven alternative a returnable work register receives the energy difference of an accepted transfer. A branch-resolving energy entry remains correlated; recording it alone does not guarantee coherent conversion on an arbitrary input."
+}

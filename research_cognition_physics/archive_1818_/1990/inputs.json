@@ -1,0 +1,21 @@
+{
+  "source_1987": "../1987/inputs.json",
+  "pulse_theta_in_pi": [1, 3],
+  "charged_return_wait": "H_anchor=+gX; theta=pi/3; clock pads any branch-dependent schedule",
+  "neutral_reader_click_if_one": [3, 4],
+  "finite_examples_n_m": [[2,1],[32,12],[32,16],[32,20],[128,83],[512,358],[512,384]],
+  "deadline_example": {
+    "independent_bidirectional_lanes": 2,
+    "serial_resource_passes_per_lane": 32,
+    "fixed_output_gates_per_accepted_lane": 16,
+    "dual_rail_trials_per_public_bit": 5,
+    "source_pages": 2,
+    "classical_bits_per_remote_cnot": 2,
+    "input_start": "All supplies, local workspaces and round-trip lanes independently ready; no accepted business input before source screening",
+    "geometry": "The shared source operation is on Alice's side. One neutral right carrier crosses to Alice and returns for each raw resource shot. Independent traffic audit uses occupation only, with internal code degenerate."
+  },
+  "sources": {
+    "concentration": "https://doi.org/10.1103/PhysRevA.53.2046",
+    "remote_cnot": "https://doi.org/10.1103/PhysRevA.62.052317"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "sources": {
+    "Hankin": "https://doi.org/10.1103/PhysRevA.100.033419",
+    "full": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9706596/",
+    "Brewer": "https://doi.org/10.1103/PhysRevLett.123.033201",
+    "Clements_chapter6": "https://www.nist.gov/system/files/documents/2023/05/09/Clements_2022.pdf",
+    "ZDT_36h": "https://tf.nist.gov/general/pdf/3146.pdf"
+  },
+  "Ca_Al": {
+    "checked_barriers_K": [
+      0.2,
+      6
+    ],
+    "full_pressure_nPa": 51.9,
+    "stat_nPa": 0.8,
+    "approx_pressure_nPa": 38.9,
+    "approx_stat_nPa": 0.6,
+    "chi2_reduced": [
+      2.4,
+      10,
+      31
+    ],
+    "fluorescence_counts_800us": [
+      60,
+      35
+    ]
+  },
+  "Mg_Al": {
+    "probe_seconds": 0.15,
+    "pressure_H2_nPa": 38,
+    "pressure_error_nPa": 19,
+    "bg_K": 294.15,
+    "bg_unc_K": 2.7,
+    "monitor_hours": 12,
+    "fit_stat_fraction": 0.06,
+    "relative_pressure_uncertainty_percent_components": [
+      6,
+      50,
+      10,
+      1,
+      2.1,
+      0.7
+    ],
+    "Table_I_in_1e_minus19": {
+      "TD_no_suppression": [
+        -2200,
+        1100
+      ],
+      "TD_suppressed": [
+        -0.6,
+        -0.3,
+        0.6
+      ],
+      "phase_widths": [
+        42,
+        2.3
+      ],
+      "total_suppressed": [
+        -0.6,
+        2.4
+      ]
+    },
+    "table_III_note": "Published pure-gas hypotheses with common reorder record; tabulated finite-pressure shifts are nominal coefficients in the separate additive model, not measured derivatives.",
+    "table_III_columns": [
+      "pure pressure nPa",
+      "pressure uncertainty nPa",
+      "magnitude of weighted TD center in 1e-19",
+      "phase uncertainty in 1e-19"
+    ],
+    "pure": {
+      "H2": [
+        38,
+        19,
+        0.6,
+        2.3
+      ],
+      "He": [
+        88,
+        45,
+        0.4,
+        1.1
+      ],
+      "CH4": [
+        36,
+        18,
+        0.8,
+        3
+      ],
+      "CO": [
+        45,
+        23,
+        0.8,
+        3
+      ],
+      "N2": [
+        48,
+        25,
+        0.8,
+        2.8
+      ],
+      "O2": [
+        52,
+        27,
+        0.8,
+        2.8
+      ],
+      "CO2": [
+        44,
+        23,
+        0.8,
+        3.8
+      ]
+    }
+  },
+  "comparison": {
+    "chosen_total_pressure_nPa": 55,
+    "chosen_weighted_TD_magnitude": 0.7,
+    "nominal_models": {
+      "no_hydrogen": {
+        "He": "1/4",
+        "CO2": "3/4"
+      },
+      "with_hydrogen": {
+        "H2": "3/16",
+        "He": "5/32",
+        "O2": "21/32"
+      }
+    }
+  },
+  "Clements": {
+    "scope": "Separate later spectroscopy runs, nominal observed elapsed times, not equal excited-state exposures",
+    "correlation_approx_wait_h": {
+      "Mg_Al": 0.5,
+      "Ca_Al": 24
+    },
+    "ZDT_Ca_Al": {
+      "wall_time_h": 36,
+      "reported_hydrides": 2,
+      "reported_duty_fraction": 0.68,
+      "reported_uptime_fraction": 0.888
+    }
+  }
+}

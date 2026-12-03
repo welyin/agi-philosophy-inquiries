@@ -1,0 +1,13 @@
+{
+  "model": "Two finite equally spaced ladders, independent truncated positive-temperature Gibbs inputs. One energy unit Delta.",
+  "work_top": 20,
+  "radiation_top": 32,
+  "gibbs_ratio_work": [4,5],
+  "gibbs_ratio_radiation": [4,5],
+  "matter_levels": {"A_parent": 10, "A_daughter": 4, "B_parent": 15, "B_daughter": 7},
+  "routes": {"0": ["emit_at_A","pay_daughter"], "1": ["pay_parent","emit_at_B"]},
+  "operation_contract": "Real reciprocal equal-energy pair permutations on matching levels with common known phase; no feedback from past counters. A parent and one B daughter receipt per transaction. Final and scheduled intermediate mode counts are irreversible records.",
+  "audit_segments_four": [[4], [2,2], [1,1,1,1]],
+  "intermediate_binary_read_error": [1,10],
+  "source_gate": "../2221/proof.md"
+}

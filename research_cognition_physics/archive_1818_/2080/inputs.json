@@ -1,0 +1,46 @@
+{
+  "previous_stop_spectrum": "../2077/results.json",
+  "units": "energies and p*c in g, spring extension in L, k in g/L^2",
+  "order": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "empty_cart_terms": [
+    100,
+    0.06,
+    -0.02,
+    0.1
+  ],
+  "added_terms": [
+    2,
+    0.01,
+    -0.02
+  ],
+  "load_seat_stiffness": 1,
+  "load_seat_strokes": [
+    0.2,
+    0.2
+  ],
+  "initial_longitudinal_pc_example": 3,
+  "kick_pc": [
+    20,
+    30
+  ],
+  "kick_pc_absolute_error": 0.00001,
+  "recoil_energy_absolute_error": 0.00001,
+  "mixed_binding_spectroscopy_absolute_error": 0.003,
+  "mixed_load_correction_absolute_error": 0.002,
+  "unresolved_boundary_and_transverse_mixed_error": 0.005,
+  "dispersion_correction_amplitude": 0.02,
+  "SI_example": {
+    "gap_eV": 1,
+    "cart_kg": 1e-12,
+    "speed_m_per_s": 10,
+    "c_m_per_s": 299792458,
+    "J_per_eV": 1.602176634e-19,
+    "h_J_s": 6.62607015e-34
+  },
+  "scope": "Forward values only. Three loaded settings and four empty ones supply first-kick calibration; loaded 11 second-kick signed recoil is blind. No actual cart data or quoted instrument resolution."
+}

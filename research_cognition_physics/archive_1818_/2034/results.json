@@ -1,0 +1,64 @@
+{
+  "Rogers_2024": {
+    "relative_responsivities_NIST_over_PTB": [
+      1.0009456904,
+      1.0059467496,
+      1.0056626668,
+      1.0070732684
+    ],
+    "two_low_levels_geometric_scale": 1.0034431044,
+    "upper_two_levels": [
+      {
+        "nominal_kW": 1.5,
+        "prediction_uV_per_W": 744.2537505078,
+        "observed_uV_per_W": 745.9,
+        "relative_residual_pct_obs_over_pred": 0.2211946518
+      },
+      {
+        "nominal_kW": 2.0,
+        "prediction_uV_per_W": 751.879918101,
+        "observed_uV_per_W": 754.6,
+        "relative_residual_pct_obs_over_pred": 0.3617707873
+      }
+    ],
+    "endpoint_double_ratio": 1.0061217887,
+    "endpoint_double_ratio_box": [
+      0.9679460677,
+      1.0458435208
+    ],
+    "constant_ratio_intersection_box": [
+      0.9885902769,
+      1.0213278506
+    ],
+    "nominal_power_exponent_sharp_box": [
+      -0.0235007148,
+      0.0323335058
+    ]
+  },
+  "separate_tree_source_prediction": {
+    "early": {
+      "page_contrast": "1/2",
+      "same_trial_covariance": "1/4",
+      "replacement_covariance": "0",
+      "time_reversed_contrast": "-1/2"
+    },
+    "late": {
+      "page_contrast": "-1/2",
+      "same_trial_covariance": "1/4",
+      "replacement_covariance": "0",
+      "time_reversed_contrast": "1/2"
+    },
+    "sum": {
+      "page_contrast": "0",
+      "same_trial_covariance": "1/2",
+      "replacement_covariance": "0",
+      "time_reversed_contrast": "0"
+    },
+    "difference": {
+      "page_contrast": "1",
+      "same_trial_covariance": "0",
+      "replacement_covariance": "0",
+      "time_reversed_contrast": "-1"
+    }
+  }
+}

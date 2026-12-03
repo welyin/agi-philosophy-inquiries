@@ -1,0 +1,29 @@
+{
+  "round": 2584,
+  "paper": {
+    "doi": "https://doi.org/10.1038/s41586-026-10720-3",
+    "author_version": "https://arxiv.org/html/2607.01118v1",
+    "coupled_probe_powers_source": "Appendix D, immediately before equation (D.3), wavelengths in Fig. 3 and corresponding order in Fig. 4",
+    "probe_nm": [1100, 1200, 1300, 1400, 1450, 1600],
+    "coupled_probe_mW": [0.66, 0.99, 1.35, 1.2, 1.2, 0.81],
+    "wavelengths_for_thermal_fit_nm": [1200, 1300, 1400, 1450, 1600],
+    "reported_fit_relative_rms_H_B": [0.015, 0.010],
+    "reported_fit_slope_ratio": 1.02,
+    "repetition_MHz": 80,
+    "nominal_carrier_nm": 800,
+    "pulse_duration_fs": 8,
+    "interaction_fibre_mm": 7,
+    "approximate_uv_nm": 233,
+    "model_sideband_separation_nm": [0.5, 1.0],
+    "data_provenance": "Published experimental settings and fit summaries only. Author-version data availability states data are available upon request. No individual spectral bins, fitted source intensities or event files have been imported."
+  },
+  "proposed_test": {
+    "X": 0.5,
+    "h0_b0_re_im": [[1, 0], [0, 0]],
+    "h1_b1_re_im": [[0.6, 0], [0, 0.8]],
+    "orders": [-4, -3, -2, -1, 0, 1, 2, 3],
+    "comparison_nm": [[1450, 1400], [1600, 1300], [1300, 1200]],
+    "fixed_wavelength_relative_power": [1, 1.5, 2],
+    "conditional_registered_photons": 5
+  }
+}

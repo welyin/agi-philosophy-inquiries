@@ -1,0 +1,20 @@
+{
+  "round":1882,
+  "stock":"../1876/results.json",
+  "material":"../1861/results.json",
+  "geometry":"../1853/results.json",
+  "article_units":"m=1, hbar=c=kB=1; t_unit=hbar/E_KG; I_unit=E_KG t_unit^2",
+  "cold_monitor_addresses":[0,1,2],
+  "cold_destination":3,
+  "rest_mass_KG":1,
+  "connector_activation_fractions":[0.05,0.5,1.0],
+  "generalized_inertia_each_axis":100000000,
+  "wall_free_evolution_time":1000,
+  "finite_error_contract":{
+    "unmodelled_force_vector_L1_per_history_KG":0.002,
+    "one_role_local_population_error":0.005,
+    "force_lipschitz_on_strain_slab_KG":5,
+    "strain_slab":0.01,
+    "differential_log_volume_readout":0.000025
+  }
+}

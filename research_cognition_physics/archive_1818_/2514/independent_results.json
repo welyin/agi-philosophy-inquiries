@@ -1,0 +1,46 @@
+{
+  "bands_for_two_and_four_remaining": [
+    [
+      1.7,
+      2.1
+    ],
+    [
+      3.5,
+      4.1
+    ]
+  ],
+  "conditional_examples": [
+    {
+      "forward_10V_drift_work_eV": 10.0,
+      "name": "one_pair_reaches_electrodes",
+      "prompt_100V_energy_eV": 316.0,
+      "prompt_induced_e": 1.0,
+      "prompt_zero_bias_energy_eV_given_same_stored_energy": 216.0,
+      "release_induced_e_forward": 1.0,
+      "release_induced_e_reverse": -1.0,
+      "remaining_individual_carriers": 2,
+      "reverse_10V_drift_work_eV": 10.0
+    },
+    {
+      "forward_10V_drift_work_eV": 10.0,
+      "name": "two_pairs_trapped_in_bulk",
+      "prompt_100V_energy_eV": 316.0,
+      "prompt_induced_e": 1.0,
+      "prompt_zero_bias_energy_eV_given_same_stored_energy": 216.0,
+      "release_induced_e_forward": 1.0,
+      "release_induced_e_reverse": -3.0,
+      "remaining_individual_carriers": 4,
+      "reverse_10V_drift_work_eV": 30.0
+    }
+  ],
+  "conditions": "Identical preparation; complete endpoints, or specified efficiency; no injected or multiplied carriers; both branches include zero response.",
+  "examples_are_synthetic": true,
+  "prompt_fields_V_per_cm": [
+    0,
+    250.0
+  ],
+  "proposed_release_inefficiency": 0.1,
+  "proposed_sum_of_charge_meter_errors_in_e": 0.1,
+  "round": 2514,
+  "separation_at_release_10V_eV": 20
+}

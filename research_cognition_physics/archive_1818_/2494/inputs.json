@@ -1,0 +1,31 @@
+{
+  "task": "Predict held-out transverse beam area from two separate in-pulse ruler windows and a calibrated real scalar packet; simulated comparisons only.",
+  "kappa": 0.7,
+  "xi": 0.16666666666666666,
+  "amplitude": 0.6,
+  "cut_a": -0.25,
+  "calibration_windows": [
+    [
+      -0.57,
+      0.17
+    ],
+    [
+      0,
+      0.16
+    ]
+  ],
+  "holdout_at": 0.46,
+  "grid_steps": 8192,
+  "initial_data": {
+    "u": -1.5,
+    "B": 1,
+    "dBdu": 0
+  },
+  "final_u": 1.5,
+  "assumptions": [
+    "Real massless scalar with canonical normalization and prescribed source profile in common affine units",
+    "Only F=1-kappa*xi*phi^2 curvature coupling, F positive; complete stress, no other sources in region",
+    "Minimally coupled Jordan-frame probe with transverse area proportional to B^2, common initial normalization, before conjugate point",
+    "Flat wedge readout comparison is the null flux per unit transverse area of the free coherent displacement with edge term retained"
+  ]
+}

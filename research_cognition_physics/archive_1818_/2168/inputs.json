@@ -1,0 +1,106 @@
+{
+  "experiments": {
+    "orihara": {
+      "beam_MeV": 35,
+      "angle_degree": 0,
+      "excitation_kev": [
+        0,
+        175,
+        500
+      ],
+      "sigma_mb_per_sr": [
+        0.153,
+        0.145,
+        0.036
+      ],
+      "primary": "https://doi.org/10.1103/PhysRevLett.51.1328",
+      "numeric_provenance": "NNDC/ENSDF 71Ga(p,n) entry explicitly attributes all three zero-degree cross sections to 1983Or04. No division of errors or count covariance is inferred; EXFOR E0841 angular data marked CURVE excluded.",
+      "data_table": "https://www.nndc.bnl.gov/ensnds/71/Ge/71ga_p_n.pdf"
+    },
+    "frekers": {
+      "beam_MeV": 420,
+      "angle_degree": 0.26,
+      "excitation_kev": [
+        0,
+        175,
+        500
+      ],
+      "sigma_mb_per_sr": [
+        0.746,
+        0.067,
+        0.165
+      ],
+      "stat_mb_per_sr": [
+        0.023,
+        0.005,
+        0.009
+      ],
+      "fitted_q0_mb_per_sr": [
+        0.786,
+        0.071,
+        0.171
+      ],
+      "fraction_110": [
+        0.92,
+        0.4,
+        0.87
+      ],
+      "BGT": [
+        0.0852,
+        0.0034,
+        0.0176
+      ],
+      "cr_weights_relative": [
+        0.67,
+        0.22
+      ],
+      "primary": "https://doi.org/10.1016/j.physletb.2011.10.061",
+      "source": "https://pure.rug.nl/ws/files/60050116/The_71Ga_3He_t_reaction_and_the_low_energy_neutrino_response.pdf",
+      "provenance": "Table 3 first measured angular bin, q=0 extrapolation, multipole fit; Eq(1) uses the ground-state strength from EC. Four rounded Cr line energies from Table 2."
+    },
+    "q_mass": {
+      "Q_keV": 232.443,
+      "uncertainty_keV": 0.093,
+      "primary": "https://doi.org/10.1016/j.ijms.2016.05.019"
+    }
+  },
+  "prospective": {
+    "Cr_lines_keV": [
+      427.2,
+      432,
+      747.3,
+      752.1
+    ],
+    "three_allowed_levels_keV": [
+      0,
+      175,
+      500
+    ],
+    "prior_round": 2167,
+    "prior_bound_file": "../2167/results.json"
+  },
+  "null_witness_example": {
+    "kernels": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "dark_vector": [
+      1,
+      -2,
+      1
+    ],
+    "unmeasured_kernel": [
+      1,
+      1,
+      2
+    ]
+  }
+}

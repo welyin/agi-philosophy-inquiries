@@ -1,0 +1,114 @@
+{
+  "four_read_uncertainty": 8e-05,
+  "heat_inventory": {
+    "initial_tag_only": {
+      "both_used_and_initial_twin_may_be_kept_as_paired_observations": {
+        "00": 0.02098554911,
+        "01": 0.009300860893,
+        "10": 0.01168468821,
+        "11": 0.007615240428
+      },
+      "one_pair_per_trial": {
+        "00": 0.006995183036,
+        "01": 0.006995183036,
+        "10": 0.006995183036,
+        "11": 0.007615240428
+      },
+      "optimal_minimum_per_trial": 0.006995183036,
+      "twin_fractions_given_initial10_or_01": [
+        0.5986623612,
+        0.7521005976
+      ]
+    },
+    "with_final_energy_tag": {
+      "00": {
+        "initial_final": [
+          "10",
+          "00"
+        ],
+        "probability_per_original_trial": 0.01168468821,
+        "which_material": "used"
+      },
+      "01": {
+        "initial_final": [
+          "01",
+          "00"
+        ],
+        "probability_per_original_trial": 0.009300860893,
+        "which_material": "twin"
+      },
+      "10": {
+        "initial_final": [
+          "11",
+          "10"
+        ],
+        "probability_per_original_trial": 0.001860172179,
+        "which_material": "used"
+      },
+      "11": {
+        "initial_final": [
+          "11",
+          "01"
+        ],
+        "probability_per_original_trial": 0.00575506825,
+        "which_material": "twin"
+      }
+    }
+  },
+  "two_conservative_models": {
+    "0": {
+      "conditional_clock_gap_difference_by_distance": [
+        -0.002,
+        -0.004
+      ],
+      "coupling_between_two_increments": 1.0,
+      "measured_work_rectangle": -0.002,
+      "one_mode_prediction": -0.002,
+      "rank": 1,
+      "reference_column": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "work_per_corner": [
+        [
+          -0.096,
+          -0.108
+        ],
+        [
+          -0.112,
+          -0.126
+        ]
+      ]
+    },
+    "0.4": {
+      "conditional_clock_gap_difference_by_distance": [
+        -0.0012,
+        -0.0024
+      ],
+      "coupling_between_two_increments": 0.6,
+      "measured_work_rectangle": -0.0012,
+      "one_mode_prediction": -0.002,
+      "rank": 2,
+      "reference_column": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "work_per_corner": [
+        [
+          -0.096,
+          -0.108
+        ],
+        [
+          -0.112,
+          -0.1252
+        ]
+      ]
+    }
+  },
+  "uncompensated_Newtonian_SI_example": {
+    "equivalent_Hz": 8.692006284e-64,
+    "joules": 5.759384338e-97
+  }
+}

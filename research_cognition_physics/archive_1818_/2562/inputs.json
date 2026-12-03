@@ -1,0 +1,28 @@
+{
+  "round": 2562,
+  "task": "有限记忆量子来料口与独立重复供料的全时序比较",
+  "model": {
+    "memory_dimension": 2,
+    "branch_strength": 0.25,
+    "basis": ["I", "X", "Y", "Z"],
+    "cycle": ["X", "Y", "Z", "I"],
+    "outcomes": [-1, 1],
+    "initial": "I/2",
+    "ideal": "independent fair signed labels",
+    "one_use_bad_probability": 0.001,
+    "finite_horizons": [1, 1000, 10000],
+    "coherent_error_repetitions": 1000
+  },
+  "scope": {
+    "fixed": "同一平稳单步作用，固定的有限维复张量操作口，完整失败及材料读数。包括所有重复作用的控制、能库和关联源的全记忆维数已获独立上界。",
+    "supply": "只对实际备足每一拍耗材的有限任务作承诺。外供独立辅助、环境与工作料均列在制备合同内。",
+    "old_partner": "通常任意外部伙伴可与任务输入纠缠，且不与隐记忆初始相关。已有关联的伙伴另作联合检验。",
+    "adaptive": "外部量子记忆与相干因果控制作用于已核量子端口，固定时序。可相干控制的程序本身须可作为量子输入输出检验。"
+  },
+  "archive": [49, 50, 51, 52, 53, 590, 612, 1218, 2017, 2018, 2035, 2516, 2520, 2523, 2556],
+  "sources": [
+    "https://arxiv.org/abs/1811.07722",
+    "https://arxiv.org/abs/quant-ph/0604085",
+    "https://doi.org/10.1103/PhysRevLett.120.040405"
+  ]
+}

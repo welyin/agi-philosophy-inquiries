@@ -1,0 +1,71 @@
+{
+  "scope": "Two rubidium isotopes, same reference mirror; 20/47-ms twin mechanical null has not been measured",
+  "sources": {
+    "unequal_windows": "https://arxiv.org/pdf/1710.06289",
+    "separate_shaker_experiment": "https://arxiv.org/pdf/1506.06535"
+  },
+  "published_unequal_window_inputs": {
+    "rows": [
+      "87Rb",
+      "85Rb"
+    ],
+    "T_ms": [
+      20,
+      47
+    ],
+    "outer_pulse_us": [
+      1.3,
+      3.2
+    ],
+    "middle_pulse_us": 8,
+    "cycle_rate_Hz": 4,
+    "reported_chirp_residual_sd_gain_20_47": 2.6,
+    "reported_chirp_residual_sd_gain_10_47": "approximately one",
+    "chirp_scan_range_ratio_20_47": 5.5225,
+    "chirp_scan_range_ratio_10_47": 22.09
+  },
+  "mirror_holdout": {
+    "frequencies_Hz": [
+      21.276595744681,
+      50.0
+    ],
+    "absolute_ideal_phase_per_k_times_x": [
+      [
+        3.78503767172,
+        0.0
+      ],
+      [
+        0.0,
+        3.175570504585
+      ]
+    ],
+    "complex_error_max_if_registered_pulses": [
+      [
+        0.001243268582,
+        0.002921681168
+      ],
+      [
+        0.00149726969,
+        0.003518583772
+      ]
+    ],
+    "cosine_null_abs_max_85_at_f1_87_at_f2": [
+      3.31697e-07,
+      1.620836e-06
+    ],
+    "both_columns_abs_det_lower_including_width": 12.002387929889,
+    "null_to_bright_complex_ratio_upper": [
+      0.000395705879,
+      0.000921069781
+    ]
+  },
+  "separate_shaker_inputs_and_checks": {
+    "drive_Hz": 2.08,
+    "ellipse_points": 2000,
+    "reported_dB_raw_approx": 88,
+    "reported_dB_with_inertial_correction": 94,
+    "amplitude_rejection_ratio_94_to_88": 1.995262315,
+    "white_noise_extrapolated_600s_sigma_to_1s_in_g": 1.2247449e-07,
+    "reported_1s_in_g": 1.23e-07
+  }
+}

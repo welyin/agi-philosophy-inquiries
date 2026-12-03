@@ -1,0 +1,116 @@
+{
+  "fixed_first_slot_children": [
+    [
+      "A",
+      "A"
+    ],
+    [
+      "C",
+      "B"
+    ],
+    [
+      "C",
+      "A"
+    ],
+    [
+      "C",
+      "O"
+    ]
+  ],
+  "dimension_of_ready_and_active_gate_per_selector": 72,
+  "gate_and_partner_check": "operator identity on full input and commutes with both total generators",
+  "matched_named_single_leaf_marginals_at_depth_four": 16,
+  "depth_four": {
+    "fresh": {
+      "two_address_disagreement": "1/2",
+      "all_four_roles_simultaneous": "3/4",
+      "A_count_histogram": {
+        "0": "1/8",
+        "2": "3/8",
+        "4": "3/8",
+        "6": "1/8"
+      },
+      "unsigned_tag_count_histogram": {
+        "18": "1"
+      },
+      "positive_activation_cost_histogram": {
+        "24": "1/8",
+        "26": "3/8",
+        "28": "3/8",
+        "30": "1/8"
+      },
+      "mean_heat_received_gaps": "0",
+      "squared_A_minus_B_mean": "12"
+    },
+    "shared": {
+      "two_address_disagreement": "0",
+      "all_four_roles_simultaneous": "1",
+      "A_count_histogram": {
+        "2": "1/2",
+        "4": "1/2"
+      },
+      "unsigned_tag_count_histogram": {
+        "18": "1"
+      },
+      "positive_activation_cost_histogram": {
+        "26": "1/2",
+        "28": "1/2"
+      },
+      "mean_heat_received_gaps": "-1/2",
+      "squared_A_minus_B_mean": "4"
+    }
+  },
+  "tree_counts": {
+    "4": {
+      "empty": 4,
+      "both": 6,
+      "single": 6,
+      "genuine_empty_splits": 3,
+      "fresh_expected_squared_label_count_difference": 12,
+      "one_shared_orientation_squared_label_count_difference": 4,
+      "shared_if_first_slot_preferred_A_B_counts": [
+        4,
+        2
+      ]
+    },
+    "8": {
+      "empty": 52,
+      "both": 102,
+      "single": 102,
+      "genuine_empty_splits": 51,
+      "fresh_expected_squared_label_count_difference": 204,
+      "one_shared_orientation_squared_label_count_difference": 1156,
+      "shared_if_first_slot_preferred_A_B_counts": [
+        68,
+        34
+      ]
+    },
+    "16": {
+      "empty": 13108,
+      "both": 26214,
+      "single": 26214,
+      "genuine_empty_splits": 13107,
+      "fresh_expected_squared_label_count_difference": 52428,
+      "one_shared_orientation_squared_label_count_difference": 76352644,
+      "shared_if_first_slot_preferred_A_B_counts": [
+        17476,
+        8738
+      ]
+    },
+    "32": {
+      "empty": 858993460,
+      "both": 1717986918,
+      "single": 1717986918,
+      "genuine_empty_splits": 858993459,
+      "fresh_expected_squared_label_count_difference": 3435973836,
+      "one_shared_orientation_squared_label_count_difference": 327942116713237636,
+      "shared_if_first_slot_preferred_A_B_counts": [
+        1145324612,
+        572662306
+      ]
+    }
+  },
+  "per_branch_readout_error_budget": "1/50",
+  "per_model_disagreement_systematic_budget": "1/25",
+  "minimum_gap_between_two_error_windows": "21/50"
+}

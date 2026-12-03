@@ -1,0 +1,16 @@
+{
+  "mass_GeV": 0.93827208943,
+  "mass_source": "https://physics.nist.gov/cgi-bin/cuu/Value?mpc2mev",
+  "equal_proton_antiproton_mass": "Ordinary CPT-symmetric dispersion; mass is external. Baryon number and electric charge conserved in the studied strong/electromagnetic channels.",
+  "belle": {"source":"https://arxiv.org/pdf/hep-ex/0503006","tables":"Table 1 |cos(theta*)|<0.6; Table 2 differential nb per unit |cos(theta*)|. Cells below are [central,stat,syst]. Selected Table 1 bins avoid the two lowest extrapolated angular bins.",
+    "training":{"W":[2.125,2.150],"rate":[6.64,0.16,0.50]},
+    "holdout":{"W":[2.500,2.525],"rate":[1.21,0.05,0.11]},
+    "angle_bins":[[0.0,0.1],[0.5,0.6]],
+    "angular":[{"W":[2.075,2.5],"inner":[10.28,0.10,0.29],"outer":[2.96,0.17,0.13]},
+               {"W":[2.5,3.0],"inner":[0.56,0.02,0.02],"outer":[1.22,0.05,0.04]}]},
+  "L3":{"source":"https://doi.org/10.1016/j.physletb.2003.05.005","table":"Published Table 2, same |cos(theta*)|<0.6; different collider, extraction of real-photon cross section, no matching of individual events.",
+    "holdout":{"W":[2.5,2.6],"rate":[1.01,0.13,0.11]}},
+  "NA61":{"source":"https://arxiv.org/pdf/1705.02467","table":"Table 5; corrected primary antiproton inclusive mean per inelastic p+p event, full phase space; 20 GeV/c has no quoted antiproton value.","beam_momenta_GeV":[31,158],"multiplicities":[[0.0047,0.0007,0.0003],[0.0402,0.0020,0.0030]]},
+  "pauli_proposal":"https://lss.fnal.gov/archive/other/cern-spsc-97-11.pdf",
+  "uncertainty":"Each input may vary independently anywhere in central ± k*(absolute_stat+absolute_syst), k=1 or 2. Deterministic sensitivity, not a simultaneous confidence interval."
+}

@@ -1,0 +1,38 @@
+{
+  "units": "hbar=1, reference energy J, relative length unit l; all values model settings",
+  "parent": "../2112/inputs.json",
+  "parent_receipt": "../2112/results.json",
+  "bright_dark": "P=(I-YY)/2, Z2 P is orthogonal; bank full in parent, empty in separated arm",
+  "packet_energy": 2.5,
+  "trigger_gap": 1.25,
+  "mass": 32,
+  "omega": 0.015625,
+  "clamp_x": [
+    -4,
+    4
+  ],
+  "joint_child_minus_parent_gap": [
+    0.03125,
+    -0.03125
+  ],
+  "mean_thermal_quanta": 0.5,
+  "rabi_energy": 1,
+  "position_threshold": 1,
+  "oscillator_cutoffs": [
+    24,
+    40
+  ],
+  "drive_phase": "g followed by -g in positive time; chosen phase zeta added to separated configuration",
+  "readouts": "half-period relative position above threshold, two-quadrature parent echo, original bank present",
+  "inventory_ready": {
+    "routed": [
+      0.5714285714285714,
+      0.6857142857142857
+    ],
+    "two_named": [
+      0.09523809523809523,
+      0.11428571428571428
+    ]
+  },
+  "candidate_only": true
+}

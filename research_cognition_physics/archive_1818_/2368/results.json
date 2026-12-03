@@ -1,0 +1,46 @@
+{
+  "nominal_gaussian_envelope": {
+    "z": 13.14982969,
+    "upper_per_single": 8.52790879528e-40,
+    "upper_expected_per_nominal_sample": 1.70558175906e-31
+  },
+  "stress_fixed_inputs": {
+    "z": 11.6575249754,
+    "upper_per_single": 1.05029955223e-31,
+    "upper_expected_per_nominal_sample": 2.10059910445e-23
+  },
+  "80_mean_floor_on_response_or_endpoint_if_all_singles": {
+    "tail_fraction_per_nominal_pulse": 4e-07,
+    "required_z": 4.93536744472,
+    "necessary_FWHM_at_zero_offset_eV": 17.5584449644,
+    "necessary_upward_offset_at_nominal_FWHM_eV": 22.9882985372
+  },
+  "response_calibration": {
+    "zero_tail_controls_to_exclude_80_per_N_at_95pct": 7489330,
+    "zero_tail_controls_to_exclude_one_per_N_at_95pct": 599146454,
+    "MI_satellite_example_registered_eV": [
+      1040.67,
+      3040.67
+    ]
+  },
+  "same_run_fit_accounting_not_independent": {
+    "constant_background_expected_from_rounded_fit": 76.44,
+    "all_80_per_eV_per_pixel_day": 9.52380952381e-06
+  },
+  "equal_total_activity_test_design_only": {
+    "blank_balanced_one_side_design_rank": 3,
+    "three_to_one_weights_blank_balanced_one_side": [
+      0.0,
+      0.75,
+      0.25
+    ],
+    "teaching_counts_blank_balanced_one_side": [
+      2.0,
+      8.0,
+      11.0
+    ],
+    "teaching_expected_three_to_one": 8.75,
+    "merged_same_two_MI_nominal_eV": 4081.34,
+    "merged_opposite_two_MI_nominal_eV": 0.0
+  }
+}

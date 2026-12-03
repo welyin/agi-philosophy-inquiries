@@ -1,0 +1,10 @@
+{
+  "source_calibration": "../2095/inputs.json",
+  "occupancy_source": "../2096/results.json",
+  "local_write_contract": "../2109/inputs.json",
+  "modes": ["L_g_up", "L_g_down", "L_e_up", "L_e_down", "R_g_up", "R_g_down"],
+  "one_atom_one_ground_orbital_each_for_children": true,
+  "gates": "parent and children implement the same logical V in separately calibrated encodings",
+  "clock_contract": "finite, prepared, periodically shifted internal program counter in discrete updates",
+  "projector": "both modes occupied, opposite Y and sufficient trigger battery"
+}

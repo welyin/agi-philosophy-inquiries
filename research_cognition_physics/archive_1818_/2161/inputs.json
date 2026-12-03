@@ -1,0 +1,59 @@
+{
+  "round": 2161,
+  "sources": {
+    "publication": "https://doi.org/10.1038/nphoton.2014.218",
+    "authors_full_text": "https://arxiv.org/html/1404.7131",
+    "thesis": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/f04e7415-bf73-46f9-851a-074b3abb59d3/content",
+    "other_energy_time_experiment": "https://arxiv.org/abs/1203.6315"
+  },
+  "printed": {
+    "figure": "Hamel et al., arXiv:1404.7131v1, Fig. 4 and accompanying text",
+    "minus": 0.862,
+    "plus": 0.109,
+    "purity": 0.776,
+    "half_last_digit": 0.0005,
+    "triples": 4798,
+    "hours": 7.2,
+    "acceptance_ns": 1.25,
+    "calibration": {
+      "PPLN_pump_acceptance_FWHM_nm": 0.3,
+      "optimal_pump_window_nm": 0.05,
+      "telecom_bandwidth_approx_nm": 30,
+      "compensation_fibre_cm": 15,
+      "model_bandwidth_nm": 28
+    }
+  },
+  "proposed": {
+    "telecom_bin_order": [
+      "low-low",
+      "low-high",
+      "high-low",
+      "high-high"
+    ],
+    "HHH_conditional": [
+      0.45,
+      0.05,
+      0.05,
+      0.45
+    ],
+    "VVV_conditional": [
+      0.05,
+      0.45,
+      0.45,
+      0.05
+    ],
+    "acceptance_examples": [
+      0.5,
+      0.8
+    ],
+    "phase_mask_tolerance_rad": 0.03,
+    "illustrative_two_bin_separation_GHz": 100,
+    "illustrative_half_width_GHz": 1,
+    "randomized_phase_steps_rad": [
+      0,
+      1.5707963267948966,
+      -1.5707963267948966
+    ]
+  },
+  "scope": "All proposed binned arrays, masks and phase alternatives are synthetic tests of the same accepted instrument, not measured Hamel frequency histograms."
+}

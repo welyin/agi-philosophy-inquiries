@@ -1,0 +1,64 @@
+{
+  "round": 2298,
+  "reaction": "gamma p -> J/psi p, exclusive differential cross section",
+  "units": "E and Lambda in GeV; x=abs(t) in GeV^2; differential cross section and its errors in nb/GeV^2",
+  "selection": "GlueX middle broad energy range with nominal mean inside the 007 coverage. At Hall C use the narrow interval containing 9.86. Within each interval take every row with mean x <= 2, the lattice upper fitted x. CLAS12 middle bin also contains 9.86. Cross-checks use the published mean x, not t-tmin.",
+  "xmax": 2,
+  "hall_c": {
+    "paper": "https://doi.org/10.1038/s41586-023-05730-4",
+    "zip": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-05730-4/MediaObjects/41586_2023_5730_MOESM2_ESM.zip",
+    "zip_sha256": "ecdc5df8107f635c8c4d0c37f548123507a043ff67a02ee47d380dd6d6fb1562",
+    "file": "CSV file.csv",
+    "csv_sha256": "1e889427ad4cfc2b0f2969f469e287c548eb2af17c31d28bb2ef026fa9af5960",
+    "legend_sha256": "2200cbe863459c98a91b306623cf486f0599e70df2c2fcc450ba7cf37bdb7448",
+    "energy_window": [9.85, 10.00],
+    "scale_error": 0.04,
+    "columns": ["setting", "idx", "abs_t_tmin_low", "abst_t_tmin_high", "avg_E", "avg_abs_t", "dsdt_nb", "stat_error", "sys_error", "tot_error"],
+    "rows": [
+      [1,0,0,0.1,9.92,0.63,0.724,0.167,0.051,0.175],
+      [1,1,0.1,0.2,9.93,0.73,0.349,0.162,0.050,0.169],
+      [2,24,0,0.2,9.93,0.68,0.750,0.152,0.060,0.163],
+      [2,25,0.2,0.4,9.93,0.88,0.573,0.140,0.048,0.148],
+      [2,26,0.4,0.65,9.93,1.10,0.437,0.136,0.022,0.138],
+      [4,14,0.9,1.4,9.92,1.71,0.102,0.049,0.016,0.051]
+    ]
+  },
+  "gluex": {
+    "paper": "https://doi.org/10.1103/PhysRevC.108.025201",
+    "table": "https://arxiv.org/pdf/2304.03845",
+    "locator": "Appendix A Table V, errors per point; main text Sec. V, additional scale in Table I",
+    "energy_window": [9.28,10.36],
+    "nominal_energy": 9.86,
+    "scale_error": 0.195,
+    "columns": ["xlo","xhi","x","E","dsdt","stat","sys"],
+    "rows": [
+      [0.49,0.77,0.69,10.00,0.813,0.088,0.092],
+      [0.77,1.00,0.87,9.85,0.499,0.061,0.016],
+      [1.00,1.50,1.21,9.83,0.401,0.037,0.010],
+      [1.50,2.00,1.71,9.83,0.231,0.027,0.006]
+    ]
+  },
+  "clas12": {
+    "paper": "https://doi.org/10.1103/lqv1-kf2n",
+    "table": "https://arxiv.org/pdf/2602.22128",
+    "locator": "Appendix A Table VI middle section, 2018/2019 run periods; E and x dispersions are in the source and are not uncertainty bars on the mean",
+    "energy_window": [9.28,10.00],
+    "columns": ["xlo","xhi","x","E","dsdt","stat","sys"],
+    "rows": [
+      [0.50,0.75,0.64,9.71,0.506,0.201,0.146],
+      [0.75,1.00,0.87,9.68,0.451,0.088,0.100],
+      [1.00,1.25,1.12,9.67,0.457,0.070,0.073],
+      [1.25,1.50,1.37,9.66,0.305,0.057,0.080],
+      [1.50,1.75,1.60,9.67,0.175,0.043,0.029],
+      [1.75,2.00,1.87,9.68,0.189,0.045,0.055]
+    ]
+  },
+  "lattice": {
+    "paper": "https://doi.org/10.1103/PhysRevLett.132.251904",
+    "table": "https://arxiv.org/pdf/2310.08484",
+    "locator": "Supplementary Table III, Eq. (38), A(t) dipoles, MSbar at 2 GeV; ensemble A in Table IV",
+    "pion_mass_MeV": [169,1],
+    "spacing_fm": [0.091,0.001],
+    "dipoles": {"g": [0.501,0.027,1.262,0.018], "uds": [0.510,0.025,1.477,0.044]}
+  }
+}

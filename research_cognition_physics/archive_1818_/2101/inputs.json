@@ -1,0 +1,31 @@
+{
+  "besiii": {
+    "source": "https://arxiv.org/pdf/2602.20524",
+    "venue": "https://doi.org/10.1103/c1fz-9r8q",
+    "table": "I, III; charged cascade",
+    "jpsi_millions": [10087,44],
+    "selected_approximate": 580000,
+    "sideband_background": [2034,45],
+    "production_alpha": 0.5851,
+    "production_phase_rad": 1.2205,
+    "particle": {"xi": [-0.3813,0.0026,0.0005], "lambda": [0.7434,0.0039,0.0015], "phi_rad":[-0.0008,0.0072,0.0010], "corr_xi_lambda_fit":0.312},
+    "antiparticle": {"xi": [0.3873,0.0026,0.0006], "lambda": [-0.7478,0.0038,0.0015], "phi_rad":[0.0020,0.0072,0.0006], "corr_xi_lambda_fit":0.316}
+  },
+  "e756": {
+    "source":"https://lss.fnal.gov/archive/2000/pub/fermilab-pub-00-410-a.pdf",
+    "method":"separate hybrid-MC slopes on p.5, not the ratio method with fixed slope",
+    "particle":[-0.2963,0.0042], "antiparticle":[-0.2894,0.0073]
+  },
+  "hypercp": {
+    "source":"https://ppd.fnal.gov/experiments/e871/public/publications/ref_papers/xi_beta_04_local.pdf",
+    "table":"II, p.4. Column order: momentum (GeV/c), real beta slope and statistical error, real gamma slope and statistical error",
+    "rows":[[139,-0.00037,0.00047,0.01191,0.00041],[152,-0.00046,0.00047,0.01447,0.00038],[162,-0.00038,0.00041,0.01557,0.00035],[173,-0.00074,0.00040,0.01880,0.00036],[191,-0.00123,0.00040,0.02109,0.00040]],
+    "inclusive_phi_deg":[-2.39,0.64,0.64],
+    "polarized_events":144000000
+  },
+  "prospective": {
+    "cos_production_bin":[0.5,1.0],
+    "relative_environment_overlap":[1,0.5],
+    "absolute_total_error_example_last_gamma_slope":0.002
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "round": 2268,
+  "source": {
+    "author": "D. Kamsma",
+    "title": "Acoustic Force Spectroscopy (AFS): From single molecules to single cells",
+    "university": "Vrije Universiteit Amsterdam",
+    "year": 2018,
+    "isbn": "9789402810097",
+    "chapter": "6, Unravelling the folding energy landscape of short-handle DNA hairpins using Acoustic Force Spectroscopy",
+    "chapter_url": "https://research.vu.nl/ws/files/58474782/hoofdstuk%206.pdf",
+    "publication_url": "https://research.vu.nl/en/publications/acoustic-force-spectroscopy-afs-from-single-molecules-to-single-c/",
+    "retrieved_pdf_bytes": 3040570,
+    "retrieved_pdf_sha256": "d5c490138b66e41d4365721faa995e610835c2afeecc4b86b51f353379d30fd1",
+    "extraction": "Printed captions only, not plot coordinates. Figures 6.2a-c and 6.3a-c are the single-tether example, distinguished from the 13-tether occupancy and 10-tether rates in the respective d panels. Section 6.4.1 describes calibrating each tether and setting the coexistence point to 15 pN at 23 degrees C. The chapter supplies no raw trace here."
+  },
+  "apparatus": {
+    "temperature_c": 23,
+    "boltzmann_pN_nm_per_K": 0.01380649,
+    "sample_frequency_hz": 60,
+    "pooled_minutes": [10, 50],
+    "native_peak_nm": [23.51658, 0.00005],
+    "unfolded_peak_nm": [40.56055, 0.00005],
+    "classification_threshold_nm": 32,
+    "sources": "Fig. 6.2 caption, printed p. 102; Sec. 6.4.1, pp. 101-103. All peak errors are reported fit SEM."
+  },
+  "dwells": {
+    "fields": ["force_pN", "native_s", "native_fit_sem_s", "unfolded_s", "unfolded_fit_sem_s"],
+    "source": "Fig. 6.3b,c caption printed p. 104. Exponential fit numbers printed in seconds, used as fitted time constants, with inverse rate for the state left.",
+    "rows": [
+      [14.3, 15.8, 0.4, 0.328, 0.012],
+      [15.6, 3.06, 0.02, 1.494, 0.008],
+      [16.9, 0.445, 0.010, 8.62, 0.15]
+    ]
+  },
+  "protocol": {
+    "primary_anchor_row_zero_based": 0,
+    "primary_held_out_rows_zero_based": [1, 2],
+    "second_check": "Calibrate an affine log odds on the two force endpoints and hold out the middle dwell row. Free horizontal gain and intercept.",
+    "force_rounding_scenario_each_pN": 0.05,
+    "box_convention": "One printed fit SEM for each lifetime and each pooled peak separately. Optional independent rounding half-widths for displayed forces. Sensitivity boxes, not probability intervals or total force errors."
+  }
+}

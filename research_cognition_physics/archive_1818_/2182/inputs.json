@@ -1,0 +1,121 @@
+{
+  "experiment": "Ross et al., Phys. Rev. D 104, 082006 (2021); 2019-12-04, Hanford End-X",
+  "references": {
+    "paper": "https://doi.org/10.1103/PhysRevD.104.082006",
+    "author_pdf": "https://dcc.ligo.org/public/0162/P1900244/012/LIGO_NCal_InitialResults.pdf",
+    "prior_ratio_analysis": "https://dcc.ligo.org/LIGO-T2100066/public",
+    "later_comparison": "https://doi.org/10.1103/jy34-3j7k",
+    "later_procedure": "https://arxiv.org/html/2609.01917v1"
+  },
+  "table_I": {
+    "mirror_kg": 39.68,
+    "insert_kg": 1.0558,
+    "quadrupole_radius_m": 0.06033,
+    "hexapole_radius_m": 0.10478,
+    "horizontal_distance_m": 1.1802,
+    "rotor_azimuth_deg": 52.24,
+    "vertical_offset_m": 0.01
+  },
+  "table_II_pN": {
+    "multipole": [
+      [
+        19.16,
+        0.14
+      ],
+      [
+        9.06,
+        0.09
+      ]
+    ],
+    "finite_element": [
+      [
+        19.18,
+        0.14
+      ],
+      [
+        9.07,
+        0.09
+      ]
+    ],
+    "point_mass": [
+      [
+        19.04,
+        0.15
+      ],
+      [
+        8.97,
+        0.09
+      ]
+    ]
+  },
+  "columns_IV": [
+    "rotor_Hz",
+    "two_Hz",
+    "force_2_pN",
+    "uncertainty_2_pN",
+    "three_Hz",
+    "force_3_pN",
+    "uncertainty_3_pN"
+  ],
+  "table_IV": [
+    [
+      4.16,
+      8.32,
+      null,
+      null,
+      12.45,
+      8.79,
+      0.32
+    ],
+    [
+      5.17,
+      10.34,
+      16.59,
+      2.33,
+      15.51,
+      8.98,
+      0.46
+    ],
+    [
+      7.8,
+      15.6,
+      19.28,
+      0.3,
+      23.4,
+      9.12,
+      0.37
+    ],
+    [
+      8.55,
+      17.11,
+      19.1,
+      0.47,
+      25.66,
+      9.01,
+      0.57
+    ],
+    [
+      9.56,
+      19.11,
+      19.28,
+      0.21,
+      28.67,
+      9.15,
+      0.24
+    ]
+  ],
+  "relative_gain_assumption": 1,
+  "proposed": {
+    "ready_hot_fraction": [
+      1,
+      4
+    ],
+    "conditional_payment_per_visit": [
+      1,
+      2
+    ],
+    "visits": 2,
+    "phase_error_degrees_example": 5
+  },
+  "scope": "Amplitude holdout selected by closest measured cross-harmonic frequencies from distinct runs. Phase challenge and source record coupling are proposed. Temperature/history data belong to round 2180, not to LIGO."
+}

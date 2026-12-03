@@ -1,0 +1,43 @@
+{
+  "2019_checks": {
+    "full_over_step_barrier_pressure": 1.3341902314,
+    "pressure_combined_percent_from_rounded_components": 51.3994163391,
+    "TD_unweighted_over_line_center_magnitude": 3666.6666666667,
+    "phase_allowance_unweighted_over_weighted": 18.2608695652
+  },
+  "nominal_low_density_examples": {
+    "no_hydrogen": {
+      "reorder_contribution_over_measured_rate": 1.0,
+      "total_pressure_nPa": 55.0,
+      "partial_pressures_nPa": {
+        "He": 22.0,
+        "CO2": 33.0
+      },
+      "weighted_TD_in_1e_minus19": -0.7,
+      "sum_phase_allowances_in_1e_minus19": 3.125
+    },
+    "with_hydrogen": {
+      "reorder_contribution_over_measured_rate": 1.0,
+      "total_pressure_nPa": 55.0,
+      "partial_pressures_nPa": {
+        "H2": 7.125,
+        "He": 13.75,
+        "O2": 34.125
+      },
+      "weighted_TD_in_1e_minus19": -0.7,
+      "sum_phase_allowances_in_1e_minus19": 2.440625
+    }
+  },
+  "sharp_H2_partial_nPa": [
+    0.0,
+    7.125
+  ],
+  "H2_fraction_of_total_at_max": 0.1295454545,
+  "chemical_check_later_runs": {
+    "approx_ratio_Mg_rate_to_Ca_rate_correlation_spectroscopy": 48.0,
+    "expected_ZDT_count_if_Ca_wallclock_hazard_transfers": 1.5,
+    "reported_ZDT_count": 2,
+    "events_per_wallclock_hour": 0.0555555556,
+    "poisson_probability_exactly_observed_if_transferred_constant_hazard": 0.2510214302
+  }
+}

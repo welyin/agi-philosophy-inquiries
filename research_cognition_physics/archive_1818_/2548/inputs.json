@@ -1,0 +1,18 @@
+{
+  "source": "2545: same unknown direction over independent accepted recoil targets; each spin has H=0 between swaps",
+  "q_singlet": [
+    0.25,
+    0.027777777777777776
+  ],
+  "batch_sizes": [
+    2,
+    4,
+    16,
+    64,
+    256,
+    1024
+  ],
+  "finite_steps_rule": "ceil(4 sqrt(n))",
+  "initial_uniform_battery_width_rule": "n^3+1",
+  "bath": "independently prepared identical n-spin packets with -lambda J^2/n exchange spectrum at common inverse temperature; swaps return old matter to spent packet"
+}

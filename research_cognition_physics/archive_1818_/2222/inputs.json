@@ -1,0 +1,90 @@
+{
+  "round": 2222,
+  "masses_u": {
+    "Rb85": [
+      85,
+      37,
+      "84.9117897379",
+      ".0000000054"
+    ],
+    "Rb87": [
+      87,
+      37,
+      "86.9091805310",
+      ".0000000060"
+    ],
+    "Sr88": [
+      88,
+      38,
+      "87.9056125",
+      ".0000012"
+    ],
+    "Sr87": [
+      87,
+      38,
+      "86.9088775",
+      ".0000012"
+    ],
+    "K39": [
+      39,
+      19,
+      "38.9637064864",
+      ".0000000049"
+    ],
+    "Si28": [
+      28,
+      14,
+      "27.97692653465",
+      ".00000000044"
+    ],
+    "Si29": [
+      29,
+      14,
+      "28.97649466490",
+      ".00000000052"
+    ]
+  },
+  "records": {
+    "Rb": {
+      "pair": [
+        "Rb85",
+        "Rb87"
+      ],
+      "eta": "1.6e-12",
+      "width_terms": [
+        "1.8e-12",
+        "3.4e-12"
+      ],
+      "doi": "10.1103/PhysRevLett.125.191101"
+    },
+    "Sr": {
+      "pair": [
+        "Sr88",
+        "Sr87"
+      ],
+      "eta": "0.2e-7",
+      "width_terms": [
+        "1.6e-7"
+      ],
+      "doi": "10.1103/PhysRevLett.113.023005"
+    },
+    "KR": {
+      "pair": [
+        "Rb87",
+        "K39"
+      ],
+      "eta": "-1.9e-7",
+      "width_terms": [
+        "3.2e-7"
+      ],
+      "doi": "10.1140/epjd/e2020-10132-6"
+    }
+  },
+  "silicon_target": [
+    "Si29",
+    "Si28"
+  ],
+  "challenge_Sr": "1.6e-7",
+  "mass_source": "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?all=all&ascii=html",
+  "work_box": "Add the separately quoted Rb statistical and systematic widths linearly; elsewhere use one published combined width. These are componentwise regions, not a confidence region."
+}

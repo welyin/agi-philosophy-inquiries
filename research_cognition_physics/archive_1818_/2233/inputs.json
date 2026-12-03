@@ -1,0 +1,43 @@
+{
+  "round": 2233,
+  "primary": {
+    "authors": "G. de Lange et al.",
+    "publication": "Phys. Rev. Lett. 112, 080501 (2014)",
+    "doi": "https://doi.org/10.1103/PhysRevLett.112.080501",
+    "published_pdf": "https://repository.tudelft.nl/file/File_41a5aeb3-4a5c-46cf-a9ac-f9bcb39f43a0?preview=1",
+    "author_version_and_supplement": "https://arxiv.org/pdf/1311.5472",
+    "source_kind": "Printed numerical values in the peer-reviewed text and captions. No figure-point digitization or event data."
+  },
+  "hardware": {
+    "qubit_GHz": 5.43,
+    "cavity_GHz": 6.5433,
+    "cavity_linewidth_MHz": 1.4,
+    "cavity_full_conditional_shift_MHz": -3.2,
+    "amplitude_V": 0.4,
+    "pulse_ns": 500,
+    "record_ns": 1250,
+    "sample_interval_ns": 10,
+    "feedback_gain_as_printed": -10
+  },
+  "training": {
+    "r_off": 0.79,
+    "r_off_printed_pm": 0.01,
+    "r_open": 0.4,
+    "eta_from_open_conditional_tomography": 0.5,
+    "readout": "Fig. 1(e), Fig. 2(c,d,f) and text; r is the contrast in the authors' numerical normalization."
+  },
+  "held_out": {
+    "feedback_contrast": 0.56,
+    "readout": "Fig. 2(f), setting with real-time correction of the final tomography axis. Not used to predict the feedback contrast."
+  },
+  "not_independent": {
+    "eta_from_feedback_sweep": 0.49,
+    "eta_printed_pm": 0.01,
+    "source": "Fig. 3(b), fitted across feedback maxima, not an independent predictor."
+  },
+  "proposed_tests": {
+    "wrong_record": "Draw a stored record from an independent accepted identically prepared trial, share its distribution, and keep all trials and timing.",
+    "coarse_message": "Transmit only sign of centered matched-filter voltage. Correct by two registered opposite phases.",
+    "comparison": "These counterfactuals use the printed contrast scale and add an explicit centered Gaussian phase model where stated."
+  }
+}

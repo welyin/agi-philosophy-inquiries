@@ -1,0 +1,44 @@
+{
+  "hubel": {
+    "source": "https://arxiv.org/pdf/1007.4967",
+    "doi": "https://doi.org/10.1038/nature09175",
+    "location": "main text, Fig. 3 caption, Supplementary Eq. (5) and Table I",
+    "trigger_Hz": [870000,5000],
+    "collection_given_trigger": [0.53,0.06],
+    "cw_detected_coincidence_per_input": [2.5e-11,2.0e-12],
+    "longpass_transmission": [0.50,0.03],
+    "cw_detector_duty": 0.01,
+    "acquisition_fraction": 0.5,
+    "assumed_spectral_factor": [0.67,0.05],
+    "detection_hours": 20,
+    "observed_three_bins": [124,11],
+    "background_per_bin": [10.2,0.9],
+    "published_net_counts_per_hour": [4.7,0.6],
+    "published_prediction_per_hour": [5.6,1.1],
+    "primary_photon_bandwidth_nm": 0.4,
+    "printed_wavelength_sweep_nm": [776.0,775.4],
+    "first_threefold_settings_C_nm": [[60,776.0],[50,776.0],[50,775.4]]
+  },
+  "shalm": {
+    "source": "https://arxiv.org/pdf/1203.6315",
+    "doi": "https://doi.org/10.1038/nphys2492",
+    "pump_bandwidth_MHz_mean_standard_deviation": [6,2],
+    "timing_hours": 72.6
+  },
+  "hamel": {
+    "source": "https://arxiv.org/pdf/1404.7131",
+    "doi": "https://doi.org/10.1038/nphoton.2014.218",
+    "nominal_intermediate_nm": 776,
+    "daughter_telecom_bandwidth_nm_FWHM_approx": 30,
+    "polarization_triples_minus": 4798,
+    "polarization_hours": 7.2
+  },
+  "proposed_two_bin_readout": {
+    "bin_separation_Hz": 25000000000,
+    "certified_halfwidth_Hz": 1000000000,
+    "visibility_min": 0.98,
+    "phase_error_bound_rad": 0.02,
+    "mean_spectral_acceptance_demo": 0.67
+  },
+  "SI_exact": {"c_m_s": 299792458,"h_J_s":6.62607015e-34,"e_J_per_eV":1.602176634e-19}
+}

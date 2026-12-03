@@ -1,0 +1,30 @@
+{
+  "thermal_model": "../2124/inputs.json",
+  "thermal_certificate": "../2124/results.json",
+  "path_calibration": "../2126/inputs.json",
+  "local_source": [
+    0,
+    0,
+    0
+  ],
+  "local_receiver": [
+    4,
+    1,
+    0
+  ],
+  "read_edge": [
+    [
+      4,
+      0,
+      0
+    ],
+    [
+      4,
+      1,
+      0
+    ]
+  ],
+  "treatment": "after preparation switch off bath; a read-only degenerate initial mark and a local energy store per addressed edge; every link compares only its own saved level; no live path record in an unused environment",
+  "clock_g_t_over_hbar": "pi",
+  "charge_manhattan_distance": 5
+}

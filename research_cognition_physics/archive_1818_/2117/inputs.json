@@ -1,0 +1,15 @@
+{
+  "base_shape": [256, 256],
+  "initial_link_spacing": 1.0,
+  "initial_speed_each_axis": 1.0,
+  "unit_conventions": "node mass=hbar=k_B=1; one initial hbar v/a equals one previous source energy unit",
+  "temperatures": [0.06, 0.12],
+  "linear_stretch": 1.25,
+  "matched_thermal_batches": 24,
+  "largest_mode_occupation_in_finite_bath": 256,
+  "fixed_speed_class": "same sites and masses; strength of every spring scales by rho^(-2)",
+  "fixed_springs_class": "same sites and masses; rest spacing follows independent support; dynamical spring constants unchanged",
+  "bath_and_clamp": "independent reversible isothermal preparation, calibrated gearing and work; zero global translation fixed in both protocols",
+  "parent_source": "../2112/results.json",
+  "mechanical_comparison": "../2114/results.json"
+}

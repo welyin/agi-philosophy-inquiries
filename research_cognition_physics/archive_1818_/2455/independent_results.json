@@ -1,0 +1,106 @@
+{
+  "round": 2455,
+  "independent": true,
+  "mean_initial": 0.25,
+  "thermal_ratio": 0.2,
+  "thermal_reset_exact_agreement": 0.666666666667,
+  "receipt_discrepancy_variance": 0.625,
+  "correlation_cost_fresh_pair_nats": 0.625503029423,
+  "reversible_free_energy_lower_bound_over_quantum": 0.388646883853,
+  "eight_level_AGREEMENT_without_scattering_overflow_conditioning": 0.666670080009,
+  "eight_level_fresh_pair_mutual_information": 0.625467508047,
+  "uniform_match_acceptance_ceiling_eight_levels": 1.02400262145e-05,
+  "four_mode_passive_heat_delivery": {
+    "1_to_0": {
+      "rest_three_gain_quanta": -0.1875,
+      "matched_control": 0.5625,
+      "difference": -0.75
+    },
+    "0_to_1": {
+      "rest_three_gain_quanta": 0.5625,
+      "matched_control": -0.1875,
+      "difference": 0.75
+    },
+    "0_to_0": {
+      "rest_three_gain_quanta": -0.1875,
+      "matched_control": -0.1875,
+      "difference": 0.0
+    },
+    "1_to_1": {
+      "rest_three_gain_quanta": 0.5625,
+      "matched_control": 0.5625,
+      "difference": 0.0
+    }
+  },
+  "parent_scatterers": [
+    {
+      "phase_over_pi": 0,
+      "mean_material_output": 0.243989466384,
+      "mean_field_receipt_and_cell_receipt": -0.0060105336156,
+      "field_receipt_variance": 0.0164153366759,
+      "thermal_cell_receipt_variance": 0.616020326091,
+      "excess_variance": 0.599604989415,
+      "ideal_vs_finite_bad_mass_union_ceiling": 2.77260855019e-05,
+      "bins": {
+        "-1": {
+          "probability_of_field_receipt": 0.0108387896668,
+          "probability_thermal_cell_agrees_given_receipt": 0.113357323208
+        },
+        "0": {
+          "probability_of_field_receipt": 0.983995317796,
+          "probability_thermal_cell_agrees_given_receipt": 0.673355348448
+        },
+        "1": {
+          "probability_of_field_receipt": 0.00501943681554,
+          "probability_thermal_cell_agrees_given_receipt": 0.566786616039
+        }
+      }
+    },
+    {
+      "phase_over_pi": 0.5,
+      "mean_material_output": 0.291936798306,
+      "mean_field_receipt_and_cell_receipt": 0.0419367983064,
+      "field_receipt_variance": 0.389729727609,
+      "thermal_cell_receipt_variance": 0.689663892512,
+      "excess_variance": 0.299934164902,
+      "ideal_vs_finite_bad_mass_union_ceiling": 3.233412239e-05,
+      "bins": {
+        "-1": {
+          "probability_of_field_receipt": 0.0953711959842,
+          "probability_thermal_cell_agrees_given_receipt": 0.139625048383
+        },
+        "0": {
+          "probability_of_field_receipt": 0.75001624643,
+          "probability_thermal_cell_agrees_given_receipt": 0.741106513259
+        },
+        "1": {
+          "probability_of_field_receipt": 0.118487767782,
+          "probability_thermal_cell_agrees_given_receipt": 0.698125241916
+        }
+      }
+    },
+    {
+      "phase_over_pi": 1,
+      "mean_material_output": 0.339884130228,
+      "mean_field_receipt_and_cell_receipt": 0.0898841302284,
+      "field_receipt_variance": 0.76764201182,
+      "thermal_cell_receipt_variance": 0.76790535221,
+      "excess_variance": 0.00026334039,
+      "ideal_vs_finite_bad_mass_union_ceiling": 4.26800127659e-05,
+      "bins": {
+        "-1": {
+          "probability_of_field_receipt": 0.125775093024,
+          "probability_thermal_cell_agrees_given_receipt": 0.153430133555
+        },
+        "0": {
+          "probability_of_field_receipt": 0.629042191056,
+          "probability_thermal_cell_agrees_given_receipt": 0.767181331199
+        },
+        "1": {
+          "probability_of_field_receipt": 0.159538103326,
+          "probability_thermal_cell_agrees_given_receipt": 0.767150667776
+        }
+      }
+    }
+  ]
+}

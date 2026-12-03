@@ -1,0 +1,64 @@
+{
+  "paper": "Koski, Kutvonen, Khaymovich, Ala-Nissila & Pekola (2015), On-Chip Maxwell’s Demon as an Information-Powered Refrigerator",
+  "doi": "10.1103/PhysRevLett.115.260602",
+  "paper_url": "https://arxiv.org/pdf/1507.00530",
+  "reference_equations": "Main Eqs. 1–5, Figs. 3–4 including captions, supplement Eqs. 6–9, Figs. S2–S3. Read printed numbers; no figure digitization.",
+  "experiment": {
+    "voltage_microV": 20,
+    "reported_current_fA": 600,
+    "estimated_system_aW": -6,
+    "estimated_demon_aW": 19,
+    "repetitions_fig4": 210,
+    "demon_base_K": 0.055,
+    "system_base_reference_K": 0.077,
+    "system_base_model_fit_K": 0.062,
+    "Sigma_W_m3_K5": 4000000000,
+    "demon_total_copper_dimensions_m": [
+      4,
+      0.0000032,
+      1.5e-7,
+      2e-8
+    ],
+    "gate_on": [
+      0.5,
+      0.5
+    ],
+    "gate_off": [
+      0.5,
+      0
+    ],
+    "uncertainty": "All quoted device scales and working-point powers/current are rounded nominal values; no joint uncertainty for this test is printed."
+  },
+  "geometry_note": "Two parallel zero-voltage demon junctions, each about 85 kOhm; four normal-metal volumes in demon total. System lead, island, lead need not have a common electronic temperature.",
+  "diagnostics": {
+    "old_sector_K": 0.07,
+    "prepared_deadline_ns": 10,
+    "snapshot_lag_ns": 0.1,
+    "counter_bracket_scale": [
+      0.4,
+      0.43
+    ],
+    "system_K_bracket": [
+      0.045,
+      0.095
+    ],
+    "demon_K_bracket": [
+      0.05,
+      0.075
+    ],
+    "current_sensitivity_fA": [
+      550,
+      575,
+      600,
+      625,
+      650
+    ],
+    "gate_off_temperature_K": [
+      0.055,
+      0.06
+    ],
+    "off_system_temperature_ceiling_K": 0.077
+  },
+  "history": "../../archive_1046_1062/_shared/autonomous_feedback/results.json",
+  "history_use": "Published J/kB, E_s/kB, E_d/kB, R_s, R_d and SI constants; compare diagnostic I and heat at both sectors 70 mK."
+}

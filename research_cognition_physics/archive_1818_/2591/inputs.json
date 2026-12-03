@@ -1,0 +1,43 @@
+{
+  "round": 2591,
+  "units": "hbar=1, one lattice spacing; J is the independently common energy unit",
+  "roles": {
+    "A": "neutral parent clock in one resolved internal line",
+    "C": "clock daughter, charge opposite to B",
+    "B": "compensating daughter; its center of mass is free in the additive open branch"
+  },
+  "free": {
+    "t_B": 1,
+    "t_C": 0.5,
+    "e_B": 2,
+    "e_C": 3,
+    "wait": 1,
+    "held_total_p_over_pi": [
+      0,
+      1
+    ],
+    "relative_site_counts": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "periodic_counterexample_sites": 12
+  },
+  "bound": {
+    "attraction_U": 3,
+    "half_relative_window": 4,
+    "explicit_parent": "2x2 orbitals; diagonals +U,-U; intracell and intercell off-diagonals 2 s t_B, 2 s t_C",
+    "ramp_duration": 12,
+    "ramp_steps": 192,
+    "ramp_p_over_pi": [
+      0,
+      0.5,
+      1
+    ],
+    "simulation_relative_half_length": 14,
+    "universal_leakage_target_per_ramp": 0.01
+  },
+  "evidence": "analytic quantum lattice model and numerical checks; no laboratory data"
+}

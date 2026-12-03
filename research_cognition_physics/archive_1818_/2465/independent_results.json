@@ -1,0 +1,49 @@
+{
+  "round": 2465,
+  "units": "fixed dimensionless area, energy, charge, clock and k_B",
+  "open_chart": {
+    "area": [
+      1,
+      2
+    ],
+    "charge": [
+      0,
+      1
+    ],
+    "sigma": 1,
+    "amplitude": 0.001,
+    "radial_T_over_kappa": 1,
+    "r_dV_dM": -0.039788735773
+  },
+  "strict_stability": {
+    "hpp_upper": 0.473741011252,
+    "hessian_determinant_floor": 0.578776966243
+  },
+  "blind_data": {
+    "charge_stations": [
+      0,
+      0.5,
+      1
+    ],
+    "example_straight_segments": 36,
+    "analytical_scope": "all straight segments with endpoints at the three registered charges"
+  },
+  "held_out": {
+    "fixed_area": 1.5,
+    "charge_from_to": [
+      0,
+      0.125
+    ],
+    "entropy_excess": 0.001,
+    "reversible_heat_excess": 0.0025,
+    "work_excess": -0.0025,
+    "local_work_force_excess_at_q_1_over_16": -0.033321622036
+  },
+  "finite_scan_design": {
+    "mesh_spacing": 0.025,
+    "certified_charge_second_derivative": 0.08,
+    "normalized_segment_entropy_error": 0.0002,
+    "pointwise_residual_bound": 0.0012,
+    "applies_to": "separate design with the stated curvature bound, not the sine witness"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "round": 2299,
+  "source_o4": {
+    "authors": "F. Aubin et al.",
+    "source": "https://doi.org/10.1088/1361-6382/ad869c",
+    "full": "https://arxiv.org/html/2406.10028v3",
+    "locations": "sections 2, 3.1, 4.2–4.7, 5.1–5.5 and 6, Fig. 7 caption and Table 1",
+    "geometry": {
+      "near_m": 1.7,
+      "far_m": 2.1,
+      "phi_deg": 34.5,
+      "nominal_twist_deg": 12,
+      "measured_null_setpoint_deg": 89.7,
+      "setpoint_tolerance_deg": 0.1,
+      "rotor_diameter_m": 0.208,
+      "sector_axial_length_m": 0.1044,
+      "sector_opening_deg": 90
+    },
+    "observations": {
+      "null_amplitude_over_similar_nominal": 0.001,
+      "near_nominal_pair_systematic_pct": 0.17,
+      "far_nominal_pair_systematic_pct": 0.23,
+      "near_null_lab_magnetic_bound_pct": 0.005,
+      "near_null_support_estimate_pct": 0.001,
+      "nominal_shielded_al_far_magnetic_bound_pct": 0.2
+    }
+  },
+  "mirror": {
+    "diameter_m": 0.35,
+    "thickness_m": 0.2,
+    "link": "https://doi.org/10.3390/galaxies10010028",
+    "scope": "Nominal uncut uniform cylinder for independent integration. Actual mirror has flats, ears, and suspension."
+  },
+  "swap": {
+    "source": "https://publication-theses.unistra.fr/public/theses_doctorat/2024/SYX_Antoine_2024_ED182.pdf",
+    "author": "Antoine Syx (Université de Strasbourg, 2024)",
+    "locations": "Ch. 9, Table 9.3, Table 9.7 and Sec. 9.4; Fig. 7.13 caption for the null comparison",
+    "date": "2024-05-28",
+    "near_stable_ids": [
+      "R4-12",
+      "R4-14"
+    ],
+    "far_before_ids": [
+      "R4-02",
+      "R4-03"
+    ],
+    "far_after_ids": [
+      "R4-10",
+      "R4-15"
+    ],
+    "geometry_model_hinj_table93": {
+      "near_before": 1.13917e-18,
+      "near_after": 1.13917e-18,
+      "far_before": 9.58405e-19,
+      "far_after": 4.93321e-19
+    },
+    "reported_far_near_offset_pct": [
+      -0.133,
+      0.081
+    ],
+    "stat_pct": [
+      0.003,
+      0.006
+    ],
+    "post_pair_sys_pct": [
+      0.134,
+      0.129
+    ],
+    "post_far_minus_near_sys_pct": 0.162,
+    "corroborating_same_observatory": "https://arxiv.org/html/2607.19273v1"
+  },
+  "numerics": {
+    "grid_checks": [
+      [
+        3,
+        16
+      ],
+      [
+        5,
+        24
+      ]
+    ],
+    "probe_displacements_deg": [
+      -0.4,
+      0.4
+    ],
+    "amplitude_units": "signed Newtonian longitudinal 2f force divided by its value at 12 degrees, equal masses and survey within each comparison"
+  }
+}

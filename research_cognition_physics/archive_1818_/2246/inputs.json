@@ -1,0 +1,47 @@
+{
+  "round": 2246,
+  "ptb_early": {
+    "source": "Camarota et al., Metrologia 49 (2012) 8, sections 3–5, table 1, figure 5 and 8 captions; paper uses the 2010 CODATA and V90 convention.",
+    "url": "https://arxiv.org/pdf/1107.1616",
+    "ramp_electron_commands": 31195136,
+    "ramp_transfer_frequency_Hz": 500000,
+    "nominal_plateau_magnitude_V": 2.5,
+    "hold_seconds": 15,
+    "bridge_pF": 1.000070,
+    "bridge_uncertainty_pF": 0.000001,
+    "e_historical_C": 1.602176565e-19,
+    "Q_S_rounded_C": 1.6021761e-19,
+    "K_J90_GHz_per_V90": 483597.9,
+    "K_J_historical_GHz_per_V": 483597.870,
+    "published_Q_S_over_e_minus_one_ppm": -0.31,
+    "common_type_B_ppm": 1.29,
+    "four_run_scatter_of_mean_ppm": 1.05,
+    "total_standard_uncertainty_ppm": 1.66,
+    "shuttle_gate_seconds": 300,
+    "shuttle_observed_errors": 56,
+    "shuttle_relative_error_before_figure8_ramp": 5e-7,
+    "leakage_test_V": 10,
+    "leakage_test_seconds": 1800,
+    "estimated_leakage_resistance_lower_ohm": 1e21
+  },
+  "nist": {
+    "source": "Keller et al., Metrologia 44 (2007) 505, equation 12 and table 1; distinct from the PTB capacitors and data.",
+    "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=32798",
+    "C0_over_CECCS_minus_one_ppm": -0.10,
+    "standard_uncertainty_ppm": 0.92,
+    "bridge_frequency_Hz": 1000
+  },
+  "ptb_late": {
+    "source": "Scherer et al., Metrologia 54 (2017) 322, sections 3.1, 3.3, table 1, appendices G,H. Improved use of same SET device in later campaign.",
+    "url": "https://arxiv.org/pdf/1701.04759",
+    "day11_bridge_frequency_Hz": 1233,
+    "absolute_ECCS_bridge_difference_ppm": 1.2,
+    "bridge_accuracy_budget_ppm": 0.03,
+    "cold_frequency_scan_peaks_order_ppm": 10
+  },
+  "prospective": {
+    "smooth_nonlinearity": "1/10000",
+    "sample_fraction_of_voltage": "1/2",
+    "signed_mesh_segments": [1, 2, 4, 8, 32]
+  }
+}

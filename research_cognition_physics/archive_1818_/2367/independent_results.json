@@ -1,0 +1,55 @@
+{
+  "author_primary": "10.1109/TASC.2021.3053506",
+  "apparatus_report_approx": {
+    "primary_eV": 3.06,
+    "infill_eV": 1.66,
+    "satellite_amplitude_coefficient": 0.00045,
+    "infill_width_eV_FWHM": 0.5,
+    "TES3_optical_couplings_two_cooldowns": [
+      0.024,
+      0.2
+    ]
+  },
+  "sharp_variance_floor_coefficients": {
+    "before": 0.024590163934,
+    "after": 0.25,
+    "coefficient_ratio_only_at_fixed_slope_and_flux": 10.166666667
+  },
+  "two_models_equal_slope": {
+    "target_mean": 10.0,
+    "measured_slope_example": 0.02,
+    "variance_spread_eV2": 0.0093636,
+    "variance_single_source_eV2": 0.0374544,
+    "identical_centroid_shift_eV": 0.612
+  },
+  "proposed_not_observed": {
+    "satellite_window_eV": [
+      1.2,
+      2.2
+    ],
+    "weak_gain_cap": 0.05,
+    "maximum_noise_except_rare_tails_eV": 0.6,
+    "rare_tail_probability_bound": 1e-07,
+    "minimum_other_hits": 4,
+    "examples": [
+      {
+        "target_mean": 0.005,
+        "unmonitored_mean_cap": 0.02,
+        "poisson_tail": 6.5608838317e-09,
+        "all_start_weak_only_upper": 1.0656088383e-07,
+        "hypothetical_observed_1ppm_excess_floor": 8.9343911617e-07
+      },
+      {
+        "target_mean": 0.01,
+        "unmonitored_mean_cap": 0.04,
+        "poisson_tail": 1.0330957771e-07,
+        "all_start_weak_only_upper": 2.0330957771e-07,
+        "hypothetical_observed_1ppm_excess_floor": 7.9669042229e-07
+      }
+    ]
+  },
+  "single_parent_conditional": {
+    "satellite_to_parent_energy_ratio": 0.54248366013,
+    "parent_minus_satellite_eV": 1.4
+  }
+}

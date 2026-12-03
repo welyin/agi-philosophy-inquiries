@@ -1,0 +1,70 @@
+{
+  "round": 2445,
+  "units": "L0=sqrt(A0), ti=sqrt(Ms/sigma_initial_word)",
+  "source_normalization": "u times sigma_initial_word times ti divided by force impulse",
+  "gate_including_timing_error": [
+    0.24475,
+    0.24525
+  ],
+  "normalized_fast_signal_lower_bound": 0.4791658347,
+  "events": {
+    "-1": {
+      "A_over_A0": 1.0901684401,
+      "c_over_L0_per_ti": 1.0441113159,
+      "external_point_arrival_over_ti": 0.2394380716,
+      "comoving_quarter_width_arrival_over_ti": 0.25,
+      "external_earliest_any_response_including_speed_errors": 0.2370484701,
+      "external_latest_all_source_support_connected": 0.2428372507,
+      "physical_front_area_over_A0": 0.2055775314,
+      "front_fraction_of_current_area": 0.188574099,
+      "normalized_disk_and_pulse_response_nominal": 3.207153849,
+      "uniform_force_injected_energy_bound_over_Ms_L0_squared_per_ti_squared": 1.73506e-05
+    },
+    "0": {
+      "A_over_A0": 1.0,
+      "c_over_L0_per_ti": 1.0,
+      "external_point_arrival_over_ti": 0.25,
+      "comoving_quarter_width_arrival_over_ti": 0.25,
+      "external_earliest_any_response_including_speed_errors": 0.24750499,
+      "external_latest_all_source_support_connected": 0.25350501,
+      "physical_front_area_over_A0": 0.188574099,
+      "front_fraction_of_current_area": 0.188574099,
+      "normalized_disk_and_pulse_response_nominal": 0.0,
+      "uniform_force_injected_energy_bound_over_Ms_L0_squared_per_ti_squared": 1.59155e-05
+    },
+    "1": {
+      "A_over_A0": 0.9098315599,
+      "c_over_L0_per_ti": 0.9538509108,
+      "external_point_arrival_over_ti": 0.2620954671,
+      "comoving_quarter_width_arrival_over_ti": 0.25,
+      "external_earliest_any_response_including_speed_errors": 0.2594797439,
+      "external_latest_all_source_support_connected": 0.2657216742,
+      "physical_front_area_over_A0": 0.1715706667,
+      "front_fraction_of_current_area": 0.188574099,
+      "normalized_disk_and_pulse_response_nominal": 0.0,
+      "uniform_force_injected_energy_bound_over_Ms_L0_squared_per_ti_squared": 1.44804e-05
+    }
+  },
+  "all_source_directions": [
+    {
+      "prepared_thermal_source_axis": 1,
+      "Q1_over_gap_probabilities": {
+        "-1": 0.1052596814,
+        "0": 0.7762337848,
+        "1": 0.1185065338
+      },
+      "external_gate_response_given_sent_and_all_heat_starts": 0.1052596814,
+      "joint_sent_and_gate_response_fair_send": 0.0526298407
+    },
+    {
+      "prepared_thermal_source_axis": -1,
+      "Q1_over_gap_probabilities": {
+        "-1": 0.0787659767,
+        "0": 0.8557148989,
+        "1": 0.0655191244
+      },
+      "external_gate_response_given_sent_and_all_heat_starts": 0.0787659767,
+      "joint_sent_and_gate_response_fair_send": 0.0393829884
+    }
+  ]
+}

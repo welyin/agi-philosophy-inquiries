@@ -1,0 +1,61 @@
+{
+  "round": 2587,
+  "model": {
+    "sites": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "fermionic_orbital_order": "site major; spin 0 then 1",
+    "initial_hole": 0,
+    "initial_spins_on": [
+      1,
+      2,
+      3
+    ],
+    "detector": "all n_2=0; monitor separately whether any site is doubly occupied",
+    "U_over_J": 8,
+    "J_time_over_hbar": 1,
+    "release_bonds": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "hold_bonds": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "flux": 0
+  },
+  "dimer": {
+    "U_over_J": 8,
+    "hot_beta_times_gap": "ln 2",
+    "cold_beta_times_gap": "ln 4",
+    "initial_occupations": [
+      1,
+      1
+    ],
+    "cold_and_hot_independent": true
+  },
+  "data_status": "Synthetic finite Hamiltonian and operational predictions. Dehollain et al. is a related experimental platform; no original event counts, assumed exchange pulses, or reservoir observations are borrowed."
+}

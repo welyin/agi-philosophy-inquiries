@@ -1,0 +1,65 @@
+{
+  "round": 2646,
+  "units": "hbar=c=k_B=1; thermal length ell=1/T",
+  "sector": "one TM_mn0 oscillator for each positive pair m,n; zero-point term subtracted; mu=0 Bosonic Fock equilibrium",
+  "threshold_K": 22,
+  "zeta_3": 1.2020569031595942,
+  "paths": {
+    "isotropic_expansion": {
+      "initial": [
+        12,
+        8
+      ],
+      "final": [
+        18,
+        12
+      ],
+      "temperature": 1
+    },
+    "area_preserving_shear": {
+      "initial": [
+        18,
+        12
+      ],
+      "final": [
+        24,
+        9
+      ],
+      "temperature": 1
+    },
+    "different_temperature": {
+      "initial": [
+        12,
+        8
+      ],
+      "final": [
+        18,
+        12
+      ],
+      "temperature": 0.7
+    }
+  },
+  "square_sides": [
+    8,
+    16,
+    32,
+    64,
+    96
+  ],
+  "scan_temperatures": [
+    0.7,
+    1,
+    1.4
+  ],
+  "scan_square_side": 24,
+  "quadrature_orders": [
+    20,
+    36
+  ],
+  "finite_steps": [
+    4,
+    16,
+    64
+  ],
+  "target_entropy_production": 0.1
+}

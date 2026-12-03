@@ -1,0 +1,23 @@
+{
+  "inherited_pair": "../1881/inputs.json",
+  "colour_dim": 3,
+  "mobile_centre_charge": 1,
+  "sites": ["B", "U1", "U2", "V1", "V2"],
+  "oriented_edges": [[0,1],[1,2],[2,0],[0,3],[3,4],[4,0]],
+  "single_loop": "three complete forward hops, then the inverse of the same three zero-setting hops",
+  "conditional_denominator": "one actual ready colour/conjugate pair, normalized colour marginal I/3, path control ready; include all subsequent outcomes",
+  "hopping_energy_J": 1,
+  "hbar": 1,
+  "logarithm_phases_over_2pi": [0, 0.3333333333333333, -0.3333333333333333],
+  "held_out_pulse_settings_U_V": [[1,1],[1,0.5]],
+  "material_port_controls": "U(1) cycles the three basis rays; V(s) resolved relative eigenphases. Controls and the full loop paths admit a common fixed base frame.",
+  "bounds_per_orientation": {
+    "initial_colour_trace_distance": 0.01,
+    "each_whole_path_isometry_norm_error": 0.01,
+    "order_dependent_coherence_gain_complex_drift": 0.02,
+    "absolute_readout_probability_error": 0.005,
+    "common_gain_real_lower": 0.90,
+    "independent_ready_trials_per_orientation": 128,
+    "two_sided_sampling_failure": 0.05
+  }
+}

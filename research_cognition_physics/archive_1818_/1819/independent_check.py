@@ -127,6 +127,20 @@ def evaluate():
         minus_energy = np.vdot(YZERO.conj(), energy @ YZERO.conj()).real
         record_error = abs(plus_energy - minus_energy) / 2
         equal(record_error**2 + dynamical_error**2, .25)
+    # At the optimal joint calibration, the terminal record has the worst
+    # error over the entire exchange. Obtain it from the actual partial swap.
+    best_axis = np.array([0, 1, 1]) / np.sqrt(2)
+    energy = I / 2 - pauli(best_axis)
+    swap = np.eye(4)[[0, 2, 1, 3]]
+    zero = I[:, 0]
+    pulse_errors = []
+    for angle in np.linspace(0, np.pi / 2, 31):
+        pulse = np.cos(angle) * np.eye(4) - 1j * np.sin(angle) * swap
+        outputs = [pulse @ np.kron(state, zero) for state in (YZERO, YZERO.conj())]
+        qdiff = [np.vdot(v, np.kron(I, energy) @ v).real for v in outputs]
+        pulse_errors.append(abs(qdiff[0] - qdiff[1]) / 2)
+        equal(pulse_errors[-1], np.sin(angle)**2 / (2 * np.sqrt(2)))
+    equal(max(pulse_errors), 1 / (2 * np.sqrt(2)))
     return {
         "original_topic40_and_topic49_ready_maps_equal": True,
         "leaf_counts": list(range(2, 7)),
@@ -140,6 +154,7 @@ def evaluate():
         "transverse_joint_generator_example_has_zero_marginal_traces": True,
         "same_port_spectral_axes_checked_at_unit_gap": 24,
         "squared_sum_of_two_optimal_endpoint_errors_per_gap_squared": .25,
+        "partial_swap_pulses_checked_at_equal_error_axis": 31,
     }
 
 

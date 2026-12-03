@@ -1,0 +1,83 @@
+{
+  "preparation": {
+    "material_code": "2172/2173 d1=symmetric logical 0; d0=antisymmetric logical 1, first two physical leaves",
+    "source": "one returned 3-rung bank in level 1, two empty resonant clock rails r,b; lift bank excitation into r and split toward b by pi/6",
+    "bath_eigenweight": "1/4",
+    "heat_word": "../2174/inputs.json",
+    "heat_rounds": 2,
+    "cos2_per_round": "1/2",
+    "phase_model": "z=exp(i phi) acquired only by the relative trajectory and independent of the electronics of the receiver",
+    "filter_spare": "one empty equal-gap rail"
+  },
+  "native": {
+    "site_masks": [
+      4,
+      2,
+      1
+    ],
+    "site_names": [
+      "material_A",
+      "material_B",
+      "used_thermal_b"
+    ],
+    "bank_initial_final": 0,
+    "pulse_angles": [
+      "-0.89965158508227",
+      "-0.63585796793737",
+      "1.31490344014630",
+      "0.78587910519794",
+      "-0.26337826802563",
+      "-1.25684255270134",
+      "-1.08839875214025",
+      "0.99659911318681",
+      "-1.11270519072481",
+      "1.79408387318244",
+      "-0.20038170844112",
+      "1.76746262583736",
+      "-0.38233117215383",
+      "-0.26438527495700",
+      "0.69890479212959",
+      "0.22110736913557",
+      "-1.50755384842535",
+      "-0.12957102503343",
+      "-1.27691704346438",
+      "1.59255152612710",
+      "-1.68110153640707",
+      "-1.04961476817264",
+      "-0.77057543450917",
+      "0.53680777234110",
+      "0.83313577050998",
+      "-0.88223052138779",
+      "0.96353528899164",
+      "1.41323322294231",
+      "0.31965328901112",
+      "-1.52203701423173",
+      "1.11709267779024",
+      "-0.48107810457371",
+      "0.23965147269276",
+      "-0.20763697466375",
+      "0.75196637880103",
+      "-2.21101942858334",
+      "0.61935503332285",
+      "0.67275344460048",
+      "3.09375122118054",
+      "0.02083033099426",
+      "1.16236264507639",
+      "-0.17443347740978",
+      "0.70864553376073",
+      "0.35771989804048",
+      "-0.17478884011629"
+    ]
+  },
+  "holdout": {
+    "blind_phases_over_pi": [
+      "1/2",
+      "-1/2"
+    ],
+    "joint_observable": "logical X times old-partner Y",
+    "max_phase_error_radians": "1/5",
+    "drift_spoof": "independent equal 0/pi shift at receiver",
+    "zero_page_delivery_model": "independent of rails and old logical state conditional on actual string; expired or any positive history makes no timely exact certificate"
+  },
+  "denominator": "all prior-ready encoded roots with named empty resonant rails, returned real bank, arrived hardware and input-independent phase challenge; late page or missing arm included in scores"
+}

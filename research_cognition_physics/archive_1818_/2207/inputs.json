@@ -1,0 +1,22 @@
+{
+  "round": 2207,
+  "old_gibbs_probabilities": [0.52, 0.45, 0.02, 0.01],
+  "new_gibbs_probabilities": [0.55, 0.42, 0.025, 0.005],
+  "phases_in_units_of_pi": [0.0, 0.5, 1.0],
+  "beta": 1.0,
+  "normalized_energy_convention": "For the numerical witness E=-log(p)/beta and E'=-log(q)/beta. Both partition functions are one. Identity energy offsets can be restored analytically.",
+  "pair_trials_if_accepted": 2000,
+  "pair_interval_failure_probability": 0.05,
+  "test_seed": 2207,
+  "coherent_occupations_per_work_rail": 8,
+  "independent_binary_preparations": {
+    "old": [[0.97, 0.03], [0.54, 0.46]],
+    "new": [[0.97, 0.03], [0.56, 0.44]]
+  },
+  "scope": "Four branch labels of a charge-one excitation or an encoded pair of two-level counters, two balanced binary splits and a controlled relative phase. Prepared spectra are design inputs, not measurements. Pair probabilities condition on a prepared, accepted pair and calibrated readout.",
+  "sources": {
+    "work_experiment": "https://doi.org/10.1038/s41467-024-51263-3",
+    "four_port_experiment": "https://arxiv.org/abs/1205.4740",
+    "fidelity_definition": "https://arxiv.org/abs/1106.0979"
+  }
+}

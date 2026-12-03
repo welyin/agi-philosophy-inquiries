@@ -1,0 +1,174 @@
+{
+  "status": "Published baseline numbers and conditional predictions; no re-fit of archived raw rotor sweeps.",
+  "bare_circuit": [
+    {
+      "reported_Hz": 107,
+      "reader_admittance_ratio_G_over_omegaCr": 0.031647,
+      "open": {
+        "peak_Hz": 106.096,
+        "peak_voltage_ratio": 11.6611
+      },
+      "loaded": {
+        "peak_Hz": 106.087,
+        "peak_voltage_ratio": 8.4969
+      }
+    },
+    {
+      "reported_Hz": 175,
+      "reader_admittance_ratio_G_over_omegaCr": 0.041339,
+      "open": {
+        "peak_Hz": 174.039,
+        "peak_voltage_ratio": 9.9331
+      },
+      "loaded": {
+        "peak_Hz": 174.019,
+        "peak_voltage_ratio": 7.0289
+      }
+    },
+    {
+      "reported_Hz": 277,
+      "reader_admittance_ratio_G_over_omegaCr": 0.026117,
+      "open": {
+        "peak_Hz": 275.751,
+        "peak_voltage_ratio": 2.7254
+      },
+      "loaded": {
+        "peak_Hz": 275.746,
+        "peak_voltage_ratio": 2.543
+      }
+    },
+    {
+      "reported_Hz": 335,
+      "reader_admittance_ratio_G_over_omegaCr": 0.475089,
+      "open": {
+        "peak_Hz": 344.799,
+        "peak_voltage_ratio": 23.6401
+      },
+      "loaded": {
+        "peak_Hz": 335.256,
+        "peak_voltage_ratio": 2.128
+      }
+    }
+  ],
+  "heldout_fourth": {
+    "open_prediction_Hz": 346.96,
+    "loaded_prediction_Hz": 337.46,
+    "three_setting_fit_H": 259.74
+  },
+  "proposed_four_settings_field_rotor_Hz": [
+    [
+      107,
+      475
+    ],
+    [
+      107,
+      125
+    ],
+    [
+      175,
+      407
+    ],
+    [
+      175,
+      193
+    ]
+  ],
+  "slip_expansions": {
+    "inductive": {
+      "positive_slip_magnitudes_Hz": [
+        18,
+        232,
+        368,
+        582
+      ],
+      "coefficient_rows": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "zero_residual_weights": [
+        1,
+        1,
+        -1,
+        -1
+      ]
+    },
+    "resistive_per_Hz": {
+      "positive_slip_magnitudes_Hz": [
+        18,
+        232,
+        368,
+        582
+      ],
+      "coefficient_rows": [
+        [
+          0,
+          0,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "zero_residual_weights": [
+        1,
+        -1,
+        -1,
+        1
+      ]
+    }
+  },
+  "separate_quadrupole": {
+    "corotation_for_fixed_probe_Hz": 590.5,
+    "implied_P2_peak_Vrms_from_reported_ratio": 1.61216,
+    "initial_nominal_slip_range_Hz": [
+      -186,
+      -36
+    ],
+    "conditional_rotor_heat_per_net_EM_unit": [
+      0.0288,
+      0.169091
+    ],
+    "conditional_EM_per_removed_mechanical_unit": [
+      0.855365,
+      0.972006
+    ]
+  }
+}

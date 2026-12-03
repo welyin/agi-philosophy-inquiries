@@ -1,0 +1,71 @@
+{
+  "round": 2164,
+  "constants_SI": {
+    "h_Js": 6.62607015e-34,
+    "c_ms": 299792458,
+    "elementary_charge_C": 1.602176634e-19
+  },
+  "references": {
+    "optical": "https://doi.org/10.1103/PhysRevX.9.041007",
+    "optical_methods": "https://arxiv.org/pdf/1811.03038",
+    "compression": "https://doi.org/10.1038/nmat831",
+    "compression_full_text": "https://www.academia.edu/25767221/Properties_of_diamond_under_hydrostatic_pressures_up_to_140_GPa",
+    "independent_pressure_Raman": "https://doi.org/10.1103/PhysRevB.32.1423"
+  },
+  "occelli": {
+    "ambient_wavenumber_cm_inv": 1332.5,
+    "ambient_wavenumber_last_error": 0.3,
+    "ambient_isothermal_bulk_GPa": 446,
+    "bulk_last_error_GPa": 1,
+    "quadratic_fit_linear_coefficient_per_GPa": 2.83,
+    "linear_coefficient_last_error": 0.01,
+    "global_gamma": 0.97,
+    "global_gamma_last_error": 0.01,
+    "max_pressure_GPa": 140
+  },
+  "boppart": {
+    "published_linear_slope_per_GPa": 2.87,
+    "up_to_GPa": 27
+  },
+  "optical": {
+    "conditional_P1_model": 0.985,
+    "thermal_occupation": 0.0015,
+    "lifetime_ps": 3.9,
+    "lifetime_95_ps": [
+      3.6,
+      4.2
+    ],
+    "sample_thickness_m": 0.0003
+  },
+  "design": {
+    "window_ps": 2,
+    "pulse_delays_ps": [
+      1,
+      3
+    ],
+    "volume_strain_per_meter": 10000,
+    "calibration_tolerance_relative_example": 0.05,
+    "read_fraction_example": 0.1,
+    "daughter_response_over_parent": [
+      0,
+      1,
+      1.5
+    ],
+    "bounded_daughter_abs_over_parent": 2,
+    "short_windows_ps": [
+      0.5,
+      2
+    ],
+    "example_readout_kernel": [
+      0.37,
+      -0.62,
+      1.2
+    ],
+    "example_response_sample_times_ps": [
+      0.5,
+      2,
+      5
+    ]
+  },
+  "scope": "Near-ambient, clamped, mode-diagonal quasiharmonic contribution per occupation excess. Trials and actuator parameters in design are prospective. The quoted experimental uncertainties have not been combined or transferred between specimens."
+}

@@ -1,0 +1,32 @@
+{
+  "root_source": "../2009/independent_check.py",
+  "finite_material": {
+    "named_addresses": 3,
+    "onsite_energy": 3.0,
+    "equal_hopping_magnitude": 1.0,
+    "loop_phase_magnitude_over_pi": 0.5,
+    "beta": 0.4,
+    "acceptance_energy_floor": 0.0,
+    "norm_error_H_in_hopping_units": 0.03,
+    "clock_error_in_inverse_hopping_units": 0.015,
+    "source_knobs": [0.12, -0.08],
+    "dimensionless_energy_unit": "hopping; propagation time in hbar/hopping"
+  },
+  "lhcb": {
+    "source": "https://arxiv.org/pdf/2206.07622",
+    "publication": "https://doi.org/10.1103/PhysRevD.108.012008",
+    "integrated_luminosity_inverse_fb": 5.9,
+    "run_I_branching_fraction": {
+      "source": "https://arxiv.org/pdf/2010.11802#page=17",
+      "collection": "2011 and 2012, 3.0 inverse fb at 7 and 8 TeV",
+      "table_7_pi_KK_over_three_pi_central_stat_sys": [0.310, 0.008, 0.020]
+    },
+    "columns": "central raw charge asymmetry, statistical width, mean efficiency minus/plus, quoted width, published corrected asymmetry, three quoted widths",
+    "table_I_and_section_VI": {
+      "three_pi": [0.090, 0.004, 1.0354, 0.0037, 0.080, 0.004, 0.003, 0.003],
+      "pi_KK": [-0.132, 0.007, 0.9777, 0.0032, -0.114, 0.007, 0.003, 0.003]
+    },
+    "efficiency_corrected_yields_equations": [1, 2, 3, 4],
+    "hypothesis": "common parent production odds in matched kinematics; phase-space and charge acceptance calibrated separately for each mode"
+  }
+}

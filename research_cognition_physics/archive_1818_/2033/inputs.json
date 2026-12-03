@@ -1,0 +1,78 @@
+{
+  "source": {
+    "journal": "https://link.aps.org/pdf/10.1103/PhysRevLett.131.260401",
+    "author_supplement": "https://arxiv.org/html/2202.01109",
+    "si": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+    "experiment": "Maillette de Buy Wenniger et al., PRL 131, 260401 (2023); printed text pp. 260401-3, 260401-5, author supplement S.20, S.23, S.30-S.37. Values are published estimate and quoted marginal error, not independent repetitions."
+  },
+  "platform": {
+    "material": "InGaAs QD in micropillar cavity, cross-polarization rejection, fp-shaped reference from the driving laser",
+    "wavelength_nm": 925,
+    "excitation_ps": 7,
+    "repetition_MHz": 81,
+    "interpulse_delay_ns_reported": 12.5,
+    "resolution_ms": 100,
+    "scan_minutes_approx": 20,
+    "extrema_counts_per_side": 100
+  },
+  "rows": {
+    "5K": {
+      "self": [
+        0.975,
+        0.007
+      ],
+      "laser_hom": [
+        0.489,
+        0.003
+      ],
+      "laser_single": [
+        0.363,
+        0.004
+      ],
+      "single_photon_purity": [
+        0.926,
+        0.001
+      ],
+      "pi_g2": [
+        0.0284,
+        0.0008
+      ]
+    },
+    "20K": {
+      "self": [
+        0.594,
+        0.007
+      ],
+      "laser_hom": [
+        0.323,
+        0.007
+      ],
+      "laser_single": [
+        0.272,
+        0.004
+      ],
+      "single_photon_purity": [
+        0.58,
+        0.01
+      ],
+      "pi_g2": [
+        0.0228,
+        0.0008
+      ]
+    }
+  },
+  "test": {
+    "pulse_p1_example": 0.5,
+    "box_marginal_widths": [
+      0,
+      1,
+      2
+    ],
+    "weak_displacement_probe_photons": 0.01,
+    "availability": "assumed matched mode and stable reference for receiver predictions; no remote work data in paper"
+  },
+  "si": {
+    "h_Js": 6.62607015e-34,
+    "c_m_s": 299792458
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "study": {
+    "article": "A quantum diffractor for thermal flux",
+    "authors": "M. J. Martinez-Perez and F. Giazotto",
+    "doi": "10.1038/ncomms4579",
+    "author_manuscript": "https://arxiv.org/pdf/1310.0639",
+    "theory_doi": "10.1103/PhysRevB.88.094506",
+    "scope": "Published text, captions and Methods only. No trace point extraction. Thermometer currents follow final publication."
+  },
+  "constants": {
+    "planck_J_s": 6.62607015e-34,
+    "e_C": 1.602176634e-19,
+    "oe_to_mu0H_T": 0.0001
+  },
+  "A": {
+    "junction_electrodes": "Al S1/S2; S3 electrical series probe; normal Al0.98Mn0.02 source/drain",
+    "electrical_bath_mK": 240,
+    "length_um": 9,
+    "width_um": 0.3,
+    "film_thickness_nm": [
+      30,
+      80
+    ],
+    "critical_current_zero_nA": 140,
+    "junction_R_ohm": 870,
+    "bias_R_ohm": 430,
+    "source_R_ohm": 3500,
+    "drain_R_ohm": 3500,
+    "electrical_node_spacing_oe": 40,
+    "electrical_magnetic_thickness_printed_nm": 57,
+    "geometric_model_thickness_printed_nm": 59,
+    "thermal_fig3_bath_mK": 240,
+    "source_range_fig3_mK": [
+      400,
+      800
+    ],
+    "derivative_selected_source_mK": 545,
+    "figure4_source_mK_in_printed_order": [
+      770,
+      780,
+      880,
+      885,
+      920,
+      975
+    ],
+    "central_lobe_still_visible_above_bath_mK": 400,
+    "thermal_visibility_fades_bath_mK": 500,
+    "thermal_node_statement": "Fig. 3 caption reports drain-temperature minima at integer flux quanta corresponding to electrical critical-current minima. Fig. 4 reports symmetry and fading, not tabulated field positions.",
+    "thermometer_source_drain_pA_published": [
+      30,
+      70
+    ],
+    "thermometer_source_drain_pA_preprint": [
+      70,
+      30
+    ],
+    "heater_source_pW": [
+      2,
+      100
+    ],
+    "thermal_sweep_average": 30,
+    "fitted_thermal_amplitude_factor_range": [
+      0.1,
+      1
+    ],
+    "fitted_bias_flux_over_main_flux": 0.06666666666666667
+  },
+  "B_distinct": {
+    "period_oe": 37,
+    "junction_R_ohm": 580,
+    "bias_R_ohm": 480,
+    "source_R_ohm": 9500,
+    "drain_R_ohm": 14000
+  },
+  "proposal": {
+    "electric_nonzero_node_indices": [
+      1,
+      2,
+      3
+    ],
+    "node_windows_in_electrical_periods": [
+      0.1,
+      0.05
+    ],
+    "stencil_coefficients": [
+      -1,
+      4,
+      -6,
+      4,
+      -1
+    ],
+    "temperature_rows": "Two independently stationary S1,S2 temperature pairs, each above its signal floor. Each row uses its own wide first-node power measurement; bare shape is frozen from the electrical calibration and conditional rectangular model.",
+    "example_equal_abs_contrast_error_as_fraction_of_positive_wide_reading": 0.05
+  }
+}

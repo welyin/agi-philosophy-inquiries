@@ -1,0 +1,40 @@
+{
+  "round": 2652,
+  "duration": 256,
+  "station_spacing": 0.02,
+  "axis_projection_density": "normalized (1 - x^2/b^2)^4, |x|<=b",
+  "C_piece": "0 < (d+x+y)/T < 1/8",
+  "exact_rational_time_integral": true,
+  "gauss_nodes_per_projection": 12,
+  "gauss_agrees_with_exact_to": 1e-12,
+  "stations": [
+    {
+      "distance": 3.98,
+      "I0": 4.27578979504,
+      "I2": -0.00304730457111
+    },
+    {
+      "distance": 4.0,
+      "I0": 4.21220498639,
+      "I2": -0.00300229671849
+    },
+    {
+      "distance": 4.02,
+      "I0": 4.14987806789,
+      "I2": -0.00295817761427
+    }
+  ],
+  "exact_continuum_phase_rad": 3.1475312195,
+  "three_station_phase_estimate_rad": 3.14772765093,
+  "three_station_phase_minus_pi_rad": 0.00613499733953,
+  "exact_continuum_phase_minus_pi_rad": 0.00593856591205,
+  "finite_spacing_bias_rad": 0.000196431427479,
+  "fourth_derivative_abs_upper": 6.779183876,
+  "finite_spacing_abs_bias_rad_upper": 0.0002259727959,
+  "per_station_I0_error_allowance": 1e-08,
+  "center_I2_error_allowance": 1e-06,
+  "propagated_instrument_error_rad_upper": 0.0001010000001,
+  "total_abs_difference_to_continuum_rad_upper": 0.0003269727959,
+  "phase_distance_from_pi_upper_if_nominal_estimate_seen_rad": 0.006461970136,
+  "operational_scope": "Station estimates require separately calibrated finite clocks, local coupling, matching timing and repeated source preparations. No path observation in a gate trial. Instrument allowances are assumed experimental specifications."
+}

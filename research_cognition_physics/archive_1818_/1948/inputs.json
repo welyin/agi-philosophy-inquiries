@@ -1,0 +1,53 @@
+{
+  "resonator": {
+    "frequencies_GHz": [
+      28.4,
+      54.9,
+      80.2
+    ],
+    "loaded_ReZ_ohm": [
+      714,
+      209,
+      604
+    ],
+    "quality_factors": [
+      5,
+      8,
+      11
+    ],
+    "temperatures_K": [
+      0.02,
+      0.4,
+      0.58,
+      0.88,
+      0.95
+    ],
+    "high_line_abs_report_nV2_Hz": [
+      0.062,
+      0.005
+    ],
+    "low_line_effective_width_GHz": 6.66,
+    "source": "https://arxiv.org/pdf/1006.0892",
+    "journal": "https://doi.org/10.1103/PhysRevLett.105.166801",
+    "locators": "Fig.1b and Eq.1 independently driven impedance; Fig.2 and Eq.2–5 equilibrium; p.3 reports third-line absolute spectral density over 20–950 mK. Same device, shared calibration."
+  },
+  "counterexample": {
+    "name": "Proposed single-shot frequency-separated two-mode on/off counter, not data of Fig.2",
+    "working_T_K": 0.95,
+    "efficiencies": [
+      0.5,
+      0.5
+    ],
+    "terms": 80
+  },
+  "original": {
+    "birth": "../1935/check.py",
+    "routed_gate": "../1938/check.py",
+    "preparation": "../1935/inputs.json",
+    "frozen_result": "../1938/results.json"
+  },
+  "constants": {
+    "planck_J_s": 6.62607015e-34,
+    "boltzmann_J_K": 1.380649e-23
+  }
+}

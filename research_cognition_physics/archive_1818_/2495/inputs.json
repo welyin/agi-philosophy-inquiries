@@ -1,0 +1,20 @@
+{
+  "round": 2495,
+  "previous": "../2493/results.json",
+  "model": "Two binary receipts give separate quarter-turn commands to the same pair of counter-rotating balanced rotors. Settled finite-baseline acceleration-gradient difference is read blindly.",
+  "model_parameters": {
+    "mass_per_bead_kg": 1.0,
+    "arm_radius_m": 0.1,
+    "half_vertical_separation_m": 0.04,
+    "probe_height_m": 0.3,
+    "gradiometer_baseline_m": 0.02,
+    "G_m3_per_kg_s2": 6.674215e-11
+  },
+  "G_provenance": "Gundlach & Merkowitz, PRL 85, 2869 (2000), historical central measurement used as a declared example calibration. This does not describe their apparatus.",
+  "references": [
+    "https://doi.org/10.1103/PhysRevLett.47.979",
+    "https://arxiv.org/abs/gr-qc/0006043"
+  ],
+  "calibration_order": ["00","01","10","11"],
+  "hypotheses": ["Use all original launches, including no receipts; do not read finer emission directions.", "Observation time is fixed after completion and settling for all four commanded moves.", "Rods and counterweights are symmetric; support, work store and switches have independently bounded or calibrated phase-dependent gradients.", "Gravity is an independent weak-field, quasistatic transfer calibration at the settled source, not an inference about pre-detection quantum curvature."]
+}

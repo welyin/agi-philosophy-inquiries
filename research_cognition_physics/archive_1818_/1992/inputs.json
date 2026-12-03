@@ -1,0 +1,27 @@
+{
+  "slope_unit": "1e-9 per unit solar potential / c^2",
+  "potential_cosine_at_perihelion": 1.65e-10,
+  "alpha_sensitivity": {
+    "ion_E3_minus_E2": -6.95,
+    "ion_E3_minus_Cs": -8.78,
+    "neutral_Yb_minus_Cs": -2.52,
+    "historical_E3_minus_E2_check_only": -6.83
+  },
+  "calibration": {
+    "alpha_2023": [-2.4, 3.0],
+    "ion_E3_Cs_2021": [-40, 440]
+  },
+  "historical_alpha_2021_do_not_combine": [14, 11],
+  "holdout": {
+    "INRiM_local_Cs_2023": [0, 1200],
+    "NIST_international_PSFS_2019": [-800, 1400]
+  },
+  "neutral_only_offset_example": 4000,
+  "sources": {
+    "PTB_2023_annual_fit_and_E3_minus_E2": "https://doi.org/10.1103/PhysRevLett.130.253001",
+    "PTB_2021_table_II": "https://doi.org/10.1103/PhysRevLett.126.011102",
+    "NPL_2014_E3_and_Cs_sensitivity_coefficients": "https://arxiv.org/pdf/1407.0164",
+    "NIST_table_2_and_supplement": "https://tf.nist.gov/general/pdf/3014.pdf",
+    "INRiM_section_3_2": "https://doi.org/10.1088/1681-7575/accbc5"
+  }
+}

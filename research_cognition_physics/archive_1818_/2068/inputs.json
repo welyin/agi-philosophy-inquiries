@@ -1,0 +1,99 @@
+{
+  "stage": "2068",
+  "event": "Gaia19bld",
+  "source_angular_radius_muas_spectroscopic_model_A": [24.16, 0.40, 0.39],
+  "sources": {
+    "pionier": "https://doi.org/10.1038/s41550-021-01514-w",
+    "pionier_author_methods": "https://www2.iap.fr/users/cassan/resources/Gaia19bld/InterferometricGaia19bld.pdf",
+    "ground_photometry_table5": "https://doi.org/10.1051/0004-6361/202039542",
+    "spectroscopy": "https://doi.org/10.1051/0004-6361/202039548",
+    "gaia_alert_G_mags": "https://gsaweb.ast.cam.ac.uk/alerts/alert/Gaia19bld/"
+  },
+  "epochs": [
+    {
+      "date": "2019-07-12",
+      "jd_minus_2458000": [
+        677.4765,
+        677.4997
+      ],
+      "axis_deg": [
+        3,
+        2
+      ],
+      "eta_rho_over_u": [
+        0.95,
+        0.06
+      ]
+    },
+    {
+      "date": "2019-07-19",
+      "jd_minus_2458000": [
+        684.4656,
+        684.4803
+      ],
+      "axis_deg": [
+        120,
+        1
+      ],
+      "eta_rho_over_u": [
+        0.9,
+        0.01
+      ]
+    },
+    {
+      "date": "2019-07-21",
+      "jd_minus_2458000": [
+        686.4938
+      ],
+      "axis_deg": [
+        131,
+        1
+      ],
+      "eta_rho_over_u": [
+        0.65,
+        0.03
+      ]
+    }
+  ],
+  "gaia": [
+    {
+      "date": "2019-07-04 17:55:26",
+      "jd_minus_2458000": 669.25,
+      "G": 12.42
+    },
+    {
+      "date": "2019-07-18 13:19:22",
+      "jd_minus_2458000": 683.06,
+      "G": 10.53
+    },
+    {
+      "date": "2022-06-21 11:17:29",
+      "jd_minus_2458000": 1751.97,
+      "G": 14.82
+    }
+  ],
+  "source_models": "Cassan single-night extended-source squared-visibility fits. They use aH=0.45. Three a priori individual sets, never the fit to all dates. Radii of source not measured directly in these data.",
+  "budget": {
+    "extra_date_days": 0.01,
+    "relative_accel_per_day2": 0.0013,
+    "observer_offset_in_stellar_radii": 0.05,
+    "max_rho_in_Einstein_radii": 0.06,
+    "baseline_magnification": [
+      1,
+      1.001
+    ],
+    "G_magnitude_allowance_per_read": 0.02
+  },
+  "notes": "Budgets are conditions, not measured one-sigma systematics. A distant observer offset up to 0.0125 au, piE/rho <= 4 and angular orbital acceleration up to 0.000325 au/day^2 suffice for the stated parallax budgets for a physically rectilinear source. Other intrinsic relative acceleration must fit inside the same total bound. Rybicki table 5 includes Gaia data: input scale comparison only, not an independent second observation of the G record.",
+  "example_uniform": {
+    "axis_deg": [
+      -1,
+      120
+    ],
+    "eta": [
+      0.83,
+      0.92
+    ],
+    "rho": 0.032
+  }
+}

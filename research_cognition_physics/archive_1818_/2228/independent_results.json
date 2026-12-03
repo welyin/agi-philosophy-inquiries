@@ -1,0 +1,135 @@
+{
+  "source": "Pruchnik et al., Sci Rep 13, 466 (2023), Table 1 and Eqs. 4,5,8,9",
+  "doi": "10.1038/s41598-022-27369-3",
+  "measured_setpoint_V": [
+    1.5,
+    2,
+    2.5,
+    3,
+    3.5,
+    4,
+    4.5,
+    5
+  ],
+  "top_feedback_mV": [
+    80,
+    207,
+    301,
+    369,
+    477,
+    524,
+    549,
+    610
+  ],
+  "bottom_feedback_mV_magnitudes": [
+    66,
+    147,
+    257,
+    352,
+    440,
+    494,
+    542,
+    563
+  ],
+  "mechanical_gain_microN_per_A": 13.5,
+  "pN_per_mV": 0.224252491694,
+  "all_rows_pN_columns": [
+    "signed_odd",
+    "signed_even",
+    "model_B_direct",
+    "model_B_heat_top",
+    "model_B_heat_bottom"
+  ],
+  "all_rows_pN": [
+    [
+      16.3704318937,
+      1.56976744186,
+      15.178942532,
+      2.76125680356,
+      0.378278080158
+    ],
+    [
+      39.6926910299,
+      6.72757475083,
+      34.5863080512,
+      11.8339577296,
+      1.62119177211
+    ],
+    [
+      62.5664451827,
+      4.93355481728,
+      58.8217643317,
+      8.67823566834,
+      1.18887396621
+    ],
+    [
+      80.8430232558,
+      1.9061461794,
+      79.3962147452,
+      3.35295469004,
+      0.459337668764
+    ],
+    [
+      102.819767442,
+      4.14867109635,
+      99.6708312716,
+      7.29760726656,
+      0.999734926133
+    ],
+    [
+      114.144518272,
+      3.36378737542,
+      111.591326783,
+      5.91697886478,
+      0.810595886054
+    ],
+    [
+      122.329734219,
+      0.78488372093,
+      121.733989538,
+      1.38062840178,
+      0.189139040079
+    ],
+    [
+      131.524086379,
+      5.26993355482,
+      127.524086379,
+      9.26993355482,
+      1.26993355482
+    ]
+  ],
+  "fixed_side_gain_test": {
+    "uniform_independent_absolute_correction_mV_fraction": "31491/1445",
+    "uniform_independent_absolute_correction_mV": 21.7930795848,
+    "exactly_attainable_ratio": 1.09724238026,
+    "extremal_settings_V": [
+      2,
+      4.5
+    ],
+    "top_prediction_at_second_mV_using_first_ratio": 763.224489796,
+    "top_observed_at_second_mV": 549
+  },
+  "five_volt_account": {
+    "source_mW": 45.71,
+    "source_photons_per_second_at_nominal_1310nm": 3.01443403476e+17,
+    "rectangular_500ms_source_energy_J": 0.022855,
+    "intercepted_mW_with_nominal_overlap": 34.2825,
+    "ideal_normal_force_pN_with_printed_factors": 201.629168403,
+    "Eq5_left_side_with_its_rounded_inputs_mW": 22.4591651543,
+    "Eq5_printed_right_side_mW": 25.2,
+    "Table1_derived_last_cell_mW": 28.59,
+    "inferred_optical_mW_if_symmetric_optics_and_heat": 22.3627093589,
+    "required_overlap_with_printed_direction_if_symmetric": 0.489230132552,
+    "required_direction_with_printed_overlap_if_symmetric": 1.16075497605,
+    "feedback_resistive_power_in_lever_alone_microW_top_bottom": [
+      0.431236962064,
+      0.367344124237
+    ]
+  },
+  "proposed_same_device_time_gate": {
+    "maximum_duration_in_minimum_thermal_time": 0.1,
+    "steady_state_direct_force_difference_pN": 4,
+    "minimum_predicted_short_gate_mean_difference_pN": 3.80650327856,
+    "equal_error_halfwidth_for_touching_prediction_intervals_pN": 1.90325163928
+  }
+}

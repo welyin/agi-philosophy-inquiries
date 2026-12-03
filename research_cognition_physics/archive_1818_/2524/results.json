@@ -1,0 +1,146 @@
+{
+  "active_fraction": "4112/54745201",
+  "active_probability": 7.5111607e-05,
+  "single_signed_overlap_lower": 0.9999921,
+  "largest_size_certified_by_bound": 835,
+  "rows": [
+    {
+      "stations": 1,
+      "lower_R": 7.968687,
+      "expected_active": 7.5111607e-05,
+      "probability_any_active": 7.5111607e-05,
+      "joint_material_half_trace_bound": 5.1784206e-17
+    },
+    {
+      "stations": 10,
+      "lower_R": 7.9579165,
+      "expected_active": 0.00075111607,
+      "probability_any_active": 0.00075086224,
+      "joint_material_half_trace_bound": 2.5377722e-07
+    },
+    {
+      "stations": 100,
+      "lower_R": 7.8506106,
+      "expected_active": 0.0075111607,
+      "probability_any_active": 0.0074833024,
+      "joint_material_half_trace_bound": 2.7790009e-05
+    },
+    {
+      "stations": 835,
+      "lower_R": 7.0009093,
+      "expected_active": 0.062718191,
+      "probability_any_active": 0.060794099,
+      "joint_material_half_trace_bound": 0.0018843788
+    },
+    {
+      "stations": 836,
+      "lower_R": 6.9997849,
+      "expected_active": 0.062793303,
+      "probability_any_active": 0.060864644,
+      "joint_material_half_trace_bound": 0.0018888036
+    },
+    {
+      "stations": 1057,
+      "lower_R": 6.753354,
+      "expected_active": 0.079392968,
+      "probability_any_active": 0.076325877,
+      "joint_material_half_trace_bound": 0.0029871379
+    }
+  ],
+  "joint_two_active_probability": 5.6417534e-09,
+  "two_station_gap_tests": [
+    {
+      "one_flight_two_active_ZZ": -3.2949462e-06,
+      "independent_flights_two_active_ZZ": 1.7605442e-09,
+      "conditional_difference": -3.2967067e-06
+    },
+    {
+      "one_flight_two_active_ZZ": 2.9573276e-07,
+      "independent_flights_two_active_ZZ": 1.7605442e-09,
+      "conditional_difference": 2.9397221e-07
+    },
+    {
+      "one_flight_two_active_ZZ": -3.0155594e-06,
+      "independent_flights_two_active_ZZ": 1.7605442e-09,
+      "conditional_difference": -3.0173199e-06
+    }
+  ],
+  "refined_quarter_gap_test": {
+    "one_flight_two_active_ZZ": 2.9573247e-07,
+    "independent_flights_two_active_ZZ": 1.7605442e-09,
+    "conditional_difference": 2.9397193e-07
+  },
+  "fixed_type_ancestor": {
+    "inventory_per_rail": 1057,
+    "any_other_given_i": "87432377/1243528298496",
+    "two_specified_active": "2660521/503648841814272",
+    "last_guaranteed_marginal": 862,
+    "rows": [
+      {
+        "stations": 1,
+        "lower_R": 7.9686868,
+        "one_vs_separate_controllers_same_stock_bound": 0.0,
+        "one_vs_independent_stock_and_controllers_bound": 0.0
+      },
+      {
+        "stations": 2,
+        "lower_R": 7.967561846,
+        "one_vs_separate_controllers_same_stock_bound": 5.3e-09,
+        "one_vs_independent_stock_and_controllers_bound": 0.0037789335
+      },
+      {
+        "stations": 8,
+        "lower_R": 7.96081212,
+        "one_vs_separate_controllers_same_stock_bound": 1.479e-07,
+        "one_vs_independent_stock_and_controllers_bound": 0.1007659503
+      },
+      {
+        "stations": 100,
+        "lower_R": 7.857316324,
+        "one_vs_separate_controllers_same_stock_bound": 2.61483e-05,
+        "one_vs_independent_stock_and_controllers_bound": 1
+      },
+      {
+        "stations": 862,
+        "lower_R": 7.000101148,
+        "one_vs_separate_controllers_same_stock_bound": 0.0019602853,
+        "one_vs_independent_stock_and_controllers_bound": 1
+      },
+      {
+        "stations": 863,
+        "lower_R": 6.998976194,
+        "one_vs_separate_controllers_same_stock_bound": 0.0019648388,
+        "one_vs_independent_stock_and_controllers_bound": 1
+      },
+      {
+        "stations": 1057,
+        "lower_R": 6.780735059,
+        "one_vs_separate_controllers_same_stock_bound": 0.0029481377,
+        "one_vs_independent_stock_and_controllers_bound": 1
+      }
+    ]
+  },
+  "multiple_reflection_bound": {
+    "per_slab_transfer_norm_error": 0.00194546996,
+    "phase_error_allowance": 3.43816e-07,
+    "largest_iid_size_by_transfer_bound": 378893,
+    "R_at_largest_iid_size": 7.0000010322,
+    "R_at_next_iid_size": 6.9999984177,
+    "R_at_iid_stock_size": 7.935239487,
+    "mean_other_active_given_i_entire_stock": 0.074247277,
+    "stock_active_cutoff": 6,
+    "R_entire_fixed_stock_lower": 7.584314034,
+    "rearranged_same_stock": {
+      "initial_i": "4096/54745201",
+      "initial_f": "1048576/54745201",
+      "marginal_active_fraction": 0.019228571286093187,
+      "mean_active_in_stock": 20.324599849,
+      "variance_active_in_stock": 15.28069976,
+      "probability_at_least_ten_active_lower": 0.893534513,
+      "conditional_mean_other_active_given_f": 20.075258415,
+      "conditional_second_factorial_moment": 398.06102425,
+      "max_other_active_given_f": 182,
+      "each_site_R_certified": 7.260840927
+    }
+  }
+}

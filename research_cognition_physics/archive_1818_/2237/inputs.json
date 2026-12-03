@@ -1,0 +1,53 @@
+{
+  "round": 2237,
+  "sources": {
+    "water_first_report": "https://doi.org/10.1103/PhysRevLett.80.1142",
+    "water_values_authors": "https://doi.org/10.1051/epn:2000406",
+    "water_values_pdf": "https://www.europhysicsnews.org/articles/epn/pdf/2000/04/epn00406.pdf",
+    "mercury_final": "https://doi.org/10.1103/PhysRevD.74.082001",
+    "mercury_author_manuscript": "https://arxiv.org/pdf/gr-qc/0609027"
+  },
+  "water": {
+    "location": "Nolting et al., Europhysics News 31 (2000), pp. 26-27, water result and two one-standard-deviation components. Historic fitted coupling, not an independent CODATA value.",
+    "G_in_1e_minus_11": 6.6754,
+    "stat": 0.0005,
+    "sys": 0.0014,
+    "water_per_tank_kg_approx": 500,
+    "days": 20
+  },
+  "mercury": {
+    "location": "Schlamminger et al. (2006), Secs. II, III G--K, IV and V. Calculated mass geometry in ng under an explicitly conventional G (1986), separately from measured double difference.",
+    "G_conventional_in_1e_minus_11": 6.67259,
+    "geometry_signal_ng": [784687.8, 3.9, 2.6],
+    "measured_signal_ng": [784883.3, 12.2, 5.8],
+    "local_gravity_m_s2": 9.8072335,
+    "load_sweep_up_ug": [784.9121, 0.0125],
+    "load_sweep_down_ug": [784.8850, 0.0133],
+    "accepted_S2304": 8,
+    "flasks": 395,
+    "travel_m": 0.709,
+    "travel_standard_m": 0.000010,
+    "weighing_upper_lower_g_rounded": [12, 15],
+    "heater_section": "III K. Fixed field masses, one day, fitted amplitude and standard error in ng, measured temperature-contrast amplification, and additional temperature profiles. Sorption correction is already applied in Sec. V.",
+    "fixed_mass_heater_response_ng": [114, 40],
+    "heater_temperature_ratio_upper_lower_difference": [7.1, 9.2, 6.8],
+    "further_heater_profiles": 4
+  },
+  "inventory": {
+    "location": "2006 Tables II--IV. Effective central shape parameters and mass explicitly approximate. Errors for unconditioned geometry, weighing and sample density in original units. Residual chi-squares of the two individual constrained fits.",
+    "approx_m_kg": 6760,
+    "approx_r_R_h_mm": [60, 498, 650],
+    "u_r_R_h_um": [1.1, 9.0, 24.0],
+    "u_mass_g_table_IV": 14.8,
+    "density_g_cm3": 13.54,
+    "u_density_microgram_cm3": 40.6,
+    "chi2_upper_lower": [0.27, 1.18]
+  },
+  "external_design": {
+    "scope": "Prospective independently surveyed clearances about fixed plane in inter-tank gap (not observed by the 2006 experiment). A rigid vertical translation of both contents, all positive, outward; empty-fixture, displaced air and other backgrounds separately controlled.",
+    "maximum_abs_z_m": 2.0,
+    "maximum_cyl_radius_m": 0.6,
+    "readout_radii_m": [10.0, 20.0],
+    "example_endpoint_invisible_force_ng": 50.0
+  }
+}

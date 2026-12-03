@@ -1,0 +1,99 @@
+{
+  "round": 2443,
+  "units": "gap and Boltzmann constant set to one; fixed physical area unit",
+  "one_route_minimum_fraction": 0.8164965809,
+  "all_balanced_routes_minimum_fraction": 0.9428090416,
+  "frames": [
+    {
+      "slopes": [
+        0.129756512,
+        -1.2844570504,
+        -0.5773502692
+      ],
+      "frozen_stiffness": 0.3773015353,
+      "equilibrated_stiffness": 0.0692361218,
+      "thermal_softening_fraction": 0.8164965809,
+      "equilibrium_entropy_slope": 0.1849264513,
+      "transfers": [
+        {
+          "direction": "0_to_1",
+          "actual_energy_into_1_per_transfer": 1.0,
+          "area_entropy_energy_per_transfer": 1.0
+        },
+        {
+          "direction": "2_to_1",
+          "actual_energy_into_1_per_transfer": 1.0,
+          "area_entropy_energy_per_transfer": 0.5
+        },
+        {
+          "direction": "0_to_2",
+          "actual_energy_into_1_per_transfer": 0.0,
+          "area_entropy_energy_per_transfer": 0.5
+        }
+      ]
+    },
+    {
+      "slopes": [
+        -0.1691019787,
+        -1.3938468501,
+        -0.1691019787
+      ],
+      "frozen_stiffness": 0.3267527145,
+      "equilibrated_stiffness": 0.0186873009,
+      "thermal_softening_fraction": 0.9428090416,
+      "equilibrium_entropy_slope": 0.1849264513,
+      "transfers": [
+        {
+          "direction": "0_to_1",
+          "actual_energy_into_1_per_transfer": 1.0,
+          "area_entropy_energy_per_transfer": 1.0
+        },
+        {
+          "direction": "2_to_1",
+          "actual_energy_into_1_per_transfer": 1.0,
+          "area_entropy_energy_per_transfer": 1.0
+        },
+        {
+          "direction": "0_to_2",
+          "actual_energy_into_1_per_transfer": 0.0,
+          "area_entropy_energy_per_transfer": 0.0
+        }
+      ]
+    }
+  ],
+  "thermal_pointer": [
+    {
+      "copies": 1,
+      "rms_area": 0.4164701851,
+      "area_shift_for_one_gap": 0.7213475204,
+      "equal_prior_error_per_one_gap_sign": 0.0416322583,
+      "known_unit_sign_trials_for_one_percent_error": 2,
+      "noise_variance_in_inferred_gap_units": 0.3333333333
+    },
+    {
+      "copies": 32,
+      "rms_area": 0.073622223,
+      "area_shift_for_one_gap": 0.02254211,
+      "equal_prior_error_per_one_gap_sign": 0.3797314327,
+      "known_unit_sign_trials_for_one_percent_error": 58,
+      "noise_variance_in_inferred_gap_units": 10.6666666667
+    },
+    {
+      "copies": 128,
+      "rms_area": 0.0368111115,
+      "area_shift_for_one_gap": 0.0056355275,
+      "equal_prior_error_per_one_gap_sign": 0.4391624251,
+      "known_unit_sign_trials_for_one_percent_error": 231,
+      "noise_variance_in_inferred_gap_units": 42.6666666667
+    },
+    {
+      "copies": 512,
+      "rms_area": 0.0184055558,
+      "area_shift_for_one_gap": 0.0014088819,
+      "equal_prior_error_per_one_gap_sign": 0.4694921387,
+      "known_unit_sign_trials_for_one_percent_error": 924,
+      "noise_variance_in_inferred_gap_units": 170.6666666667
+    }
+  ],
+  "max_single_route_gain_if_softening_at_most_10_percent": 0.1224744871
+}

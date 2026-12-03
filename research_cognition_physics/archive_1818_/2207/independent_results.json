@@ -1,0 +1,51 @@
+{
+  "two_port_effective_thermal_example": {
+    "continue": {
+      "middle_high": 0.676776695,
+      "last_high": 0.75,
+      "squared_uhlmann_fidelity": 0.75,
+      "abrupt_switch_work_over_gap": 0.5
+    },
+    "retrace": {
+      "middle_high": 0.323223305,
+      "last_high": 0.25,
+      "squared_uhlmann_fidelity": 1.0,
+      "abrupt_switch_work_over_gap": 0.0
+    }
+  },
+  "four_port_synthetic_example": {
+    "p": [
+      0.49,
+      0.47,
+      0.03,
+      0.01
+    ],
+    "q": [
+      0.48,
+      0.46,
+      0.04,
+      0.02
+    ],
+    "calibrated_overlap_squared": 0.8,
+    "runs": {
+      "zero": {
+        "delayed_raw_acceptance": 0.03475,
+        "overlapped_raw_acceptance": 0.045748454,
+        "weighted_minor_sum": 0.00564952,
+        "squared_uhlmann_fidelity": 0.507901266
+      },
+      "half_pi": {
+        "delayed_raw_acceptance": 0.03475,
+        "overlapped_raw_acceptance": 0.030519546,
+        "weighted_minor_sum": 0.01077024,
+        "squared_uhlmann_fidelity": 0.55104386
+      },
+      "pi": {
+        "delayed_raw_acceptance": 0.03475,
+        "overlapped_raw_acceptance": 0.015290639,
+        "weighted_minor_sum": 0.01589096,
+        "squared_uhlmann_fidelity": 0.587960432
+      }
+    }
+  }
+}

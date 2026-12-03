@@ -1,0 +1,63 @@
+{
+  "round": 2345,
+  "slope_unit": "1e-20 per mm",
+  "geodetic_expected_slope": -10.899519949,
+  "two_depth_calibration": {
+    "chi_operating_over_chi8": 0.017482014388,
+    "attenuation_factor": 57.201646091,
+    "printed_input_product": 1.888057554,
+    "range_from_printed_input_rounding": [
+      1.8687275986,
+      1.9075631769
+    ],
+    "paper_density_budget": 1.7,
+    "subtract_geodetic_component_first_hypothesis": 1.6975035971,
+    "conditional_pre_density_gradient_holdout_12Erec": -12.597503597
+  },
+  "full_budget": {
+    "corrected_slope": -9.8,
+    "paper_quadrature_range": [
+      2.2956480566,
+      2.2978250586
+    ],
+    "literal_quadrature_range": [
+      2.4381881238,
+      2.4402379653
+    ],
+    "paper_normalized_difference_from_expected": 0.47805215178,
+    "literal_normalized_difference_from_expected": 0.45057898645,
+    "paper_sigma_from_zero": 4.2608695652,
+    "literal_sigma_from_zero": 4.016001775,
+    "approx_paper_alpha_redshift_minus_one": -0.10087783262,
+    "alpha_standard_uncertainty": 0.21101846785
+  },
+  "other_same_data_checks": {
+    "two_region_normalized_difference_from_expected": -0.70388150033,
+    "92h_fractional_noise_from_coefficient_in_1e-21": 7.6455285154,
+    "pixel_scale_relative_uncertainty": 0.082781456954,
+    "pixel_scale_contribution_for_abs10": 0.82781456954
+  },
+  "density_position_regression": {
+    "synthetic_examples": [
+      {
+        "synthetic_asymmetry": 0.0,
+        "squared_correlation": 0.0,
+        "sequential_slope": -10.9,
+        "joint_slope": -10.9
+      },
+      {
+        "synthetic_asymmetry": 0.5,
+        "squared_correlation": 0.024715008572,
+        "sequential_slope": -10.630606407,
+        "joint_slope": -10.9
+      }
+    ],
+    "correlation_cap_for_bias_below_published_density_scale": 0.3949218945
+  },
+  "kinematic_sensitivity_for_1mm": {
+    "required_abs_delta_mean_v_squared_m2_s2": 0.019592,
+    "equivalent_3D_classical_temperature_difference_microK": 68.334903536,
+    "ratio_to_nominal_100nK": 683.34903536
+  },
+  "source_record": "published aggregate and explicit calibration numbers, not raw pixels or an independent new clock test"
+}

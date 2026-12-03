@@ -1,0 +1,49 @@
+{
+  "round": 2157,
+  "natural_units": "hbar=c=1; lengths and clock calibrated in the 1867 local units",
+  "mass": "../1867/results.json: mass_benchmark & enclosed.outer_mass; M^2=m^2+3",
+  "contact": 0.25,
+  "periodic_mode_steps": [
+    0.11,
+    1,
+    "sqrt(3)"
+  ],
+  "supply": {
+    "heavy_y": [
+      -2,
+      2
+    ],
+    "light_y": [
+      -4,
+      -2,
+      0,
+      2,
+      4
+    ],
+    "light_z_indices": [
+      -1,
+      1
+    ],
+    "all_x": 0,
+    "occupation_cap": 4,
+    "test_times": [
+      6000,
+      12000
+    ],
+    "reference_time": 12000
+  },
+  "single_parent": {
+    "cut": [
+      6,
+      2,
+      1
+    ],
+    "time": 520,
+    "model": "2152 finite projected one-H/two-L star, same physical box, new z step"
+  },
+  "optional_open_angular_window": {
+    "acceptance": "positive z hemisphere; two reflected equal circular cones of halfangle radians about selected k_+, k_-",
+    "half_angle_radians": 0.03
+  },
+  "resource": "two independently furnished mirror-mode on-shell H supply parents, one static H carrier, one code X entangled with optional prior partner; mode filters, clock, routed stores, phase comparison and code-aware momentum load/refusion separately paid"
+}

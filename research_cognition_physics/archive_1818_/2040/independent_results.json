@@ -1,0 +1,71 @@
+{
+  "nominal_radar_E": 0.0052088,
+  "nominal": {
+    "surface": 20.81024968,
+    "volume": 4.0,
+    "gaps": [
+      5.18975032,
+      8.81024968,
+      12.81024968,
+      14.81024968
+    ],
+    "face_specific_lower_bounds": [
+      4.91505268,
+      7.41640786,
+      12.20949323,
+      14.47060534
+    ],
+    "lower_bound_given_surface_and_volume": 3.01791181,
+    "potentially_ambiguous_faces": [],
+    "zero_bins_of_nearest_grid_with_step_2E": []
+  },
+  "thin_radar_E": 0.01,
+  "thin_witness": {
+    "surface": 20.81024968,
+    "volume": 0.00223711,
+    "gaps": [
+      20.80730708,
+      20.80730708,
+      0.0029426,
+      0.0029426
+    ],
+    "face_specific_lower_bounds": [
+      20.80730708,
+      20.80730708,
+      1.21e-06,
+      1.21e-06
+    ],
+    "lower_bound_given_surface_and_volume": 1.08e-06,
+    "potentially_ambiguous_faces": [
+      2,
+      3
+    ],
+    "zero_bins_of_nearest_grid_with_step_2E": [
+      2,
+      3
+    ]
+  },
+  "two_shell_policies": {
+    "common": {
+      "worst_blind": "1/2",
+      "failure_phase_error": "1/64",
+      "full_gate_fidelity": "191/256"
+    },
+    "independent": {
+      "worst_blind": "1/4",
+      "failure_phase_error": "1/128",
+      "full_gate_fidelity": "383/512"
+    },
+    "without_replacement": {
+      "worst_blind": "1/6",
+      "failure_phase_error": "1/192",
+      "full_gate_fidelity": "575/768"
+    },
+    "matched_rank_pairing": {
+      "worst_blind": "0",
+      "failure_phase_error": "0",
+      "full_gate_fidelity": "3/4"
+    }
+  },
+  "fair_bits_for_uniform_distinct_ordered_pair_mean": "14/3"
+}

@@ -1,0 +1,33 @@
+{
+  "round": 2368,
+  "trap": {
+    "Q_eV": 2863.2, "u_eV": 0.6,
+    "source": "https://doi.org/10.1038/s41567-024-02461-9",
+    "scope": "neutral Q from three ionic mass-ratio measurements and electronic binding-energy calculations; not the implanted-host correction"
+  },
+  "echo": {
+    "source": "https://doi.org/10.1103/lqkb-hylx",
+    "authors_text": "https://arxiv.org/html/2509.03423v1",
+    "location": "main text surrounding Eq. 1, background sideband, calibrated resolution and Appendix A; rounded statistics",
+    "nominal_spectrum_count": 200000000, "window_eV": [2900, 5000],
+    "window_observed_count": 80, "effective_FWHM_eV": 6.59, "u_FWHM_eV": 0.16,
+    "effective_pixel_days_approx": 4000,
+    "same_data_fit_background_per_eV_pixel_day": 0.0000091,
+    "two_pixel_channels_one_active_per_chip": 7,
+    "two_pixel_channels_both_active_per_chip": 27,
+    "temperature_channels_per_chip": 2,
+    "new_calibration_MI_eV": 2040.67,
+    "isotopes_reference_FWHM": "MII line, effective response of combined spectrum"
+  },
+  "differential_readout": {
+    "source": "https://doi.org/10.1140/epjc/s10052-021-09763-9",
+    "locations": "Secs. 2, 4.2.2, 4.2.3 on measured polarities, amplitude on the tail and finite-time waveform processing"
+  },
+  "design_only": {
+    "confidence": 0.95, "stress_reported_uncertainties": 3,
+    "relative_activity_for_equal_sum": 0.5,
+    "pulse_pair_test_delay_fraction": 0,
+    "calibration_satellite_shifts_eV": [-1000, 1000],
+    "example_rates_per_common_live_time": {"blank": 2, "single_leak_at_total_activity": 3, "same_pixel_double_at_single_sided": 6}
+  }
+}

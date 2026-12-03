@@ -1,0 +1,45 @@
+{
+  "sources": {
+    "main_PRC_2022": "https://doi.org/10.1103/PhysRevC.105.065502",
+    "main_PRL_2022_same_sample": "https://doi.org/10.1103/PhysRevLett.128.232501",
+    "publication_copy": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=934459",
+    "cross_section_discussion": ["https://doi.org/10.1103/pz8g-zz1b","https://doi.org/10.1103/5pvf-mcr1","https://arxiv.org/abs/2611.09788"]
+  },
+  "source": {
+    "activity_MCi": 3.414, "width_MCi": 0.008, "Bq_per_Ci": 37000000000,
+    "deposited_keV_per_decay": 36.750, "width_keV": 0.084,
+    "J_per_eV": 1.602176634e-19, "calorimetric_half_life_d": 27.710,
+    "Ge_half_life_d_used_by_experiment": 11.43, "reference_day_2019": 186.585,
+    "lines_keV_and_branching": [[747,0.8163],[427,0.0895],[752,0.0849],[432,0.0093]]
+  },
+  "geometry_and_shared_reference": {
+    "effective_lengths_m": [0.5203,0.5441], "length_width_m": [0.0018,0.0018],
+    "irradiated_Ga_masses_kg": [7469.1,39959.3], "mass_widths_kg": [63.1,2.4],
+    "Ga71_atoms_per_m3": 2.1001e28, "Bahcall_source_averaged_m2": 5.81e-49,
+    "printed_expected_per_day": [69.4,72.6]
+  },
+  "rates": {
+    "inner_outer_per_day": [54.9,55.6],
+    "PRC_total_minus_plus_per_day": [[2.9,3.0],[3.1,3.1]],
+    "PRC_outer_inner_normalized": [0.97,0.08],
+    "PRL_outer_inner_normalized": [0.97,0.07],
+    "independent_decay_fits_Cr_half_life_d": [[30.97,3.90],[31.55,2.89]],
+    "independent_decay_fits_Ge_half_life_d": [[11.11,0.69],[11.05,0.72]]
+  },
+  "outer_extractions": {
+    "columns": ["Cr_start_day","Cr_end_day","within_window_saturation","total_eff_K","total_eff_L","source_assigned_KplusL","KplusL_reference_rate","minus_stat","plus_stat"],
+    "rows_PRC_tables_II_XI_XIII": [
+      [186.585,196.376,0.3924,0.0976,0.0938,129.6,41.1,5.3,5.2],
+      [197.362,206.372,0.3731,0.1066,0.0916,158.6,63.6,5.7,5.5],
+      [207.282,216.374,0.3752,0.0814,0.0932,88.2,51.4,7.3,6.9],
+      [217.286,226.371,0.3750,0.1032,0.0516,78.9,66.6,9.8,9.2],
+      [227.258,236.458,0.3779,0.1040,0.1086,59.5,46.9,7.9,7.2],
+      [237.342,246.369,0.3735,0.0992,0.0475,59.3,87.3,13.2,12.3],
+      [247.243,256.368,0.3760,0.0972,0.0917,34.4,50.4,10.6,9.6],
+      [257.241,266.369,0.3761,0.1147,0.1184,39.2,59.7,11.7,10.8],
+      [267.240,276.369,0.3761,0.0838,0.0961,17.0,43.0,15.3,13.5],
+      [277.201,286.367,0.3770,0.1001,0.1084,28.0,78.8,20.0,18.1]
+    ],
+    "first_last_K_only_start_rates_minus_plus": [[46.8,7.5,6.1],[9.0,4.0,1.6]]
+  }
+}

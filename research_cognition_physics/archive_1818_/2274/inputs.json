@@ -1,0 +1,16 @@
+{
+  "round": 2274,
+  "parent_script":"../2273/check.py",
+  "sites":9,
+  "plus_word":"101010101",
+  "convention":"Sites 0 through 8 from least significant bit to most significant. One denotes spin up. Operators apply in chronological array order; pulse SWAP angle theta denotes exp(-i theta SWAP).",
+  "initial_root_site":4,
+  "nodes_outer_left_center_outer_right":[[1,4,7],[0,1,2],[3,4,5],[6,7,8]],
+  "node_angle":"atan(sqrt(2)); positive implementation uses theta and pi-theta",
+  "extra_edges":[[0,4],[1,4]],
+  "fixed_angles_units_of_pi":[0.25,0.08333333333333333],
+  "optimized_angles":"acos(sqrt(7/15)), atan(1/sqrt(14))",
+  "independent_thermal_pair_example_beta_gap":6,
+  "per_extra_pulse_area_error_rad":0.004,
+  "scope":"Given the same four-node isometric tree plus at most two chronological two-site SWAP-exponential pulses; no intermediate measurement. The search over all 36 squared ordered placements is exact for this class only."
+}

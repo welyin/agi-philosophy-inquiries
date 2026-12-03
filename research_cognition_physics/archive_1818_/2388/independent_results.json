@@ -1,0 +1,88 @@
+{
+  "source": "Dago, Ciliberto, Bellon, doi:10.1002/apxr.202300074, Figs 4,6 and Eq.(8)",
+  "observed_per_setting_initial_trajectories": 2000,
+  "observed_erasure_count_per_history": 45,
+  "full_history_success_from_text_Fig4": {
+    "slow_4_and_6ms": "above 70 percent",
+    "fast_1ms": "below 2 percent"
+  },
+  "successful_plateau_work_kBT0": {
+    "4ms": 1.9,
+    "6ms": 1.5
+  },
+  "contract": "three writes per issued bit in every slot, mean merging-peak <= 4T0, independent like cells; all Q from 80 to 100",
+  "frequency_Hz": 1350,
+  "restore_ms": 2,
+  "asymptotically_sustainable_ordinary": {
+    "1ms": {
+      "slots_for_one_hardware_cell": [
+        0,
+        3,
+        7
+      ],
+      "period": 11,
+      "gaps": [
+        3,
+        4,
+        4
+      ],
+      "max_peak_over_T0": 3.75516226,
+      "extra_idle_bath_heat_per_event_kBT0_at_Q100": 3.48135636,
+      "cell_count_lower_bound_before_ceiling": 10.0806809
+    },
+    "3ms": {
+      "slots_for_one_hardware_cell": [
+        0,
+        2,
+        4
+      ],
+      "period": 6,
+      "gaps": [
+        2,
+        2,
+        2
+      ],
+      "max_peak_over_T0": 3.37795546,
+      "extra_idle_bath_heat_per_event_kBT0_at_Q100": 2.29977842,
+      "cell_count_lower_bound_before_ceiling": 5.38028996
+    }
+  },
+  "additional_local_flip_contract": {
+    "1ms": {
+      "slots_for_one_hardware_cell": [
+        0,
+        3,
+        6
+      ],
+      "period": 11,
+      "gaps": [
+        3,
+        3,
+        5
+      ],
+      "max_peak_over_T0": 3.96367866,
+      "extra_idle_bath_heat_per_event_kBT0_at_Q100": 3.51670963
+    },
+    "3ms": {
+      "slots_for_one_hardware_cell": [
+        0,
+        1,
+        4
+      ],
+      "period": 7,
+      "gaps": [
+        1,
+        3,
+        3
+      ],
+      "max_peak_over_T0": 3.74938093,
+      "extra_idle_bath_heat_per_event_kBT0_at_Q100": 2.21468848
+    },
+    "forbidden_3ms_ending_x": [
+      3.44677421,
+      3.103039
+    ]
+  },
+  "record_limit": "peak bound alone does not guarantee finite error, unbounded lifetime, or addressable recovery",
+  "energy_limit": "model heat released during additional passive idle; distinct from successful-only work and calorimetry"
+}

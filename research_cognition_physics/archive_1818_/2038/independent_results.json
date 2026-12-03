@@ -1,0 +1,87 @@
+{
+  "heat_over_gap": {
+    "values": [
+      0,
+      -1,
+      -2
+    ],
+    "weights": [
+      "9/16",
+      "3/8",
+      "1/16"
+    ],
+    "mean": "-1/2",
+    "weight_initial": 2,
+    "weight_final": [
+      2,
+      3,
+      4
+    ]
+  },
+  "sharp_region": {
+    "C_heat_low": "5/8",
+    "C_heat_high": "1",
+    "C_blind_low_at_fixed_C_heat": "9/8-C_heat",
+    "C_blind_high": "C_heat"
+  },
+  "gates": {
+    "physical_swap": {
+      "heat_event_coherences_0_minus1_minus2": [
+        0.5625,
+        0.0,
+        0.0625
+      ],
+      "outcome_corrected_visibility": {
+        "unread": 0.625,
+        "heat": 0.625,
+        "address": 0.625,
+        "exchange": 1.0
+      },
+      "pointer_swap_outcome_signed_coherences": [
+        0.8125,
+        -0.1875
+      ],
+      "Bell_fidelity_with_swap_outcome": 1.0
+    },
+    "sign_on_10": {
+      "heat_event_coherences_0_minus1_minus2": [
+        0.5625,
+        0.0,
+        0.0625
+      ],
+      "outcome_corrected_visibility": {
+        "unread": 0.625,
+        "heat": 0.625,
+        "address": 1.0,
+        "exchange": 0.625
+      },
+      "pointer_swap_outcome_signed_coherences": [
+        0.625,
+        0.0
+      ],
+      "Bell_fidelity_with_swap_outcome": 0.8125
+    },
+    "minus_on_all_excited": {
+      "heat_event_coherences_0_minus1_minus2": [
+        0.5625,
+        -0.375,
+        -0.0625
+      ],
+      "outcome_corrected_visibility": {
+        "unread": 0.125,
+        "heat": 1.0,
+        "address": 1.0,
+        "exchange": 0.5
+      },
+      "pointer_swap_outcome_signed_coherences": [
+        0.3125,
+        -0.1875
+      ],
+      "Bell_fidelity_with_swap_outcome": 0.75
+    }
+  },
+  "matched_swap_pointer_challenge_Bell_fidelity_gap_given_first_collision": "3/16",
+  "gap_per_raw_input_of_two_Bell_test_pairs": "3/64",
+  "gap_per_double_tree_preparation_attempt": "3/256",
+  "heat_only_certificate_example_C_blind_upper_0p16_and_p0_lower_0p5575": 0.955
+}

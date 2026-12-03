@@ -1,0 +1,31 @@
+{
+  "round": 1951,
+  "sources": {
+    "base_abstract_and_main": "https://doi.org/10.1038/s41586-021-04203-w",
+    "base_collaboration_copy": "https://arxiv.org/abs/2311.16006",
+    "asacusa_single_photon": "https://doi.org/10.1126/science.aaf6702",
+    "original_table_1": "https://www.sciencemagazinedigital.org/sciencemagazine/04_november_2016_Main?pg=146",
+    "original_interpretation": "https://www.sciencemagazinedigital.org/sciencemagazine/04_november_2016_Main?pg=148",
+    "asacusa_collaborators_mass_coordinates_table7_equation52": "https://doi.org/10.1088/0034-4885/70/12/R01",
+    "source": "https://home.cern/science/accelerators/antiproton-decelerator/"
+  },
+  "base_ppb_proton_over_absolute_antiproton_minus_one": [0.003, 0.016],
+  "lines_note": "2016 Table 1 positive laser frequencies in MHz; first experimental error is total, second stat and third sys. Earlier author calculation Table 7 supplies signed coefficients (antiproton/electron, antiproton/nucleus, absolute antiproton charge) for the explicit fixed-nucleus countercheck. No measured 2006 frequencies enter.",
+  "columns": ["label", "isotope", "initial_n_l", "final_n_l", "observed_MHz", "calculated_MHz", "exp_total", "exp_stat", "exp_sys", "theory_error", "kM_2016", "kQ_2016", "a23", "a21", "beta2"],
+  "lines": [
+    ["H",4,[37,35],[38,34],412885133.1,412885132.4,1.0,0.8,0.6,0.2,2.6,4.0,2.61,-0.53,4.01],
+    ["L",4,[32,31],[31,30],1132609226.7,1132609224.01,2.8,2.5,1.4,0.08,1.3,2.4,1.27,-0.25,2.38],
+    ["V1",3,[38,34],[37,33],505222282,505222281.0,4,4,1,0.3,1.8,3.1,1.82,-0.46,3.05],
+    ["V2",3,[36,34],[37,33],414147510.4,414147508.9,2.6,2.3,1.2,0.3,2.6,4.0,2.64,-0.66,4.05],
+    ["V3",3,[36,33],[35,32],646180416,646180412.58,5,4,1,0.05,1.6,2.8,1.65,-0.41,2.85],
+    ["V4",3,[34,32],[33,31],822809167,822809172.30,5,5,1,0.07,1.5,2.6,1.47,-0.37,2.64],
+    ["V5",3,[32,31],[31,30],1043128581,1043128580.64,5,4,1,0.08,1.3,2.5,1.32,-0.33,2.45]
+  ],
+  "calibration": ["BASE", "H", "L"],
+  "validation": ["V1", "V2", "V3", "V4", "V5"],
+  "predefined_high_sensitivity_transfer": "V2",
+  "predefined_low_sensitivity_transfer": "V5",
+  "shape_contrast": ["V2", "V5"],
+  "competitor_isotope_shift_ppb": 20,
+  "energy_conversion_eV_per_MHz": 4.135667696923859e-9
+}

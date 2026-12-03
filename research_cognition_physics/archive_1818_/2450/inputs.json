@@ -1,0 +1,25 @@
+{
+  "round": 2450,
+  "field": "two independent canonically normalized free real scalar fields in 3+1 Minkowski vacuum; right wedge x>|t|",
+  "units": "hbar=c=k_B=1; natural logarithms",
+  "seed_registers": "two initially independent equiprobable bits r,s; pulse signs (r,r) or (r,r XOR s); retain all registers in source accounting",
+  "packet": {
+    "cube_side": 1,
+    "nearest_x": 1,
+    "shape": "product of sin(pi*u)^2 extended by zero on each axis at t=0; displace only canonical momentum by A*g",
+    "variance": "independently calibrate Var_vac Pi(g) and source gain; both copies identical"
+  },
+  "readout": {
+    "normalized_shift": [
+      0.5,
+      1,
+      2
+    ],
+    "normalized_weyl_coupling": 1,
+    "max_wrong_decision_probability": 0.01
+  },
+  "finite_example": {
+    "population_low": 0.8,
+    "rotation_radians_over_pi": 0.3333333333333333
+  }
+}

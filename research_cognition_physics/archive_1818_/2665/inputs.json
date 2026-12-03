@@ -1,0 +1,21 @@
+{
+  "round": 2665,
+  "mass": "1",
+  "momentum": "4/3",
+  "boost_z": "3/5",
+  "angular_half_width_degrees": 5,
+  "momentum_half_width": "1/30",
+  "pair_gate_rate": "1",
+  "cuts_ring_sites": 32,
+  "cuts_centres": [0, 16],
+  "cut_radius": 4,
+  "readout_error_per_pressure": 0.03,
+  "readout_error_net_boundary_flux_change": 0.04,
+  "charge_register_initial_level_count": 5,
+  "assumptions": [
+    "c=hbar=1; equal positive mass, positive-energy shell. Tangential pressure weight per particle is (px^2+py^2)/(2E); integrated over the test cell.",
+    "Only the specified local binary pair gate is used by the finite counterexample. Full smooth collision-invariant classification separately assumes all two-body elastic energy-momentum shells are accessible.",
+    "The two source sites and initial flux/charge references are physical inputs. No influence reaches a registered cut in the selected time interval.",
+    "A separate finite charge reservoir is available only in the compensation comparison. Ports, collision energies, source preparation, transverse momentum calibration and finite-speed control require material inputs."
+  ]
+}

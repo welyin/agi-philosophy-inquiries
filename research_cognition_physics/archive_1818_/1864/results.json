@@ -1,0 +1,98 @@
+{
+  "examples": {
+    "2": {
+      "p": "1/2",
+      "sampler": {
+        "bits_before_repair": 1,
+        "max_blanks_birth_slots": 9,
+        "conditional_early_probability_every_address": "1/2",
+        "receipt_and_return_probability": "255/256",
+        "limited_mean_births": 2.9921875,
+        "counts": {
+          "1": "1"
+        }
+      },
+      "midpoint_target_clock_fluence_per_payment_and_received_power": [
+        1.008150676918681,
+        6.249851394391563e-05,
+        9.336813720414989e-05
+      ],
+      "midpoint_excess": {
+        "balanced": {
+          "clock_jensen": 0.0,
+          "local_fluence_jensen_per_payment": 0.0
+        },
+        "all_shared": {
+          "clock_jensen": 5.81181194637501e-12,
+          "local_fluence_jensen_per_payment": 9.45423340706975e-12
+        }
+      }
+    },
+    "4": {
+      "p": "3/8",
+      "sampler": {
+        "bits_before_repair": 3,
+        "max_blanks_birth_slots": 11,
+        "conditional_early_probability_every_address": "3/8",
+        "receipt_and_return_probability": "255/256",
+        "limited_mean_births": 4.9921875,
+        "counts": {
+          "1": "1/2",
+          "2": "1/2"
+        }
+      },
+      "midpoint_target_clock_fluence_per_payment_and_received_power": [
+        1.008151083596727,
+        5.663927254971463e-05,
+        9.336809954037885e-05
+      ],
+      "midpoint_excess": {
+        "balanced": {
+          "clock_jensen": 3.6323911181666906e-13,
+          "local_fluence_jensen_per_payment": 5.908902859498769e-13
+        },
+        "all_shared": {
+          "clock_jensen": 5.448578025580606e-12,
+          "local_fluence_jensen_per_payment": 8.863347309172771e-12
+        }
+      }
+    },
+    "8": {
+      "p": "3/8",
+      "sampler": {
+        "bits_before_repair": 3,
+        "max_blanks_birth_slots": 11,
+        "conditional_early_probability_every_address": "3/8",
+        "receipt_and_return_probability": "255/256",
+        "limited_mean_births": 4.9921875,
+        "counts": {
+          "3": "1"
+        }
+      },
+      "midpoint_target_clock_fluence_per_payment_and_received_power": [
+        1.008151083596727,
+        5.663927254971463e-05,
+        9.336809954037885e-05
+      ],
+      "midpoint_excess": {
+        "balanced": {
+          "clock_jensen": 0.0,
+          "local_fluence_jensen_per_payment": 0.0
+        },
+        "all_shared": {
+          "clock_jensen": 5.448578025580606e-12,
+          "local_fluence_jensen_per_payment": 8.863347309172771e-12
+        }
+      }
+    }
+  },
+  "verified_before_emission": "conditioned on enough paid cells; independent stock wait is an illustration",
+  "squared_clock_finite_test_N8": {
+    "per_curve_slope_upper": 1.5423921560729367e-05,
+    "two_curve_total_budget": 3.542392156072937e-07,
+    "sharp_center_min_separation": 1.2200384963799e-06,
+    "threshold": 6e-07
+  },
+  "uniform_power_peak_upper": 0.00011156047493333334,
+  "common_certified_support_capacity_lower": 0.01910149441472
+}

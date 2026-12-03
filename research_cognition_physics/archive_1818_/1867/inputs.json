@@ -1,0 +1,35 @@
+{
+  "round": 1867,
+  "models": [
+    "../1865/results.json",
+    "../1859/inputs.json",
+    "../1859/results.json",
+    "../../archive_1281_1287/1287/check.py"
+  ],
+  "calibration": {
+    "old_light_mass": 1,
+    "old_heavy_mass": 2,
+    "old_x_period_over_2pi": 1.1,
+    "return_gain": 1.025,
+    "return_offset": 0.07,
+    "corrupted_port_n": 2,
+    "corrupt_by": 0.25,
+    "per_frequency_absolute_error": 0.000025,
+    "independent_clock_K_error": 0.000001,
+    "independent_outer_axial_length_error": 0.0001,
+    "max_corrupt_ports": 1,
+    "mode_numbers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "four_port_offset_change": 0.15,
+  "hypotheses": [
+    "Static local boxes, clocks and rulers anchored as in rounds 1837/1853/1859/1865; local field frequencies are proper-time values in units hbar=c=1, lengths in units of the reference circumference divided by 2pi.",
+    "Two species use the same stable affine return of unwrapped classical phase slope per window. The alarm permits at most one arbitrary bad mode response among five individually addressed light-sector returns. Optical redshift and local proper radar use separate read chains.",
+    "Synthetic benchmark based on a common rescaling of the original 1287 squared-mass matrix; a distinct rival scales only the light eigenvalue. No measurement or microscopic law specifying this scaling is input as observational fact."
+  ]
+}

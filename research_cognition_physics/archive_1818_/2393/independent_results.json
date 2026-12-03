@@ -1,0 +1,73 @@
+{
+  "kloe_source": "arXiv:0712.3841v3, tables 1-4 and section 8",
+  "absolute_pi2_source": "arXiv:0804.4577v2, equation (5)",
+  "na48_source": "hep-ex/0702015v2, corrected tables and equations (22)-(24)",
+  "four_charge_matched_tagged_samples": {
+    "K+mu2": {
+      "electron_signal": 101733,
+      "muon_signal": 55919,
+      "tags": 21319804,
+      "response": 0.846207548,
+      "observed_ratio": 0.649562059,
+      "external_muon_prediction": 57342.705539114,
+      "fractional_difference": -0.024828015
+    },
+    "K+pi2": {
+      "electron_signal": 34109,
+      "muon_signal": 18999,
+      "tags": 7220354,
+      "response": 0.851301238,
+      "observed_ratio": 0.654302366,
+      "external_muon_prediction": 19341.568303371,
+      "fractional_difference": -0.017711506
+    },
+    "K-mu2": {
+      "electron_signal": 108125,
+      "muon_signal": 59730,
+      "tags": 21874232,
+      "response": 0.848760352,
+      "observed_ratio": 0.650850601,
+      "external_muon_prediction": 60615.546745108,
+      "fractional_difference": -0.014609235
+    },
+    "K-pi2": {
+      "electron_signal": 33887,
+      "muon_signal": 18923,
+      "tags": 6904949,
+      "response": 0.856552842,
+      "observed_ratio": 0.651932612,
+      "external_muon_prediction": 19171.677065367,
+      "fractional_difference": -0.012971065
+    }
+  },
+  "covariance": {
+    "ratio_from_central": 0.651158107,
+    "rho": 0.618882756,
+    "ratio_se": 0.006487156,
+    "published_rho": 0.627,
+    "published_ratio": 0.6511,
+    "published_ratio_se": 0.0064,
+    "cross_experiment_difference": 0.0119,
+    "benchmark_z": 1.666987149
+  },
+  "positive_charge_absolute_holdout": {
+    "predicted": 0.0337834,
+    "directly_tagged": 0.03241,
+    "diff": 0.0013734,
+    "required_rescale": 0.959346898,
+    "all_correlations_max_se": 0.000791256,
+    "standardized_min_all_correlations": 1.735721636,
+    "na_independent_max_se": 0.000634054,
+    "standardized_min_na_independent": 2.16606063,
+    "hypothetical_all_independent_se": 0.000512284,
+    "exact_box_touch": 1.738946381,
+    "residual_at_one_width_box": 0.000582988
+  },
+  "radiation_gate_example": {
+    "full_veto_ratio": 0.669186111,
+    "common_rejection_fraction_to_central_na": 0.664325709,
+    "electron_hard_fraction": 0.028,
+    "muon_hard_fraction": 0.001
+  },
+  "scope": "Counts are fitted yields; efficiencies are rounded and share control errors. Variance bounds are first-order, conditional on inclusive definitions and published marginals."
+}

@@ -1,0 +1,86 @@
+{
+  "different_earlier_sample": {
+    "Westig_2017_printed_parasitic_MHz": 35,
+    "fridge_mK": 15,
+    "printed_fridge_plus_minus_mK": 1,
+    "occupation_at_printed_temperature_endpoints": [
+      7.84464367436,
+      9.03405861279
+    ],
+    "estimated_occupation_in_paper_approx": 8,
+    "Bose_occupation_from_fridge": 8.43930953603,
+    "corrected_absorb_over_emit_one_sideband_if_thermal": 0.89406004791
+  },
+  "2021_device_new_tests": {
+    "published_2021_kappa_per_ns": [
+      0.526,
+      0.451
+    ],
+    "ideal_balance_pair_by_deadline_lower_after_shutoff": {
+      "5": 0.83060711779,
+      "10": 0.98386337546,
+      "12": 0.99373099046
+    },
+    "given_both_in_cavities_at_shutoff_probability_A_exits_first": 0.5383828045
+  },
+  "charge_receipt_counterexample": {
+    "same_clock_window": {
+      "charge_1_per_ready_window": 0.5,
+      "pair_per_ready_window": 0.5,
+      "joint_per_ready_window": 0.5,
+      "both_output_time_patterns": {
+        "(0, 1)": 0.5,
+        "(1, 0)": 0.5
+      }
+    },
+    "opposite_clock_window": {
+      "charge_1_per_ready_window": 0.5,
+      "pair_per_ready_window": 0.5,
+      "joint_per_ready_window": 0.0,
+      "both_output_time_patterns": {
+        "(1, 0)": 0.5,
+        "(0, 1)": 0.5
+      }
+    }
+  },
+  "proposed_variable_efficiency_counts": {
+    "models": {
+      "coincident_deviations": {
+        "single_vacuum_and_lower_one_each": [
+          [
+            0.5125,
+            0.278125,
+            0.9
+          ],
+          [
+            0.5125,
+            0.278125,
+            0.9
+          ]
+        ],
+        "p_both_one": 0.9,
+        "heldout_joint_vacuum": 0.278125
+      },
+      "disjoint_deviations": {
+        "single_vacuum_and_lower_one_each": [
+          [
+            0.5125,
+            0.278125,
+            0.9
+          ],
+          [
+            0.5125,
+            0.278125,
+            0.9
+          ]
+        ],
+        "p_both_one": 0.8,
+        "heldout_joint_vacuum": 0.2625
+      }
+    },
+    "certified_pair_lower": 0.8,
+    "per_arm_error_coefficient": 18.0,
+    "pair_lower_with_0_001_absolute_error_each_no_click_rate": 0.764,
+    "heldout_probability_separation": 0.015625
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "early_source_experiment": "https://doi.org/10.1098/rsta.1916.0007",
+    "historical_energy_prediction": "https://doi.org/10.1038/109106b0",
+    "revised_source_apparatus": "https://doi.org/10.1098/rspa.1922.0071",
+    "revised_eleven_series": "https://doi.org/10.1103/PhysRev.21.680",
+    "nist_solid_Pb_Shomate": "https://webbook.nist.gov/cgi/inchi?ID=C7439921&Table=on&Type=JANAFS",
+    "nist_JANAF_points": "https://janaf.nist.gov/tables/Pb-001.html"
+  },
+  "historical": {
+    "individual_lead_ball_lb_nominal": 100,
+    "balls": 2,
+    "kg_per_lb": 0.45359237,
+    "available_temperature_C": [20,250],
+    "quoted_temperature_span_K": 200,
+    "range_mm": 208,
+    "hot_minus_cold_mm": -0.05,
+    "reported_upper_scale_per_K": 0.000002,
+    "earlier_provisional_response_per_K": 0.000012,
+    "series": 11,
+    "positive_series": 2,
+    "schott_fractional_estimate": 2.8e-13
+  },
+  "thermochemistry": {
+    "kg_per_mol": 0.2072,
+    "speed_of_light_m_s": 299792458,
+    "shomate_A_to_E": [25.01450,5.441836,4.061367,-1.236214,-0.010657],
+    "low_JANAF_Cp_J_mol_K": [[200,25.870],[298.15,26.836]],
+    "cases_C": {"Schott_1916_example":[15,215],"illustrative_200_K_window":[20,220],"upper_200_K_window":[50,250],"full_apparatus_range_only":[20,250]},
+    "estimated_specific_volume_change_bound_m3_per_kg": 0.0001,
+    "assumed_external_pressure_Pa": 100000
+  },
+  "prospective_geometry": {
+    "r_near_m": 0.2, "r_far_m": 0.4, "r_test_m": 0.3,
+    "scale_competitor": 1.0001
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "thermal_port": "../1818/independent_review.md",
+  "propagation_input": "../1820/inputs.json",
+  "conditional_public_bit": [0, 1],
+  "thermal_excitation_probability": "1/4",
+  "first_WB_angle_over_pi": "1/4",
+  "optional_WB_angle_over_pi": ["0", "1/2"],
+  "analysis_WB_angle_over_pi": "1/4",
+  "schedule": "Separate equal-duration bounded pulse slots. The optional slot is idle or an active full exchange. The final WA exchange resets W. For the later AB analysis use WA, partial WB, WA.",
+  "ports_exposed": "The published r,t, retained original partner, and the old clock and position probe records. The physical preparation selector remains recorded by its controller and is not an estimator input. For two independent calorimetric calibrations use equal preparations.",
+  "observation_time_and_difference_norm": ["1/8", "2"],
+  "units": "hbar=1 for the old Dirac window; pulse angles are action/hbar; heat in units of the common calibrated gap."
+}

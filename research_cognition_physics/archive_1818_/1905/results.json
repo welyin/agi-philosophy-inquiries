@@ -1,0 +1,46 @@
+{
+  "epsilon": 1e-05,
+  "models": [
+    {
+      "model": "curvature_mass",
+      "xi": 0.166666667,
+      "ricci_kinetic": 0,
+      "readings": [
+        {
+          "b": 0,
+          "limit": 1.666666667,
+          "numerical_at_positive_epsilon": 1.6666667,
+          "analytic_finite_window_abs_error_upper": 0.00013793
+        },
+        {
+          "b": 4,
+          "limit": 17.666666667,
+          "numerical_at_positive_epsilon": 17.6666667,
+          "analytic_finite_window_abs_error_upper": 0.00441847
+        }
+      ],
+      "high_minus_low_limit": 16.0
+    },
+    {
+      "model": "curvature_kinetic",
+      "xi": 0.241666667,
+      "ricci_kinetic": 0.05,
+      "readings": [
+        {
+          "b": 0,
+          "limit": 1.666666667,
+          "numerical_at_positive_epsilon": 1.6666667,
+          "analytic_finite_window_abs_error_upper": 0.00018847
+        },
+        {
+          "b": 4,
+          "limit": 16.066666667,
+          "numerical_at_positive_epsilon": 16.0666667,
+          "analytic_finite_window_abs_error_upper": 0.00497554
+        }
+      ],
+      "high_minus_low_limit": 14.4
+    }
+  ],
+  "quantities": "signed difference of squared frequencies / (2 epsilon)"
+}

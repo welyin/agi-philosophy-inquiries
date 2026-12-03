@@ -1,0 +1,17 @@
+{
+  "source": "../1990/inputs.json",
+  "source_uses": 4,
+  "requested_bell_pairs": 2,
+  "ordered_qubits": ["A1", "A2", "B1", "B2", "e1", "e2"],
+  "sealed_pages_location": "Alice, unavailable to both business users",
+  "initial": "Two accepted distributed Bell pairs, e1,e2 in the paid blank state 00.",
+  "classical_setting": ["CNOT(A1,e1)", "CNOT(A2,e2)"],
+  "quantum_setting": ["SWAP(A2,e2)", "H(A2)", "CNOT(A2,e1)"],
+  "readout_per_bright_bit": "3/4",
+  "dual_rail_repetitions": 5,
+  "discrimination_blocks": 6,
+  "thermal_source": "../1960/results.json",
+  "thermal_control": "A2=1 selects D_product, A2=0 selects no_D_product. Both use the same subsequent exchange.",
+  "initial_B_thermal_occupation": "1/4",
+  "thermal_J_B_units": {"A2=0": "3/14", "A2=1": "13/112"}
+}

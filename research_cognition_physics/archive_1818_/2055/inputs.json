@@ -1,0 +1,46 @@
+{
+  "round": 2055,
+  "julian_year_days": 365.25,
+  "day_s": 86400,
+  "systems": {
+    "J0737_Kramer": {
+      "source": "https://doi.org/10.1103/PhysRevX.11.041050",
+      "table": "IV, phenomenological timing fit, MJD 52760 to 58667",
+      "pb_days": [0.1022515592973, 0.0000000000010],
+      "x_s": [1.415028603, 0.000000092],
+      "ecc": [0.087777023, 0.000000061],
+      "om_deg_yr": [16.899323, 0.000013],
+      "shape_kind": "log",
+      "shape": [9.65, 0.15],
+      "range_us": [6.162, 0.021]
+    },
+    "J0737_Hu": {
+      "source": "https://doi.org/10.1051/0004-6361/202244825",
+      "table": "2, trimmed MeerKAT observations, with six influential epochs removed",
+      "pb_days": [0.1022515592972, 0.0000000000029],
+      "x_s": [1.415028299, 0.000000088],
+      "ecc": [0.087777036, 0.000000048],
+      "om_deg_yr": [16.899321, 0.000037],
+      "shape_kind": "log",
+      "shape": [9.669, 0.077],
+      "range_us": [6.163, 0.016]
+    },
+    "B1534_Fonseca": {
+      "source": "https://doi.org/10.1088/0004-637X/787/1/82",
+      "table": "3, phenomenological DD column only",
+      "pb_days": [0.420737298879, 0.000000000002],
+      "x_s": [3.7294636, 0.0000006],
+      "ecc": [0.27367752, 0.00000007],
+      "om_deg_yr": [1.7557950, 0.0000019],
+      "shape_kind": "direct",
+      "shape": [0.9772, 0.0016],
+      "range_us": [6.6, 0.2]
+    }
+  },
+  "relative_response_model": {
+    "unmodelled_advance_abs_max_deg_yr": 0.001,
+    "interpretation": "Total additive advance beyond the spin-independent 1PN+2PN formula, including spin, kinematic contributions and any orbital residual. The shape model uses Eq. (19) without additional mass-function residual.",
+    "range_scale_trial": 1.01,
+    "blind_scale_example": 1.02
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "round": 2652,
+  "separation": 4,
+  "source_radius": 0.3,
+  "source_length": 1,
+  "beta": 1,
+  "old_field_mean_energy_bound": 1,
+  "durations": [
+    64,
+    128,
+    256,
+    2048,
+    4096
+  ],
+  "quadrature_cutoff_u": 512,
+  "quadrature_segment_width": 8,
+  "quadrature_orders": [
+    16,
+    32
+  ],
+  "phase_tolerance": 0.01,
+  "dephasing_tolerance": 0.01,
+  "vector_tolerance": 0.05,
+  "units": "hbar=c=kB=1",
+  "source": "unit integral compact ball density proportional to (1-r^2/b^2)^3 for r<b; two copies centered along x",
+  "switching": "eightfold convolution of uniform density on [0,1/8]; lambda(t)=kappa h(t/T)/sqrt(T)",
+  "initial_field": "vacuum, beta-KMS or arbitrary old field with bounded expectation of its free Hamiltonian",
+  "monopole": "comparison scalar field source with the same time and density profile, not a derived stress of the quadrupole apparatus"
+}

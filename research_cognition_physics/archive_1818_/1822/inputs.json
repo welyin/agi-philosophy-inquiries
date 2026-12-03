@@ -1,0 +1,16 @@
+{
+  "material_source_program": "../1821/check.py",
+  "carrier_program": "../../archive_1234_1280/1237/check.py",
+  "thermal_reference": "../../archive_1234_1280/1274/results.json",
+  "registered_source_results": "../1821/results.json",
+  "common_energy_units": {"upstream_gap": 1, "boundary_e": "1/2", "boundary_g": "1/2"},
+  "old_area_units": {"a": 1},
+  "preparation": "Independent four-leg code with arbitrary reference, 720-way coherent native flag, origin of original three-site program. Reuse the actual upstream B as the work carrier, with its correlations preserved.",
+  "source_choices": ["direct", "apply the existing W-A, partial W-B, W-A material router before connection"],
+  "program_reads_at": "pi/(sqrt(2) g), and no irreversible intermediate observation",
+  "primary_thermal_probability": "1/4",
+  "shared_temperature_probability": "2/7",
+  "fixed_public_branch_for_local_reference": 1,
+  "registered_half_swap_x": "1/2",
+  "linear_response_offset": "1/100"
+}

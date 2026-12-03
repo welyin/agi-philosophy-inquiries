@@ -1,0 +1,36 @@
+{
+  "round": 2188,
+  "topic_router_source": "猜想/知行闭环的分化与物质生成猜想/闭环分化验证",
+  "fixed_slots": [
+    "U_first",
+    "V",
+    "U_last"
+  ],
+  "slot_assignment": {
+    "m0": [
+      "D",
+      "D",
+      "S"
+    ],
+    "m1": [
+      "S",
+      "D",
+      "D"
+    ]
+  },
+  "return_singlet_extra_slots": [
+    "U_on_S2",
+    "U_on_S3"
+  ],
+  "color_dimension": 3,
+  "thermal_readout_P_s_minus": 0.75,
+  "weyl_convention": "X|j>=|j+1 mod 3>, Z|j>=exp(2 pi i j/3)|j>. U=X,V=Z.",
+  "repeat_test_cos_theta": 0.75,
+  "repeat_test_last_matrix": "B=X diag(1,exp(i theta),exp(-i theta)); the other two independently checked auxiliary visits implement A=X.",
+  "example_measured_return_interval": [
+    0.68,
+    0.71
+  ],
+  "example_quadrature_probability_absolute_error": 0.02,
+  "reference_conditions": "D marginal I3/3 from its own independent neutral pair, S marginal I3/3 from an independently prepared three-body alternating state. Phase resolved read of original B after inverse alignment. False outcomes and failed loading carry their actual probability."
+}

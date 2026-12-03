@@ -1,0 +1,74 @@
+{
+  "source": {
+    "rows_each": 5,
+    "accepted_seconds_each_campaign": [
+      49985,
+      43784,
+      31110
+    ],
+    "daily_unit": 1e-17
+  },
+  "published": {
+    "clock_minus_geodesy_m2_s2": 2.22,
+    "z_if_independent": 0.8482183991,
+    "rounded_csv_constant_offset_U_m2_s2": 3918.113751,
+    "rounded_csv_constant_local_in_daily_units": 5.004043948
+  },
+  "independent_affine_daily_test": {
+    "means_local_before_remote_local_after_in_daily_units": [
+      5.050228534,
+      4364.493529,
+      4.93702956
+    ],
+    "effective_day_after_2018_08_15": [
+      10.41973865,
+      100.9168262,
+      361.8179423
+    ],
+    "local1_birge": 1.655262227,
+    "right_local_weight_at_remote": 0.257534292,
+    "geo_predicted_remote_in_daily_units": 4362.025177,
+    "observed_remote_in_daily_units": 4364.493529,
+    "observed_minus_prediction_in_daily_units": 2.468351463,
+    "remote_residuals_5_days_in_daily_units": [
+      1.853882961,
+      1.8242051,
+      4.564527239,
+      2.105493655,
+      2.205815794
+    ],
+    "inferred_U_m2_s2": 3918.098444,
+    "clock_only_standard_uncertainty_m2_s2": 2.507278987,
+    "residual_m2_s2": 2.21844366,
+    "combined_standard_uncertainty_m2_s2": 2.525162949,
+    "z_with_declared_covariance": 0.8785348529,
+    "all_correlation_worst_standard_uncertainty_m2_s2": 7.363152958,
+    "curvature_multiplier_days_squared": 11816.05438,
+    "quadratic_clock_curvature_abs_to_mimic_residual_per_day2": 2.08898113e-21,
+    "example_transfer_bias_1e_minus_16_m2_s2": 8.987551787
+  },
+  "spatial_transfer": {
+    "geodetic_fraction": 4.357004101e-14,
+    "Sr_shift_Hz": 18.70148156,
+    "geom_standard_fraction": 3.337950168e-18,
+    "clock_standard_fraction": 2.892890146e-17,
+    "three_cell_downlink_gain_Hz": 0.000130710123,
+    "three_cell_uplink_change_Hz": -0.000130710123,
+    "line_geodetic_standard_Hz": 1.00138505e-08,
+    "one_radian_phase_time_s": 1217.617575,
+    "h_times_three_cell_downlink_gain_J": 8.660944446e-38
+  },
+  "thermal_specific_model": {
+    "odds_at_low_station": 0.512,
+    "p_at_low_station": 0.3386243386,
+    "common_equilibrium_equal_local_gaps_change_log_odds": -2.916712105e-14,
+    "common_equilibrium_equal_local_gaps_change_p": -6.53220706e-15,
+    "same_local_temperature_equal_local_gaps_change_p": 0,
+    "ideal_sample_count_for_1se_if_low_p_known": 5.248636464e+27,
+    "old_active_balanced_plus_none_minus": [
+      0.248015873,
+      0.625,
+      0.126984127
+    ]
+  }
+}

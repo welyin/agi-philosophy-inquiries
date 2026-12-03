@@ -1,0 +1,46 @@
+{
+  "round": 2281,
+  "kreuzer": {
+    "article": "L. B. Kreuzer, Physical Review 169 (1968), 1007–1012, sections I.A–C and II",
+    "doi": "https://doi.org/10.1103/PhysRev.169.1007",
+    "material": "PTFE cylinder in a full tank of dibromomethane and trichloroethylene; aluminium torsion beam",
+    "cylinder_length_and_diameter_inch": 9,
+    "period_s": 400,
+    "mean_window_h": 3,
+    "max_temperature_change_in_window_C": 0.02,
+    "buoyancy_checks_per_day": 2,
+    "neutral_thermistor_ohm": [1128.7, 0.6],
+    "uncorrected_signal_at_buoyancy_zero": [3.2, 3.4],
+    "string_corrected_fractional_density_difference": [0.000012, 0.000044]
+  },
+  "morrison_hill": {
+    "article": "D. Morrison and H. A. Hill, Physical Review D 8 (1973), 2731–2733, equations (1)–(3) and closing comparison",
+    "doi": "https://doi.org/10.1103/PhysRevD.8.2731",
+    "r_cm": 24.1,
+    "d_cm": 25.0,
+    "cylinder_mass_g": 20500,
+    "end_mass_g": 101.5,
+    "servo_torque_dyne_cm_per_record_unit": 3.69e-8,
+    "reported_geometry_torque_dyne_cm": 0.00198,
+    "reported_design_fraction_per_record_unit": 1.9e-5,
+    "reported_linear_fraction_per_record_unit": 1.3e-5,
+    "thermal_fraction_slope_magnitude_per_ohm": 2e-5,
+    "fit_points": 61,
+    "finite_shape_fractional_reduction_estimate": [0.1, 0.2],
+    "fringe_field_fractional_increase_estimate": 0.1
+  },
+  "model": {
+    "G_cgs_for_recalculation": 6.67430e-8,
+    "speed_of_light_m_s": 299792458,
+    "added_port_offset_cm": 5.0,
+    "distance_multiples": [1, 1.5, 2],
+    "example_transfer_joule": 1.0,
+    "thermal_displacement_control": "universal source response of a centered compact mass, separately calibrated; a real immersed cylinder has a spatial form factor",
+    "transfer": "heat gains Q, work loses Q in paid fixed slots, after minus before. Compare two configurations exchanging the slot assignments."
+  },
+  "previous": {
+    "results": "../2279/results.json",
+    "path": ["models", "gap_length", "finite_heat", "opposed_ends", "down_zero_up"],
+    "scope": "all ready four-spin endpoints for this specified preparation, no force pointer; an energy-resolved work payer and matched return remain additional requirements"
+  }
+}

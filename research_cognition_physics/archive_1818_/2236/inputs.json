@@ -1,0 +1,68 @@
+{
+  "round": 2236,
+  "ptb": {
+    "article": "https://doi.org/10.1103/PhysRevApplied.21.L061001",
+    "supplement": "https://arxiv.org/pdf/2309.14953",
+    "dataset": "https://doi.org/10.7795/720.20250315",
+    "data_owner": "Grotti et al., PTB (2025), CC BY-ND 4.0; unchanged factual rows of ratio_data.csv in original column order.",
+    "zip_url": "https://oar.ptb.de/files/download/681c53fb53218de84f08e96b",
+    "zip_sha256": "c8c0a5baac3dbe04755b320a84efe4de040ba036a23256308e3daabf54c184cf",
+    "ratio_csv_sha256": "802c9353ebd7c0bb84f68edb8300352b92d4f728d2769dfae6b79aa60b68be20",
+    "unit_fraction": 1e-17,
+    "row_locator": "ratio_data.csv, nonblank data rows after the named header, original order: 1-5 Local 1, 6-10 Remote, 11-15 Local 2. All frequency differences and uncertainty columns are in units of 1e-17.",
+    "columns": "Date;Campaign;Sr2-Sr1;u_stat;u_Sr2_noL;u_Sr2_L;u_Sr2;u_Sr1_noL;u_Sr1_L;u_Sr1;u_grav;u_tot",
+    "rows": [
+      "15.08.2018;Local 1;-0.15;1.14;0.78;1.05;1.31;1.5;0.34;1.54;0.06;2.32",
+      "23.08.2018;Local 1;9.15;0.83;0.96;0.72;1.2;1.44;0.34;1.48;0.06;2.08",
+      "28.08.2018;Local 1;2.94;0.55;0.99;0.72;1.22;1.4;0.34;1.44;0.06;1.97",
+      "30.08.2018;Local 1;6.87;0.84;1.44;0.72;1.61;1.61;0.34;1.65;0.06;2.46",
+      "31.08.2018;Local 1;6.41;0.49;1.06;1.05;1.49;1.61;0.34;1.65;0.06;2.28",
+      "21.11.2018;Remote;4363.88;1.8;2.09;1.98;2.88;1.49;0.34;1.53;0;3.72",
+      "22.11.2018;Remote;4363.85;2.92;2.17;1.98;2.94;2.05;0.34;2.08;0;4.64",
+      "23.11.2018;Remote;4366.59;1.98;2.49;1.98;3.18;2.05;0.34;2.08;0;4.28",
+      "26.11.2018;Remote;4364.13;1.39;3.1;1.98;3.68;1.55;0.34;1.59;0;4.24",
+      "27.11.2018;Remote;4364.23;1.83;1.84;1.98;2.7;1.55;0.34;1.59;0;3.63",
+      "07.08.2019;Local 2;5.11;0.93;1.34;3.55;3.79;1.49;0.36;1.53;0.12;4.2",
+      "08.08.2019;Local 2;4.89;1.11;1.6;3.55;3.89;1.49;0.36;1.54;0.12;4.33",
+      "14.08.2019;Local 2;3.1;1.46;1.67;3.55;3.92;1.44;0.36;1.49;0.12;4.44",
+      "15.08.2019;Local 2;6.44;1.64;1.55;3.55;3.87;1.81;0.36;1.84;0.12;4.59",
+      "16.08.2019;Local 2;5.22;0.72;1.92;3.55;4.04;1.59;0.36;1.63;0.12;4.41"
+    ],
+    "accepted_second_counts": {
+      "20180815_local1.csv": 3561,
+      "20180823_local1.csv": 6451,
+      "20180828_local1.csv": 16802,
+      "20180830_local1.csv": 7475,
+      "20180831_local1.csv": 15696,
+      "20181121_remote.csv": 11277,
+      "20181122_remote.csv": 4723,
+      "20181123_remote.csv": 6223,
+      "20181126_remote.csv": 14176,
+      "20181127_remote.csv": 7385,
+      "20190807_local2.csv": 8140,
+      "20190808_local2.csv": 2655,
+      "20190814_local2.csv": 2925,
+      "20190815_local2.csv": 7118,
+      "20190816_local2.csv": 10272
+    }
+  },
+  "printed": {
+    "U_clock": 3918.1,
+    "u_clock": 2.6,
+    "U_geodesy": 3915.88,
+    "u_geodesy": 0.3,
+    "local": 50,
+    "local_u": 32,
+    "remote": 43645,
+    "remote_u": 36,
+    "clock_unit": 1e-18,
+    "Sr_reference_Hz": 429228000000000
+  },
+  "links": {
+    "source": "../2231/inputs.json",
+    "source_result": "../2231/results.json",
+    "clock_example": "../2232/inputs.json",
+    "balanced_table": "../2234/results.json"
+  },
+  "scope": "Daily-date affine holdout is a retrospective alternative to the authors' constant-offset reduction. B=MPQ is the higher station. Only finite thermal-packet predictions are prospective."
+}
