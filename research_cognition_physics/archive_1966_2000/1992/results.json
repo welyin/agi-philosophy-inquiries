@@ -1,0 +1,124 @@
+{
+  "slope_unit": "1e-9 per unit solar potential / c^2",
+  "rank": 2,
+  "rows": [
+    [
+      -6.95,
+      0,
+      0
+    ],
+    [
+      -8.78,
+      1,
+      0
+    ],
+    [
+      -2.52,
+      1,
+      0
+    ]
+  ],
+  "left_null_in_observation_order": [
+    0.9007194244604,
+    -1,
+    1
+  ],
+  "fixed_ratio_E3_E2_reconstructed": [
+    16.68,
+    20.85
+  ],
+  "fixed_ratio_E3_E2_annual_amplitude_1e_minus18": [
+    2.7522,
+    3.44025
+  ],
+  "neutral_minus_charged_E3_annual_amplitude_1e_minus18": [
+    -2.47896,
+    3.0987
+  ],
+  "neutral_Cs_prediction_and_max_one_width": [
+    -55.024,
+    458.78
+  ],
+  "residual_centers": {
+    "INRiM_local_Cs_2023": 55.024,
+    "NIST_international_PSFS_2019": -744.976
+  },
+  "all_marginal_boxes": {
+    "1": {
+      "forecast_box": [
+        -513.804,
+        403.756
+      ],
+      "separate": {
+        "INRiM_local_Cs_2023": {
+          "data_box": [
+            -1200.0,
+            1200.0
+          ],
+          "allowed_added_neutral_slope": [
+            -1603.756,
+            1713.804
+          ],
+          "offset_zero_possible": true,
+          "example_offset_possible": false
+        },
+        "NIST_international_PSFS_2019": {
+          "data_box": [
+            -2200.0,
+            600.0
+          ],
+          "allowed_added_neutral_slope": [
+            -2603.756,
+            1113.804
+          ],
+          "offset_zero_possible": true,
+          "example_offset_possible": false
+        }
+      },
+      "combined_offset_if_PSFS_tracks_Cs": [
+        -1603.756,
+        1113.804
+      ]
+    },
+    "2": {
+      "forecast_box": [
+        -972.584,
+        862.536
+      ],
+      "separate": {
+        "INRiM_local_Cs_2023": {
+          "data_box": [
+            -2400.0,
+            2400.0
+          ],
+          "allowed_added_neutral_slope": [
+            -3262.536,
+            3372.584
+          ],
+          "offset_zero_possible": true,
+          "example_offset_possible": false
+        },
+        "NIST_international_PSFS_2019": {
+          "data_box": [
+            -3600.0,
+            2000.0
+          ],
+          "allowed_added_neutral_slope": [
+            -4462.536,
+            2972.584
+          ],
+          "offset_zero_possible": true,
+          "example_offset_possible": false
+        }
+      },
+      "combined_offset_if_PSFS_tracks_Cs": [
+        -3262.536,
+        2972.584
+      ]
+    }
+  },
+  "if_historical_ion_sensitivity_replaces_modern_at_fixed_observable": {
+    "forecast": -55.28796486091,
+    "shift": -0.2639648609078
+  }
+}

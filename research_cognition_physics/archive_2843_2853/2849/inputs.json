@@ -1,0 +1,54 @@
+{
+  "scalar_mass_GeV": 10968141467.88675,
+  "y": 1e-20,
+  "proton_GeV": 0.93827208816,
+  "neutron_GeV": 0.9395654205,
+  "pion_GeV": 0.1349768,
+  "electron_GeV": 0.00051099895,
+  "light_mass_max_GeV": 1e-9,
+  "W0_GeV2": 0.151,
+  "W0_box": [
+    0.014,
+    0.008,
+    0.026
+  ],
+  "W1_abs_GeV2": 0.134,
+  "W1_box": [
+    0.018,
+    0.002,
+    0.002
+  ],
+  "Vud": 0.974,
+  "neutral_over_charged_amplitude_tolerance": 0.02,
+  "hbar_GeV_s": 6.582119569e-25,
+  "year_s": 31557600,
+  "neutron_beta_lifetime_s": 880,
+  "proper_watch_s": 100,
+  "cone_half_angle_deg": 30,
+  "two_photon_branch_and_common_efficiency": 0.98,
+  "gauge_baseline": {
+    "p": {
+      "reference_lifetime_yr": 2.4e+34,
+      "min_central_ratio": 0.49
+    },
+    "n": {
+      "reference_lifetime_yr": 1.4e+33,
+      "min_central_ratio": 0.0058
+    }
+  },
+  "assumptions": [
+    "Rank-one first generation in the up-quark and charged-lepton mass bases at matching, common run-down C_i/C_e=-Vud*Uei. Effective Vud=.974 is registered at low energy; original 1799 angles refer to 10 PeV.",
+    "All weak active row weight is on the declared kinematically accessible light modes. Nuclear W0/W1 and two-photon response support the declared simultaneous box. The 2% amplitude criterion is an extra input.",
+    "Paired cones cut the reconstructed pion direction in the known rest frame. Separate nearly hermetic photon acceptance with effective yield .98, parity-paired efficiency, matched source histories and conditional sideband control.",
+    "The 2841 gauge reference uses its central hadronic values in the same charged and inclusive neutral final states. Interference with X is retained in the observable rate."
+  ],
+  "sources": [
+    "../../archive_2824_2842/2842/results.json",
+    "../../archive_2824_2842/2841/independent_results.json",
+    "../../archive_2824_2842/2839/inputs.json",
+    "../../archive_1798_1815/1799/inputs.json",
+    "https://arxiv.org/pdf/2111.01608",
+    "https://pdg.lbl.gov/2025/tables/rpp2025-sum-mesons.pdf",
+    "https://pdg.lbl.gov/2025/tables/rpp2025-sum-baryons.pdf"
+  ]
+}

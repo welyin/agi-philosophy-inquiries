@@ -1,0 +1,15 @@
+{
+  "old_contact": "../../archive_1818_1854/1853/check.py",
+  "old_pairs": "../../archive_1818_1854/1835/check.py",
+  "one_based_pairs": "The remaining four labels stay in their original ascending order on each insertion.",
+  "shape": "Use the old radar stretch q=0.1, m=1, ky=1, kx=1/1.1. Ground energies of both four-leg shapes are zero. beta is fixed by the original unstrained two/five thermometer. The 1853 two directional gates and the incoming three-level Gibbs state are retained.",
+  "extra_port": [2,5],
+  "thermal_protocol": "One independent fair scheduled choice per slot between the original three-level contact at its original pulse time and one full pi/2 exchange on the new unaltered whole port. Supply independent Gibbs sources at the same temperature. Keep old outlet, source, choice and failed preparations accounted separately. The reduced state is tested without feedback from old choices.",
+  "slots": [120,240],
+  "spectral_protocol": "Two driven half-mixing (pi/4) pulses on the same entire physical insertion with adjustable relative phase, free stationary evolution between, ordinary four/six final read. Include switching/clock energy; measure the old four-state code with uniform microshape (dimension two).",
+  "spectral_prior_max_abs_residual_gap": 1.0,
+  "weak_spectrally_selected_example": {"pair":[1,5], "detuning_to_coupling":2000.0, "resonant_pulse_area":1.5707963267948966},
+  "ramsey_certified_real_deficit": 0.001,
+  "per_total_pulse_area": "Extra duration, phase and drift in the implemented pulses must have an independently verified budget. A sufficient Duhamel budget below does not estimate hardware availability.",
+  "strong_pulse_g_example": 10000.0
+}

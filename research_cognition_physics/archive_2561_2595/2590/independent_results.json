@@ -1,0 +1,59 @@
+{
+  "periodic_control_lattice": [
+    8,
+    8
+  ],
+  "orbitals_at_each_physical_site": 2,
+  "wavevector_in_units_of_inverse_lattice_spacing": [
+    "pi/4",
+    0
+  ],
+  "hbar_inverse_gap_units_pulse_duration": 0.03,
+  "upper_probability_error_bound_each_dwell": 0.03,
+  "difference_error_bound": 0.06,
+  "systems": {
+    "specified_texture": {
+      "ideal_upper_probabilities_short_long": [
+        0.0,
+        1.0
+      ],
+      "ideal_adiabatic_signed_half_shift_in_lattice_spacings": 6.283185307,
+      "finite_duration_upper_probabilities_short_long": [
+        0.0002393807366,
+        0.9997606164
+      ]
+    },
+    "reflected_texture": {
+      "ideal_upper_probabilities_short_long": [
+        1.0,
+        0.0
+      ],
+      "ideal_adiabatic_signed_half_shift_in_lattice_spacings": -6.283185307,
+      "finite_duration_upper_probabilities_short_long": [
+        0.9997607082,
+        0.0002392888691
+      ]
+    },
+    "fixed_orbital": {
+      "ideal_upper_probabilities_short_long": [
+        0.0,
+        0.0
+      ],
+      "ideal_adiabatic_signed_half_shift_in_lattice_spacings": 0.0,
+      "finite_duration_upper_probabilities_short_long": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "alias_on_eight_columns": {
+    "2": {
+      "large_system_shift_at_initial_kx_pi_over_4": 6.283185307,
+      "sixteen_column_kx_pi_over_8_signed_upper_rate_difference": -0.7071067812
+    },
+    "-6": {
+      "large_system_shift_at_initial_kx_pi_over_4": -18.84955592,
+      "sixteen_column_kx_pi_over_8_signed_upper_rate_difference": 0.7071067812
+    }
+  }
+}

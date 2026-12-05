@@ -1,0 +1,89 @@
+{
+  "positive_inventory_radial_times": {
+    "0.00025": [
+      2.4999864594523427,
+      3.1251029955070755,
+      5.996788339965157
+    ],
+    "0.001": [
+      2.4999462270218507,
+      3.12541364672067,
+      5.987149650938894
+    ]
+  },
+  "original_2780_routes": {
+    "0": [
+      {
+        "meeting": 0.68533620598642,
+        "commit_proper_time": 0.9018264324207476,
+        "ack_source_time": 1.339973543207356,
+        "deadline_margin": 0.09817356757925244
+      },
+      {
+        "meeting": 1.02437039330322,
+        "commit_proper_time": 1.4186666563545212,
+        "ack_source_time": 2.214637249559573,
+        "deadline_margin": 0.08133334364547884
+      }
+    ],
+    "0.00025": [
+      {
+        "meeting": 0.6853274077642099,
+        "commit_proper_time": 0.9018174301157262,
+        "ack_source_time": 1.3399384604986917,
+        "deadline_margin": 0.09818256988427376
+      },
+      {
+        "meeting": 1.024344608657587,
+        "commit_proper_time": 1.4186399384218924,
+        "ack_source_time": 2.2144924502089345,
+        "deadline_margin": 0.0813600615781076
+      }
+    ],
+    "0.001": [
+      {
+        "meeting": 0.6853010147261265,
+        "commit_proper_time": 0.9017904248041593,
+        "ack_source_time": 1.3398332144397227,
+        "deadline_margin": 0.09820957519584073
+      },
+      {
+        "meeting": 1.0242672654641927,
+        "commit_proper_time": 1.4185597949549864,
+        "ack_source_time": 2.214058031655177,
+        "deadline_margin": 0.08144020504501359
+      }
+    ]
+  },
+  "beta": 0.6,
+  "derivative_wrt_KL_squared_at_zero": "-1183/96",
+  "cases": {
+    "0": {
+      "central_event_times_over_L": [
+        2.5000000000000027,
+        3.124999999999989,
+        6.000000000000005
+      ],
+      "passes_holdout_deadline": false,
+      "offset_from_flat": 5.329070518200751e-15
+    },
+    "0.00025": {
+      "central_event_times_over_L": [
+        2.499987009006608,
+        3.1250987998264743,
+        5.9969190808029404
+      ],
+      "passes_holdout_deadline": false,
+      "offset_from_flat": -0.0030809191970595506
+    },
+    "0.001": {
+      "central_event_times_over_L": [
+        2.4999483947851373,
+        3.1253967201225064,
+        5.987674035407028
+      ],
+      "passes_holdout_deadline": true,
+      "offset_from_flat": -0.012325964592972305
+    }
+  }
+}
