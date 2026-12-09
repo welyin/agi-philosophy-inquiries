@@ -1,0 +1,43 @@
+{
+  "round": 3741,
+  "date": "2026-12-08",
+  "status": "ACCEPTED_CONDITIONAL_SCOPE",
+  "new_axioms": 0,
+  "scope": "同一对梁两脉冲程序的共同有效温度与增益可行区间、原工作表的独立截距、非线性外推反例、平衡机械差分噪声及实际留出条件。",
+  "python_checks": [
+    {
+      "interpreter": "D:/workspace/agi-soca/.venv/Scripts/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "thermometry_check.py --check --source-xlsx <verified FigureS2.xlsx>"
+      ]
+    },
+    {
+      "interpreter": "C:/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "thermometry_check.py --check --source-xlsx <verified FigureS2.xlsx>"
+      ]
+    }
+  ],
+  "sha256": {
+    "archive_3670_/3737/independent_inputs.json": "a98cb70f4a300ac86248144974e2c4ab517febfc4c1a445df323b5a4df0d021d",
+    "archive_3670_/3737/inputs.json": "051454a3e16d4c3aa5b6fb2c451e6688f9599c9ca583dc013fa9f916563dd5c2",
+    "archive_3670_/3741/check.py": "f3ea5b296ded322491ed98c5bc7cf3152d89941bd38aa96ddb1e096350464acb",
+    "archive_3670_/3741/independent_check.py": "2d3ec71590777f946b530995db8fd39e8c2a096c9c1d88281f7e459da85a8218",
+    "archive_3670_/3741/independent_results.json": "5c3541c4f2bf54aeea0d8f731b2b66d34c67dde1784bba678b90d9df09fdcef3",
+    "archive_3670_/3741/independent_review.md": "fcb452d2da7679b294f46e4734aa4f4f9de9d9e2487ec19c2a5eb7a2f8d06d50",
+    "archive_3670_/3741/inputs.json": "1cf1e9037c449c95a8887f647acb703f45ba4d037e4f2967f344da9b167455f3",
+    "archive_3670_/3741/proof.md": "1965f84f9a3741280459c140b30cfa7f2a831377e5d353efccd2914387ca1e43",
+    "archive_3670_/3741/protocol.md": "46bcc5a84f08691ed4e6adb65601b33e237f9d5209a31831f2ad6d7aa2e7093a",
+    "archive_3670_/3741/results.json": "2cf650f4eb2870d7a9c834c174d94e8813e5ba43e41b75c8ef6d49ff93e04ad4",
+    "archive_3670_/3741/thermometry_check.py": "4286691480e447d8c781fb448c2c1182ccf7f95824a1e8d4a446159eaf5b90c5",
+    "archive_3670_/3741/thermometry_results.json": "692c8458e7164c3ae3c06b1b7b04ca521c7079eafa69dca3784b164d5b4eab39",
+    "archive_3670_/3741/thermometry_review.md": "bf4f22f36c2bfe9516daac1e75bb81ecaaaf591b6a63b9b155e8d0cf8d7074a4",
+    "archive_3670_/research_note_3736.md": "4ec3aebdbe9fbc2b71b50dac601259cbe8759989a520a472d06a6d2735d38b57",
+    "archive_3670_/research_note_3739.md": "c39c2e54d04880e25f60e5b00e8b7146df2e1b8502f5ca6ebfe9709708127859",
+    "archive_3670_/research_note_3741.md": "7fe8e1705d8275915906c6292d9efafdf8d166a1100d8602c54668ddc1acd685"
+  }
+}

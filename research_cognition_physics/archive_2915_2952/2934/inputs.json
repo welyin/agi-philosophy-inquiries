@@ -1,0 +1,39 @@
+{
+  "akhtar": {
+    "article": "M. Akhtar et al., Nature Communications 14, 531 (2023)",
+    "doi": "https://doi.org/10.1038/s41467-022-35285-3",
+    "text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9908934/",
+    "locator": "Preserving qubit coherence, Fig. 4a and its caption; Methods, Ramsey experimental sequence; Data availability",
+    "system": "171Yb+ ground hyperfine clock states, m_F=0; microwave Ramsey and fluorescence in Zone 1",
+    "ramsey_time_s": 0.100,
+    "link_path_um": 684,
+    "one_link_time_s": 0.0008,
+    "repeats_per_analysis_phase": 100,
+    "directly_reported_links": [0, 2, 100],
+    "paired_links_per_roundtrip": 2,
+    "static_referenced_offsets_rad": [1.8690, 3.7988],
+    "last_digit_errors_rad": [0.0001, 0.0001],
+    "fringe_contrast": [0.96, 1.00, 0.97],
+    "fringe_contrast_error": [0.02, 0.02, 0.02],
+    "quasistatic_frequency_shift_scale_Hz": 6,
+    "limitation": "Transcribed published fit summaries. Individual binary shots, covariance, acquisition order and independent per-run phase reference are unavailable here. The paper states underlying data are available upon request."
+  },
+  "blakestad": {
+    "article": "R. B. Blakestad et al., Physical Review Letters 102, 153002 (2009)",
+    "doi": "https://doi.org/10.1103/PhysRevLett.102.153002",
+    "locator": "Paragraphs accompanying Fig. 2, Table I Doppler recooling column",
+    "qubit": "9Be+; Raman spin echo, full E-C-E roundtrip in zero halves, second half only, or both halves",
+    "half_time_s": 0.000280,
+    "inserted_roundtrips": [0, 1, 2],
+    "fringe_contrast": [0.850, 0.860, 0.856],
+    "fringe_contrast_error": [0.005, 0.005, 0.005],
+    "well_frequency_MHz": 3.6,
+    "horizontal_vertical_recooling_quanta_one_ion": [[7.9, 1.5], [14.5, 2.0]],
+    "horizontal_vertical_recooling_quanta_two_ions": [[16.6, 1.8], [53.0, 1.2]],
+    "limitation": "Echo residual angle not tabulated in prose. Heating measurements on the horizontal and turning routes are separate experiments from the single-ion E-C-E Ramsey measurement."
+  },
+  "training": "0 and 2-link Ramsey phase at one 100-ms delay",
+  "retrospective_holdout": "100-link phase at the same delay",
+  "physical_model": "Every pair of links adds a common roundtrip Z phase relative to parking at Zone 1 for the same time, after common reference, dwell and nontransport evolutions have been accounted for.",
+  "validation": "All data are published. This is a retrospective split without image inspection or a new measurement."
+}

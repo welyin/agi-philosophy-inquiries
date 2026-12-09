@@ -1,0 +1,96 @@
+{
+  "static_same_in_both_branches": {
+    "flux": 1,
+    "energy_uniform_over_Estar": 1,
+    "colored_topological_phase_rad": 0,
+    "electromagnetic_topological_phase_rad": 0,
+    "coarse_thermal_rows": [
+      {
+        "heat_cos": 0.6259746265156716,
+        "heat_sin": 0.2818055464103431,
+        "phase_reconstruction_error_cycles": 0.0035734784568783665
+      },
+      {
+        "heat_cos": 0.6390108080353825,
+        "heat_sin": 0.2592262176815135,
+        "phase_reconstruction_error_cycles": 0.0032383519662727133
+      }
+    ],
+    "uniform_transverse_spectrum": {
+      "two_Bstar": 12.566370614359172,
+      "spectral_cut": 31.41592653589793,
+      "counts_DdagD_DDdag": [
+        3,
+        2
+      ],
+      "signed_index": 1
+    },
+    "nonuniform_example": {
+      "energy_over_Estar": 1.125,
+      "fine_cell_flux_by_column": [
+        0.0691314559621623,
+        0.0691314559621623,
+        0.05586854403783769,
+        0.0558685440378377
+      ]
+    },
+    "old_EDM_compensators_e_cm": [
+      3e-28,
+      -3e-28
+    ]
+  },
+  "exact_period_checks": 2401,
+  "phase_calibration": {
+    "A": {
+      "K": 0,
+      "c2": -1,
+      "Qc": "1",
+      "index_d_u_e": [
+        1,
+        1,
+        0
+      ],
+      "ideal_raw_probabilities": [
+        0.8030843510584167,
+        0.6942675375442289
+      ],
+      "decoded_phase_rad": 0.4299999999999999,
+      "per_readout_phase_bound_rad": 0.005142701978460002
+    },
+    "B": {
+      "K": 1,
+      "c2": 0,
+      "Qc": "2/3",
+      "index_d_u_e": [
+        1,
+        2,
+        1
+      ],
+      "ideal_raw_probabilities": [
+        0.823585471734587,
+        0.4697106869951658
+      ],
+      "decoded_phase_rad": 0.016666666666666545,
+      "per_readout_phase_bound_rad": 0.005481148107592751
+    },
+    "holdout": {
+      "K": -1,
+      "c2": -2,
+      "Qc": "4/3",
+      "index_d_u_e": [
+        1,
+        0,
+        -1
+      ],
+      "ideal_raw_probabilities": [
+        0.6509515797672198,
+        0.7476158730085385
+      ],
+      "decoded_phase_rad": 0.8433333333333334,
+      "per_readout_phase_bound_rad": 0.005901288689049555
+    }
+  },
+  "holdout_prediction_rad": 0.8433333333333332,
+  "holdout_prediction_radius_rad": 0.03,
+  "holdout_prediction_vs_readout_radius_rad": 0.04
+}

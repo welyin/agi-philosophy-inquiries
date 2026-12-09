@@ -1,0 +1,46 @@
+{
+  "source": "../3771/inputs.json",
+  "source_results": "../3771/results.json",
+  "thermal": "../3814/inputs.json",
+  "layout": [
+    "B",
+    "L",
+    "R",
+    "F"
+  ],
+  "active_pair": [
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1
+    ]
+  ],
+  "energy_weights": [
+    1,
+    1,
+    1,
+    0
+  ],
+  "battery_levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "initial_battery_level": 3,
+  "edge_model": "independently switchable logical h*zeta*n_(j,1)*n_(j+1,1), local phases removed; compare with passive number-preserving quadratic controls",
+  "conditional_rate_example_Hz": 100000000,
+  "design_error_per_CZ": 0.0005,
+  "design_error_per_local": 0.0001,
+  "design_error_extra_preparation_readout": 0.01
+}

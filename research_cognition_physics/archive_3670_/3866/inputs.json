@@ -1,0 +1,41 @@
+{
+  "lattice": "../3863/inputs.json",
+  "observation": "../3859/independent_results.json",
+  "incident": "../3862/inputs.json",
+  "nu_over_h_Hz": 200,
+  "lambda_Hz": 2,
+  "base_gap_Hz": 4,
+  "source_hopping_Hz": 25,
+  "energy_over_h_Hz": 0,
+  "fock_rule": "nonadjacent occupied bonds among -4 through 4, 89 configurations",
+  "single_mediator_profile": "sign(c)*sqrt(lambda*c*c*(nu+lambda*c*c))",
+  "segmented_spin_groups": [
+    [
+      -4,
+      -3
+    ],
+    [
+      -2,
+      -1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "unseen_configuration": [
+    -4,
+    4
+  ],
+  "near_calibrations": [
+    0,
+    1
+  ],
+  "spatial_freeze": "separate preparation, conditional on accepted matter runs, all incident monochromatic source launches",
+  "spin_readout": "original dressed lower level; possible thermal excitation, controls, cooling, reset, and independent transmitted-branch partner interference to be calibrated",
+  "incident_spectral_bounds": "../3862/results.json"
+}

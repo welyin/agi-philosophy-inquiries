@@ -1,0 +1,32 @@
+{
+  "round": 3066,
+  "lattice": "Infinite cubic lattice with unit spacing, finite support. T_i e_r=e_(r+e_i); D_i=T_i-1; Delta_i=T_i^-1 D_i^2. Mixed strain components stored on suitably registered plaquettes.",
+  "units": "One packet per occupied material slot, unit rest-energy change and unit curvature-to-energy calibration. Diagonal and shear records may change by half an elementary unit; finite buffers and resonant field/battery states are model inputs.",
+  "oblique_exchange": {
+    "origin": [
+      -2,
+      0,
+      1
+    ],
+    "first_edge": [
+      2,
+      -1,
+      0
+    ],
+    "second_edge": [
+      0,
+      1,
+      2
+    ],
+    "fourier_wavevector_numerator": [
+      1,
+      3,
+      2
+    ],
+    "fourier_period": 17,
+    "probe_definition": "sum_x C(x) exp(+i k.x) for one positive plaquette cycle with final source (T^u-1)(T^v-1)e_r. The signs, mix of components, and lattice registration are declared before the probe is evaluated."
+  },
+  "rabi_angle_over_pi": 0.375,
+  "random_seed": 3066,
+  "random_cases": 40
+}

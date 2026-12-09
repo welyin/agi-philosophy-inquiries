@@ -1,0 +1,35 @@
+{
+  "c_m_s": 299792458.0,
+  "h_J_s": 6.62607015e-34,
+  "experiment_2009": {
+    "gap_mm": 0.5,
+    "lengths_mm": [6.4, 25.4],
+    "reported_spectral_cutoff_THz_approx": 0.3,
+    "reported_short_guide_echo_onset_ps_approx": 43,
+    "design_frequencies_THz": [0.4, 0.5, 0.8],
+    "source": "https://bpb-us-w2.wpmucdn.com/sites.brown.edu/dist/a/570/files/2024/07/TE1_JOSAB.pdf",
+    "mode_comparison": "https://doi.org/10.1364/OE.17.014839"
+  },
+  "experiment_2017": {
+    "plate_thickness_um": 30,
+    "mean_pitch_um": 330,
+    "pitch_spatial_sd_um": 5,
+    "incidence_deg": 45,
+    "reported_cutoff_normal_THz_approx": 0.5,
+    "reported_cutoff_oblique_THz_approx": 0.7,
+    "measured_ports": [
+      {"f_THz": 0.2, "TE_reflected_vs_mirror": 0.96, "TEM_transmitted_vs_open": 0.96},
+      {"f_THz": 0.5, "TE_reflected_vs_mirror": 0.96, "TEM_transmitted_vs_open": 0.84}
+    ],
+    "source": "https://doi.org/10.1038/s41598-017-06297-7"
+  },
+  "design": {
+    "example_mirror_absolute_floor": 0.98,
+    "example_collection_cone_half_angle_deg": 2,
+    "anisotropic_normal_relative_epsilon": 1.44,
+    "skin_resistance_ohm": 0.25,
+    "vacuum_impedance_ohm": 376.7303134,
+    "wall_test_input_mW": 1,
+    "wall_test_freq_THz": 0.5
+  }
+}

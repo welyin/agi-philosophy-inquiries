@@ -1,0 +1,16 @@
+{
+  "device": "../3692/inputs.json",
+  "source": "../3695/inputs.json",
+  "gates": "../3697/inputs.json",
+  "nonlinear_contact": "../3701/inputs.json",
+  "label_counts": [2, 3],
+  "storage": "one set of the original three rails, plus one full three-rail coherent storage bank per additional distinguishable temporal slot",
+  "preparation_s": 0.000002,
+  "measurement_window_s": 0.0000015,
+  "read_probability_halfwidth_per_herald": 0.01,
+  "single_particle_analysis_operator_norm_error": 0.005,
+  "contamination_per_heralded_input_upper": 0.002,
+  "preparation_and_failure_accounting": "Initially independent Gibbs oscillators; nondestructive joint vacuum flag before loading, verified one photon per label on entrance. Control a signed permutation of label slots using one ancilla with k! states. Project it back and jointly require k photons. Failures logged. Reference and analysis clocks matched; measured bounds conditional on the stated supply. Temperature of residual thermal recoupling during operations must be independently checked.",
+  "competitor": "optional controlled phase pi on simultaneous occupation of rail 0 of label 0 and rail 1 of label 1 between preparation and analysis; same total exposure for the reference",
+  "measurements": "On independently prepared copies measure collisions in identity basis and after the same 50/50 two-rail or three-rail balanced mixer for each label. Count exactly one photon per label and all distinct accepted output rails. Track surviving one-per-label fraction independently."
+}

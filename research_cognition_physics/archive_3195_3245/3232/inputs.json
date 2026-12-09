@@ -1,0 +1,26 @@
+{
+  "action": "3230 isotropic four-dimensional nearest-neighbor scalar action, periodic in space and infinite Euclidean time; positive regulator m",
+  "species": 1,
+  "slab_fraction": 0.5,
+  "regions": "A is lower half; added pixels all at the next normal layer; dimers parallel to y separated along x; for the separated-pixels row the two sites are two lattice spacings apart along y",
+  "cases": [
+    {"L": 24, "m": 0.06}, {"L": 40, "m": 0.06}, {"L": 64, "m": 0.06},
+    {"L": 64, "m": 0.1}, {"L": 64, "m": 0.03}, {"L": 64, "m": 0.015}
+  ],
+  "separations": [3, 4, 6, 8, 10, 12],
+  "patches_along_y": {"pixel": [0], "nearest_pair": [0, 1], "separated_pair": [0, 2]},
+  "reference_case": {"L": 64, "m": 0.03},
+  "direct_entropy_comparison": {"L": 12, "m": 0.15, "separations": [3, 4]},
+  "calibration_r": 4,
+  "heldout_r": 8,
+  "integration_orders": [48, 80],
+  "square_scaling": {"L": 96, "m": 0.018, "widths": [1, 2, 3, 4, 6, 8], "center_separation_over_width": 2},
+  "square_regulator_checks": [
+    {"L": 96, "m": 0.035, "widths": [4, 6, 8], "center_separation_over_width": 2},
+    {"L": 128, "m": 0.01, "widths": [4, 6, 8], "center_separation_over_width": 2}
+  ],
+  "square_same_box_stress_calibration_distance": 12,
+  "physical_entropy_units": "nats per scalar",
+  "independent_continuum_reference": "https://arxiv.org/abs/1511.05179",
+  "gaussian_reference": "https://arxiv.org/abs/0707.1300"
+}

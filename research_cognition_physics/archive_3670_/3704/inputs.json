@@ -1,0 +1,12 @@
+{
+  "round": 3704,
+  "network": "../3692/inputs.json",
+  "original_carriers": "../3697/inputs.json",
+  "also_check_size": 12,
+  "scope": "fixed global electric flux, no cell charges, oriented outgoing electric links; test cellwise complex linear matrices with no neighboring-link input, no extra local matter, no connection link",
+  "source": "same x-polarized carrier prepared from a calibrated coherent electric quadrature at one common clock phase, unit l2 electric amplitude; use repeated preparations to sample all cell fluxes",
+  "calibration": "at zero gate measure lattice orientation, carrier signs, coherent amplitude and local signed electric pickups independently. The spatially uniform x-to-y rotation on this carrier is the control.",
+  "holdouts": ["pi/2 real x-to-y rotation in odd x slabs, identity in even x slabs", "same rotation in odd z slabs, identity in even z slabs"],
+  "meter": "staggered normalized sum of measured Gauss divergences; subtract calibrated uniform-flux tare; combined dimensionless halfwidth 0.05 on each comparison, conditional resource",
+  "account": "unchanged native capacitances, use norm of the electric link field at the registered instant, independent references for the pickup signs; count controllers, drives, clocks, probe backaction and any supplied charges separately. No granted ability to rotate an arbitrary cell of a physical color triplet."
+}

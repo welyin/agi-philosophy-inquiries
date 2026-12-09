@@ -1,0 +1,45 @@
+{
+  "copies": 2,
+  "damping": 0.25,
+  "meshes": [
+    12,
+    24
+  ],
+  "settings": [
+    [
+      0.06,
+      1,
+      true
+    ],
+    [
+      0.124,
+      1,
+      true
+    ],
+    [
+      0.124,
+      2,
+      true
+    ],
+    [
+      0.22,
+      1,
+      true
+    ],
+    [
+      0.22,
+      2,
+      true
+    ],
+    [
+      0.22,
+      1,
+      false
+    ]
+  ],
+  "source": "At the three lower neighboring sites add h ImTr(X0 X1 X2) exp(-lambda sum of their squared norms) to log weight; measure the upper unbiassed oriented flux sine.",
+  "source_test": "../3398/proof.md",
+  "phase_transfer": "../3388/proof.md",
+  "receiver_paths": "../3395/proof.md",
+  "geometry": "Lower path 0-1-2 and upper square 3-4-5-6-3 with up to three columns. All actual retained bonds have the same kappa; no bare plaquette."
+}

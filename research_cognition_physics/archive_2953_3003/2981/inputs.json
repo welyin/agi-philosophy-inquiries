@@ -1,0 +1,28 @@
+{
+  "round": 2981,
+  "sources": {
+    "LEP_final": "https://arxiv.org/pdf/1302.3415",
+    "LEP_rows": "Appendix B.2, 189_DC_MM_1..10 and 207_DC_MM_1..10; angle of negative outgoing muon relative to incident electron, densities in pb per unit cos(theta), total errors. SM is the separate published ZFITTER comparator, not input to the two spin hypotheses.",
+    "Meyer_mass": "https://arxiv.org/pdf/hep-ex/9907013"
+  },
+  "bin_edges": [-1.0, -0.8, -0.6, -0.4, -0.2, 0.0, 0.2, 0.4, 0.6, 0.8, 1.0],
+  "calibration_abs_cos": [0.0, 0.4],
+  "holdout_abs_cos": {"shoulder": [0.4, 0.8], "outer": [0.8, 1.0]},
+  "data_by_GeV": {
+    "189": {
+      "density": [0.614,0.420,0.530,0.651,1.064,1.313,2.038,2.158,2.954,3.795],
+      "total_errors": [0.080,0.065,0.069,0.077,0.089,0.111,0.123,0.139,0.158,0.216],
+      "published_SM": [0.532,0.514,0.595,0.772,1.044,1.411,1.872,2.426,3.072,3.799]
+    },
+    "207": {
+      "density": [0.518,0.496,0.473,0.781,0.795,0.995,1.630,2.247,2.491,2.995],
+      "total_errors": [0.087,0.075,0.079,0.089,0.104,0.121,0.139,0.159,0.179,0.231],
+      "published_SM": [0.481,0.456,0.510,0.643,0.855,1.145,1.515,1.963,2.489,3.086]
+    }
+  },
+  "signal_min_sqrt_sprime_over_s": 0.85,
+  "previous_flat_calibration": "../2979/inputs.json",
+  "Meyer_positive_muon_mass_over_electron": [206.76838, 0.00017],
+  "illustrative_unmodelled_shape_transfer_fraction": 0.05,
+  "box_multiples": [1,2,3]
+}

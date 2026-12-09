@@ -1,0 +1,25 @@
+{
+  "source_DESY": "https://bib-pubdb1.desy.de/record/275488/files/DESY-M-87-06.pdf",
+  "DESY_locator": "Table 1, cylindrical cavity, diameter 46 cm, length 35 cm, frequencies in MHz. Two TM lines used for calibration.",
+  "DESY_diameter_m": 0.46, "DESY_length_m": 0.35,
+  "TM010_MHz": 497.458, "TM011_MHz": 657.053,
+  "withheld_modes": [
+    ["TE111", "TE", 1, 1, [577.037, 577.552]],
+    ["TE211", "TE", 2, 1, [765.147]],
+    ["TM110", "TM", 1, 0, [794.211, 794.727]],
+    ["TE011", "TE", 0, 1, [903.763]],
+    ["TM012", "TM", 0, 2, [994.663]],
+    ["TE212", "TE", 2, 2, [1064.418]]
+  ],
+  "source_temperature": "https://doi.org/10.1098/rsta.2015.0049",
+  "table4_kelvin_length_ratio_standard_deviation_ppm": [
+    [478, 1.001524, 3.6], [569, 1.002949, 2.9], [673, 1.004651, 46.6],
+    [772, 1.006368, 11.8], [871, 1.008225, 13.3], [1000, 1.010788, 57.2]
+  ],
+  "design": {
+    "scale": 1.25, "capacitance_to_ground_and_between": [1.0, 2.0, 0.4],
+    "loop_inductance_and_mutual": [1.4, 0.9, 0.25],
+    "conserved_charges": [1.1, -0.6], "conserved_fluxes": [0.7, 1.4],
+    "initial_elapsed_time": 1.9, "levels_per_LC": 6
+  }
+}

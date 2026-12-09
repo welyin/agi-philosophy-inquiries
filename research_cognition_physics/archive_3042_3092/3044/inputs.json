@@ -1,0 +1,36 @@
+{
+  "source_atomic_spectroscopy": {
+    "url_g": "https://doi.org/10.1103/PhysRev.174.23",
+    "url_hfs": "https://doi.org/10.1103/PhysRev.127.524",
+    "minus_gI_over_gJ": 0.00049699147,
+    "gI": -0.0009951414,
+    "hfs_Hz": 6834682614,
+    "hfs_printed_halfwidth_Hz": 3
+  },
+  "constants": {"h_Js": 6.62607015e-34, "muB_over_h_Hz_per_G": 1399624.49, "mass_Rb87_kg": 1.4431606e-25, "reference_g_m_s2": 9.80665},
+  "frequency_run": {
+    "url": "https://arxiv.org/pdf/cond-mat/0003402",
+    "published": "https://doi.org/10.1103/PhysRevLett.85.2413",
+    "bias_G": 1.75,
+    "calibration_m2_Hz": [164.5, 0.5],
+    "holdout_m1_isolated_Hz": [116.4, 0.3],
+    "holdout_m1_two_clouds_Hz": [123.9, 0.3],
+    "m1_loaded_fraction": 0.13,
+    "absorptive_TOF_ms": 30,
+    "finite_field_stress_test": {"bias_range_G": [1.70,1.80], "max_field_rise_G": 0.15}
+  },
+  "position_run": {
+    "url": "https://arxiv.org/pdf/cond-mat/0002171",
+    "calibration_m2_Hz": [171,4],
+    "m1_inferred_intrap_amplitude_um": [8.7,0.4],
+    "free_flight_ms": 15,
+    "preparation": "roughly equal occupation of the two trapped states; separate series from the 164.5 Hz run",
+    "coil_frequency_coefficient_Hz_sqrt_T": 2.18
+  },
+  "prospective_three_point_RF": {
+    "L_um": [20.0, 0.1],
+    "max_nonquadratic_and_packet_error_Hz": 300,
+    "max_probe_residual_per_position_Hz": 100,
+    "meaning": "new bounds to be separately certified on weakly prepared clouds; not quoted historical precisions"
+  }
+}

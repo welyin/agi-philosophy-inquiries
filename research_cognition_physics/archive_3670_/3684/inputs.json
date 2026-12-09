@@ -1,0 +1,27 @@
+{
+  "round": 3684,
+  "spectrum": "../3674/inputs.json",
+  "source": "../../archive_3143_3194/3186/inputs.json",
+  "pi0_source": "same neutral spin-zero pseudoscalar for real and singly virtual photons; denominator is its two-real-photon partial width",
+  "cut_MeV": 15,
+  "auxiliary_max_MeV": 50,
+  "formfactor_modulus_floor": 0.97,
+  "ordinary_integrated_response_floor": 0.90,
+  "benchmark_twin_over_ordinary_response": 1,
+  "statistical_comparison_halfwidths": 3,
+  "boost_test": {
+    "track_MeV": 10000,
+    "reconstructed_pair_MeV": 16,
+    "conventional_pair_energy_ceiling_MeV": 160000,
+    "squared_mass_tolerance_fraction_at_cut": 0.01,
+    "frame": "laboratory at rest relative to lattice; equal momenta nearly parallel to one lattice axis, opposite transverse components; conventional track momenta correctly measured"
+  },
+  "ktev_partial_ratio": [0.003920,0.000016,0.000036],
+  "references": {
+    "source_normalization": "https://doi.org/10.1126/science.aay6641",
+    "source_shape": "https://arxiv.org/abs/1612.08162",
+    "hadronic_shape_check": "https://doi.org/10.1140/epjc/s10052-014-3180-0",
+    "inclusive_electromagnetic_kernel": "https://arxiv.org/abs/1911.06820",
+    "held_out_kaon_experiment": "https://arxiv.org/abs/1902.01375"
+  }
+}

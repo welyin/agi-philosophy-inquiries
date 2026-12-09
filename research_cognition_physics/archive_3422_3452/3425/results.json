@@ -1,0 +1,113 @@
+{
+  "solar": {
+    "orbital_GM_km3_s2": 132709058250.52057,
+    "orbital_GM_width_interval": [
+      132706663060.37856,
+      132711453469.48251
+    ],
+    "relative_to_DE440": 0.9999745179068533,
+    "fractional_upper_width": 1.8048647119739414e-05,
+    "AU_multiplier_needed_to_double_GM": 1.2599210498948732,
+    "fixed_endpoint_predictions": [
+      {
+        "b_over_Rsun": 1.6,
+        "local_U_over_c2": 1.3265303031233348e-06,
+        "lapse_only_roundtrip_delay_us": 129.9642095059185,
+        "gamma_one_roundtrip_delay_us": 259.928419011837,
+        "lapse_only_ray_direction_change_arcsec": 0.5472253201174612,
+        "gamma_one_ray_direction_change_arcsec": 1.0944506402349223
+      },
+      {
+        "b_over_Rsun": 4.0,
+        "local_U_over_c2": 5.30612121249334e-07,
+        "lapse_only_roundtrip_delay_us": 111.91121379865498,
+        "gamma_one_roundtrip_delay_us": 223.82242759730997,
+        "lapse_only_ray_direction_change_arcsec": 0.21887393190739665,
+        "gamma_one_ray_direction_change_arcsec": 0.4377478638147933
+      }
+    ],
+    "roundtrip_lapse_only_delay_difference_us": 18.052995707263506,
+    "published_fits_same_observations": [
+      {
+        "fit": "cassini_nine_parameter_gamma_minus_one",
+        "optical_amplitude_over_gamma_one": 1.0000105,
+        "reported_amplitude_width": 1.15e-05,
+        "GM_multiplier_needed_by_lapse_only": 2.000021
+      },
+      {
+        "fit": "cassini_twelve_parameter_gamma_minus_one",
+        "optical_amplitude_over_gamma_one": 1.00000675,
+        "reported_amplitude_width": 1.235e-05,
+        "GM_multiplier_needed_by_lapse_only": 2.0000135
+      }
+    ]
+  },
+  "lattice": {
+    "soft_limit_speed": 1.6154398067353746,
+    "finite_q_examples": [
+      {
+        "q": 0.16,
+        "frequency": 0.25827406779724194,
+        "local_minimum_pair_threshold_bound": 0.8310640532818124,
+        "derivatives": [
+          {
+            "step": 0.001,
+            "group_velocity": 1.6117189063377113,
+            "phase_delay_normalized_to_soft": 1.002308653440145,
+            "wavevector_bending_normalized_to_soft": 1.001547427026663,
+            "group_delay_normalized_to_soft": 1.00706912823823
+          },
+          {
+            "step": 0.0005,
+            "group_velocity": 1.611718947633789,
+            "phase_delay_normalized_to_soft": 1.0023086277586104,
+            "wavevector_bending_normalized_to_soft": 1.0015474013646328,
+            "group_delay_normalized_to_soft": 1.0070690555890198
+          }
+        ]
+      },
+      {
+        "q": 0.25,
+        "frequency": 0.4030933801542397,
+        "local_minimum_pair_threshold_bound": 0.8310640532818124,
+        "derivatives": [
+          {
+            "step": 0.001,
+            "group_velocity": 1.6059996760262596,
+            "phase_delay_normalized_to_soft": 1.0058780402325316,
+            "wavevector_bending_normalized_to_soft": 1.0039687707823641,
+            "group_delay_normalized_to_soft": 1.0185118471358712
+          },
+          {
+            "step": 0.0005,
+            "group_velocity": 1.6059997259747494,
+            "phase_delay_normalized_to_soft": 1.0058780089485355,
+            "wavevector_bending_normalized_to_soft": 1.0039687395577486,
+            "group_delay_normalized_to_soft": 1.0185118737340735
+          }
+        ]
+      },
+      {
+        "q": 0.45,
+        "frequency": 0.7220787240328327,
+        "local_minimum_pair_threshold_bound": 0.8310640532818124,
+        "derivatives": [
+          {
+            "step": 0.001,
+            "group_velocity": 1.580388210921102,
+            "phase_delay_normalized_to_soft": 1.0221791048376925,
+            "wavevector_bending_normalized_to_soft": 1.0153324200035658,
+            "group_delay_normalized_to_soft": 1.076820939957892
+          },
+          {
+            "step": 0.0005,
+            "group_velocity": 1.5803882951975767,
+            "phase_delay_normalized_to_soft": 1.0221790503285244,
+            "wavevector_bending_normalized_to_soft": 1.0153323658595068,
+            "group_delay_normalized_to_soft": 1.0768209319576638
+          }
+        ]
+      }
+    ]
+  }
+}

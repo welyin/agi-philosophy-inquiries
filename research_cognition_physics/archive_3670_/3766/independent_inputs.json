@@ -1,0 +1,22 @@
+{
+ "planck_J_s_SI":6.62607015e-34,
+ "charge_C_SI":1.602176634e-19,
+ "ECCS_2007_ratio_minus_one_ppm":[-0.10,0.92],
+ "ECCS_2008_pump_minus_one_ppm":[-0.09,0.92],
+ "Hohls":{
+   "paper":"https://doi.org/10.1103/PhysRevLett.109.056802",
+   "text_and_fit":"https://arxiv.org/pdf/1103.1746",
+   "slope_microV_per_GHz":4.1330,"statistical_fit_halfwidth":0.0012,
+   "device_B_amplifier_gain_tolerance_fraction":0.01,
+   "device_B_test_MHz":675,"device_A_test_MHz":320,
+   "device_B_gain":1000,"device_B_input_resistance_ohm":1000000000
+ },
+ "LNE2010":{
+   "source":"https://doi.org/10.1590/S0103-17592010000600006",
+   "pump_f_MHz":[23.55,37.69],"active_Josephson_junctions":[5,8],
+   "rounding_halfwidth_MHz":0.005,"CCC_gain":20000,
+   "within_run_typeA_ppm":[7,4],"largest_cross_run_difference_ppm":150
+ },
+ "toy_pair_error_probability":0.04,
+ "measurement_source_overlap":"NIST 2007 and 2008 reuse the same electron-counting capacitance measurement; Hohls and LNE have different samples."
+}

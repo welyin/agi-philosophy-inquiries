@@ -1,0 +1,103 @@
+{
+  "square_a": 1985.795148,
+  "single_square_curvature_h": 0.0005038303328,
+  "single_square_wilson": 0.0002517883238,
+  "four_dimensional_flat_rest_energy": 0.2533223663,
+  "matched_samples": {
+    "A": {
+      "charge_gcd": 1,
+      "absolute_charge_budget": 13,
+      "q2_sum": 63,
+      "q4_sum": 1923,
+      "curvature": 0.03174131097,
+      "fourth_derivative": -0.9703301618,
+      "clamped_matter_force": -0.003525036309,
+      "free_Haar_wilson": {
+        "1": 0.000503640013,
+        "2": 1.902240094e-07,
+        "5": 0.0002519151185,
+        "6": 0.0002519151185,
+        "7": 1.268585628e-07
+      },
+      "analytic_wilson_abs_error_bound": 6.519371475e-32,
+      "min_free_quanta_for_screening": 1,
+      "thermal_global_charge_zero": {
+        "rest_partition": 1.040708326,
+        "rest_energy": 0.02075759672,
+        "rest_heat_capacity": 1.093672009,
+        "unrestricted_raw_moment_tail_bound": 1.072168598e-34,
+        "neutral_level_two_multiplicity": 6,
+        "neutral_level_three_multiplicity": 4
+      }
+    },
+    "B": {
+      "charge_gcd": 1,
+      "absolute_charge_budget": 13,
+      "q2_sum": 63,
+      "q4_sum": 2499,
+      "curvature": 0.03174131097,
+      "fourth_derivative": -1.260975078,
+      "clamped_matter_force": 0.004532189541,
+      "free_Haar_wilson": {
+        "1": 0.0002519151664,
+        "2": 0.0002519151504,
+        "5": 1.268745496e-07,
+        "6": 1.268585909e-07,
+        "7": 0.0002517883557
+      },
+      "analytic_wilson_abs_error_bound": 6.519371475e-32,
+      "min_free_quanta_for_screening": 2,
+      "thermal_global_charge_zero": {
+        "rest_partition": 1.028037434,
+        "rest_energy": 0.01474299639,
+        "rest_heat_capacity": 0.809049433,
+        "unrestricted_raw_moment_tail_bound": 1.072168598e-34,
+        "neutral_level_two_multiplicity": 4,
+        "neutral_level_three_multiplicity": 4
+      }
+    }
+  },
+  "per_sample_thermal_controls_four_species": {
+    "unprojected_rest_heat": 4.809861274,
+    "separately_neutral_rest_heat": 0.6555873064
+  },
+  "growing_receiver": {
+    "finite": [
+      {
+        "q": 32,
+        "N": 1024,
+        "free_neutral_source_pair_energy_if_unit_constituents": 16.21263145,
+        "free_neutral_pair_energy_if_primitive": 0.5066447327,
+        "rescaled_unit_wilson_loss": 0.7742628964,
+        "unit_wilson": 0.249632207,
+        "high_wilson": 0.0002517883238
+      },
+      {
+        "q": 128,
+        "N": 16384,
+        "free_neutral_source_pair_energy_if_unit_constituents": 64.85052578,
+        "free_neutral_pair_energy_if_primitive": 0.5066447327,
+        "rescaled_unit_wilson_loss": 1.035021698,
+        "unit_wilson": 0.9373075548,
+        "high_wilson": 0.0002517883238
+      },
+      {
+        "q": 512,
+        "N": 262144,
+        "free_neutral_source_pair_energy_if_unit_constituents": 259.4021031,
+        "free_neutral_pair_energy_if_primitive": 0.5066447327,
+        "rescaled_unit_wilson_loss": 1.001913107,
+        "unit_wilson": 0.9962070612,
+        "high_wilson": 0.0002517883238
+      }
+    ],
+    "limit": {
+      "local_charge_share": 0.5,
+      "x_second_moment_from_local_Hessian_alone": 0.5,
+      "x_second_moment": 1.0,
+      "high_wilson": 0.0002517883238,
+      "high_wilson_from_local_Hessian_alone": 3.188635407e-216,
+      "high_local_normalized_vertex": 31.50234236
+    }
+  }
+}

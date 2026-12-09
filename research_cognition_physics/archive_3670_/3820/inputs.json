@@ -1,0 +1,28 @@
+{
+  "network": "../3692/inputs.json",
+  "shear": "../3707/inputs.json",
+  "port_model": "../3762/inputs.json",
+  "rails": "../3760/coherent_inputs.json",
+  "electron": "../3771/inputs.json",
+  "gate": "../3817/results.json",
+  "readout": "../3818/inputs.json",
+  "readout_results": "../3818/results.json",
+  "mechanical_windows_ns": [
+    [
+      50,
+      60
+    ],
+    [
+      100,
+      150
+    ],
+    [
+      50,
+      150
+    ]
+  ],
+  "equal_increment_over_minimal": 1,
+  "freeze": "No thermal reset or damping during the postgate force window. Same single-electron rails return, both voltage pointers coupled through the 3818 19.5 GHz coherent filter; external geometrical shear changes the electric quadratic energy through the old derivative at zero. Fix phase clock, slew, probe load, partner, source and clamp; any pointer-to-clamp bypass separately matched.",
+  "calibrate": "One independent clamp-free electrical energy reading fixes the added displacement amplitude, and the selected pointer momentum covariance is measurable in separate preparations. The mechanical force windows are holdouts. Heat released at a later bath is another observable.",
+  "second_source_layout": "Swap transverse y,z on the source and second voltage pickup only; old shear xy, material, pointer preparation and time kernels stay fixed. New x rail at (0,0,1) requires a real routed and calibrated contact. First y window plus energy select the covariance; z responses held out."
+}

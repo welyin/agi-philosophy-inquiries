@@ -1,0 +1,29 @@
+{
+  "physical_experiment": {
+    "authors": "G.-T. Xu et al.",
+    "doi": "https://doi.org/10.1016/j.fmre.2022.09.014",
+    "open_article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11197529/",
+    "archive_manifest": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11197529.1/",
+    "objects": "A 250 micrometre YIG microsphere, microwave antenna, rotatable in-plane dc bias. A separate silica microsphere is brought into contact at different azimuths on this same YIG sphere.",
+    "source_locators": "Fig. 1 caption and Eqs. (2)-(5) supply pump-enhanced coupling and linewidth convention; Fig. 3(a) and (b) respectively rotate the dc magnetic field and change the contact azimuth. Both are read out by microwave ringing. The red curves are simulated. No plotted point was digitized.",
+    "sphere_diameter_um": 250,
+    "magnon_mode_GHz": 5.248,
+    "mechanical_mode_MHz": 12.4,
+    "pump_enhanced_G_over_2pi_Hz": 5990,
+    "magnon_kappa_over_2pi_Hz": 2580000,
+    "intrinsic_mechanical_kappa_over_2pi_Hz": 400,
+    "slow_fast_probe_sweep_Hz_per_s": [100000, 1200000]
+  },
+  "other_proposed_readout": {
+    "doi": "https://doi.org/10.1002/lpor.202503054",
+    "authors_preprint": "https://arxiv.org/abs/2510.08099",
+    "status": "Proposed optical weak measurement, propagation/interference calculations, Fisher information and COMSOL. No simultaneous calibrated three-dimensional displacement data on the Xu or Potts spheres."
+  },
+  "alternative_model": {
+    "equatorial_normalized_diagonal": [1, -1, 0],
+    "off_diagonal_xz_magnitude": 0.5,
+    "offplane_angle_deg": 45,
+    "example_angle_error_deg": 5,
+    "conditional_scope": "Real symmetric traceless quadrupole at a fixed phase. Equatorial field readout is even under reflection, and a calibrated transverse contact-loss tensor on the equator commutes with reflection. Isolated standing mode; if mounting, load, or strain couplings break the symmetry, use their measured response. Angular tolerance is a proposed setting, not a published uncertainty."
+  }
+}

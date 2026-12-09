@@ -1,0 +1,16 @@
+{
+  "axis_order": "txyz",
+  "relative_hopping_integers": [127,135,120,110],
+  "normalization": "a_mu=weight_mu/(2 sum weights), kappa_mu=(1-delta)a_mu",
+  "geometry_tolerances": [0.02,0.01,0.005],
+  "unit_squared_vertex_thresholds": [0.1,1.0],
+  "local_wavevector_fraction": 0.2,
+  "per_face_systematic_fraction_of_geometry_tolerance": 0.0625,
+  "two_source_change_relative_to_true_geometry": 0.25,
+  "independent_mode_tail_probability": 0.05,
+  "rational_lower_bound_reference": {"hopping_denominator":1200,"max_half_length":96},
+  "quadrature_orders": [24,36],
+  "finite_crosscheck": {"delta":0.016,"sides":[24,48,72]},
+  "premise": "../3402/proof.md",
+  "bessels": "../3402/check.py"
+}

@@ -1,0 +1,15 @@
+{
+  "device": "../3692/inputs.json",
+  "cargo": "../3695/inputs.json",
+  "warm_receiver": "../3696/inputs.json",
+  "edge": "../3697/inputs.json",
+  "calibrated_receiver_numbers": [0, 1, 2, 3],
+  "normalized_choi_trace_distance_upper_on_each_sector": 0.003,
+  "pulse_durations_s": [1.25e-7, 1.25e-7, 1.25e-7, 1.25e-7],
+  "pulses": ["local AB exchange", "two resonant port transfers to adjacent holding resonators",
+             "switchable local cross-Kerr contact", "return both resonators to original ports"],
+  "kerr_phase_candidates_rad": [0, 3.141592653589793],
+  "source": "R,A share a single excitation with arbitrary coefficients and possible external witness; independently prepared B has a measured Gibbs number distribution; no screening or projection on the held-out R,A source.",
+  "bath": "Independent white vacuum loss channels, same measured occupation lifetime on active modes and routed buffers throughout. Reservoir occupancy and coupler response flat over the populated shifted lines; for less information apply the finite certificate directly.",
+  "holdout": "Unconditional signed interference of R and returned B; independently on repetitions compare the matched-blank excess clamped force and stored energy after all added controlled couplings are switched off; keep the affected 427-mode and control paths matched."
+}

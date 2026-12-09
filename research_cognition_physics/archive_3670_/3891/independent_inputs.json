@@ -1,0 +1,21 @@
+{
+  "rows": ["heme 5 (unstrapped)", "FeSP-15", "FeSP-14", "FeSP-13"],
+  "co_peak_cm_inverse": [495, 509, 512, 514],
+  "cn_peak_cm_inverse": [451, 447, 447, 445],
+  "co_source": {
+    "article": "Yu, Kerr, Ward & Chang, Biochemistry 22 (1983), 4534-4540",
+    "doi": "https://doi.org/10.1021/bi00288a028",
+    "primary_abstract": "https://pubmed.ncbi.nlm.nih.gov/6626513/",
+    "sample": "N-methylimidazole proximal base; ferrous porphyrin bearing CO, published Fe-CO stretching peaks used by the authors for the series."
+  },
+  "cn_source": {
+    "article": "Tanaka, Yu & Chang, Biophysical Journal 52 (1987), 801-805",
+    "doi": "https://doi.org/10.1016/S0006-3495(87)83274-5",
+    "primary_abstract": "https://pubmed.ncbi.nlm.nih.gov/3427189/",
+    "sample": "Corresponding porphyrin scaffold family and proximal N-methylimidazole; ferric complex bearing CN. The 1987 study references, rather than repeats, the 1983 CO observations."
+  },
+  "shared_gain": "Fe-CN frequency = b times Fe-CO frequency for each scaffold. Each published peak can vary within t cm^-1 in the deterministic tolerance test.",
+  "signed_response": "Use squared CO peaks as the environmental descriptor across the four samples. Calibrate squared CN peaks at the unstrapped and shortest endpoints and hold out FeSP-15 and -14.",
+  "test_tolerances_cm_inverse": [1, 3, 6, 6.1],
+  "datum_scope": "Central values read from the two primary abstracts. No covariance, single-particle record, raw line contour or common-batch information is inferred."
+}

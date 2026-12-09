@@ -1,0 +1,17 @@
+{
+  "dimension": 3,
+  "electric_U": 1.25,
+  "magnetic_K": 0.8,
+  "charge_q": 1,
+  "dimer_size_L": 16,
+  "common_box_size_for_joint_and_force": 48,
+  "common_box_time": 2.5,
+  "initial_opposite_source_separation": 3,
+  "pulse_angle_in_pi_units": 0.16666666666666666,
+  "rms_uniform_momentum_per_axis": 0.2,
+  "read_times": [0.0, 0.5, 1.5, 2.5, 3.5],
+  "flux_face_z_offsets": [0, 2],
+  "static_sizes": [48, 96, 144],
+  "static_holdout_left_endpoints": [6, 9, 12],
+  "control": "replace sum E^2 by sum over spatial directions of (forward difference E)^2"
+}

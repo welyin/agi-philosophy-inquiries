@@ -1,0 +1,149 @@
+{
+  "bands": {
+    "low": {
+      "rows": 26,
+      "x_range": [
+        0.10288,
+        12.87857
+      ],
+      "folded_mean_F": 0.12654923076923075
+    },
+    "high": {
+      "rows": 8,
+      "x_range": [
+        35.34352,
+        52.7594
+      ],
+      "folded_mean_F": 0.33542
+    },
+    "unfitted_middle": {
+      "rows": 10,
+      "x_range": [
+        15.62997,
+        30.53186
+      ],
+      "folded_mean_F": 0.386399
+    }
+  },
+  "fit": {
+    "equal_F_free": {
+      "q_over_e": 0.359150390625,
+      "delta": 0.22613769531250003,
+      "rmse_F": {
+        "low": 0.3804171761711363,
+        "high": 0.02973586582471336,
+        "unfitted_middle": 0.025505117591577958
+      },
+      "rmse_noise_e_31_A2_per_Hz": {
+        "low": 6.930651723755969,
+        "high": 28.05143853076886,
+        "unfitted_middle": 8.602208354613415
+      },
+      "holdout_F_by_polarity": {
+        "-1": 0.024922137286747314,
+        "1": 0.02607506701393034
+      }
+    },
+    "equal_F_electron_shape": {
+      "q_over_e": 0.5132812500000001,
+      "delta": 0.5,
+      "rmse_F": {
+        "low": 0.38397092149270556,
+        "high": 0.13221564896011292,
+        "unfitted_middle": 0.05323659679500896
+      },
+      "rmse_noise_e_31_A2_per_Hz": {
+        "low": 9.775917540773516,
+        "high": 119.344236045517,
+        "unfitted_middle": 28.913454767722786
+      },
+      "holdout_F_by_polarity": {
+        "-1": 0.049197797072755026,
+        "1": 0.0569898871714687
+      }
+    },
+    "equal_noise_free": {
+      "q_over_e": 0.3131298828125,
+      "delta": 0.13988281249999998,
+      "rmse_F": {
+        "low": 0.39087711079877496,
+        "high": 0.007096674621613718,
+        "unfitted_middle": 0.030014729586081187
+      },
+      "rmse_noise_e_31_A2_per_Hz": {
+        "low": 5.639468631317485,
+        "high": 6.063495119539711,
+        "unfitted_middle": 11.826535950613273
+      },
+      "holdout_F_by_polarity": {
+        "-1": 0.03133216573205359,
+        "1": 0.028636748677010822
+      }
+    },
+    "equal_noise_electron_shape": {
+      "q_over_e": 0.383681640625,
+      "delta": 0.5,
+      "rmse_F": {
+        "low": 0.4032965663610676,
+        "high": 0.016703826179889036,
+        "unfitted_middle": 0.10377681518002582
+      },
+      "rmse_noise_e_31_A2_per_Hz": {
+        "low": 19.743224054971094,
+        "high": 15.150979402487446,
+        "unfitted_middle": 37.35292438443311
+      },
+      "holdout_F_by_polarity": {
+        "-1": 0.10457642937221957,
+        "1": 0.10297099182573528
+      }
+    }
+  },
+  "monotonic_shape_test": {
+    "mean_mid_minus_high": 0.050979,
+    "minimum_maximum_absolute_F_residual": 0.0254895,
+    "excess_noise_one_SE_box_width_in_F": 0.003678476722531853,
+    "minimum_ordering_gap_in_that_box": 0.04730052327746814,
+    "by_polarity": {
+      "-1": 0.05098400000000003,
+      "1": 0.05097400000000002
+    }
+  },
+  "sensitivity": {
+    "low": {
+      "log_parameters_singular_values": [
+        1.995949079742169,
+        0.17429365551197326
+      ],
+      "condition_number": 11.4516450634949
+    },
+    "high": {
+      "log_parameters_singular_values": [
+        1.0226365592467042,
+        0.01859464161472629
+      ],
+      "condition_number": 54.99630379736992
+    },
+    "unfitted_middle": {
+      "log_parameters_singular_values": [
+        1.1794125761338385,
+        0.07694971853872187
+      ],
+      "condition_number": 15.327055102096914
+    },
+    "full_training": {
+      "log_parameters_singular_values": [
+        2.197776056312121,
+        0.4796902193928861
+      ],
+      "condition_number": 4.581657010004725
+    }
+  },
+  "extreme_bias_folded_F_mean": 0.32132,
+  "same_exposure_noise_to_F_max_diff": 5.707913934782649e-06,
+  "inferred_plotted_temperature_mK": 31.00000122488126,
+  "tau_dc_range_nonzero": [
+    0.09184,
+    0.23466
+  ]
+}

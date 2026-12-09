@@ -1,0 +1,58 @@
+{
+  "chain": {
+    "length": 140,
+    "J": 1,
+    "onsite": 3,
+    "splits": [
+      0,
+      1,
+      2
+    ],
+    "times": [
+      4,
+      8,
+      16
+    ],
+    "first_receiver": 6,
+    "quadrature": 4096
+  },
+  "absorber": {
+    "length": 12,
+    "end_loss_rate": 0.8,
+    "times": [12, 40, 120]
+  },
+  "heat": {
+    "capacities": [
+      3,
+      2
+    ],
+    "internal_conductance": 1,
+    "sensor_sink": 0.5,
+    "remote_sinks": [
+      0,
+      0.25
+    ],
+    "windows": [
+      10,
+      30
+    ]
+  },
+  "metrology": {
+    "equivalent_dc_dBm": -114.03,
+    "source_dBm": 8.77,
+    "mismatch_loss_dB": 0.55,
+    "dc_resistance_ohm": 48.8,
+    "frequency_Hz": 7000000000,
+    "h_J_s": 6.62607015e-34,
+    "noise_bandwidth_Hz": 133000000,
+    "noise_frequency_Hz": 8428000000,
+    "reported_min_occupation": 0.16,
+    "reported_resolution_aW": 119,
+    "reported_resolution_MHz": 0.22,
+    "reported_resolution_sd_MHz": 0.19
+  },
+  "sources": [
+    "https://arxiv.org/pdf/2108.05101",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12022262/"
+  ]
+}

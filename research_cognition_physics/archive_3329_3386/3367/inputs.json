@@ -1,0 +1,18 @@
+{
+  "parent_model": "../3365/proof.md",
+  "limit": "fixed finite cells first take U large at fixed G=0.1; then take the semi-infinite alternating transverse-field Ising leads",
+  "units": "one material cell is one length; hbar=kB=1; each Jordan-Wigner hopping equals twice the indicated spin coupling",
+  "left": {"g": 0.05, "Omega": 0.032, "d": 0.04},
+  "right": {"g": 0.05, "Omega": 0.05, "d": 0.05},
+  "left_terminal": "last Majorana of left eta",
+  "right_terminal": "first Majorana of right Z",
+  "source": {"t": 8, "C": 15, "D0": 0.08},
+  "interface_d": [0.02, 0.04, 0.06, 0.08],
+  "probe_energies": [0.012, 0.06, 0.09, 0.11, 0.15, 0.18],
+  "temperature_pairs": [[0.002, 0.001], [0.012, 0.006], [0.028, 0.014], [0.06, 0.03]],
+  "crossing_bracket_hot_temperature": [0.04, 0.05],
+  "thermometer_absolute_radius": 0.0001,
+  "calorimeter_absolute_radius": 0.000001,
+  "quadratures": [96, 192],
+  "bath": "independent equilibrium occupations of incoming modes at zero quasiparticle chemical potential, stationary energy-conserving junction"
+}

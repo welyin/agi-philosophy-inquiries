@@ -1,0 +1,181 @@
+{
+  "composition": {
+    "earth": [
+      0.48682000000000003,
+      1.000795
+    ],
+    "sun": [
+      0.8516,
+      0.9943
+    ],
+    "W_p": 0.40252393385552654,
+    "alloy_Ti_p": 0.4606147314652238,
+    "alloy_Pt_p": 0.40357443093968054
+  },
+  "central_E_BeTi_S_BeAl_W_KCs": [
+    4.147067911994443e-16,
+    -7.463982244766918e-13,
+    -3.3765854215606483e-13
+  ],
+  "input_boxes": {
+    "1": {
+      "fixed_source_eta_E_BeTi_S_BeAl_W_KCs": [
+        [
+          -3.444571316375211e-16,
+          1.1738707140364109e-15
+        ],
+        [
+          -1.878034242231055e-12,
+          3.8523779327842003e-13
+        ],
+        [
+          -8.5034386193193e-13,
+          1.750267776211424e-13
+        ]
+      ],
+      "comparison_data_E_BeTi_S_BeAl": [
+        [
+          -1.5e-13,
+          2.1e-13
+        ],
+        [
+          -9.200000000000001e-13,
+          -1.2e-13
+        ]
+      ],
+      "overlap": [
+        true,
+        true
+      ],
+      "W_KCs_outer_with_composition_sensitivity": [
+        -9.993417064175112e-13,
+        2.05610210302563e-13
+      ]
+    },
+    "2": {
+      "fixed_source_eta_E_BeTi_S_BeAl_W_KCs": [
+        [
+          -1.1036210544744853e-15,
+          1.9330346368733795e-15
+        ],
+        [
+          -3.0096702599846688e-12,
+          1.5168738110342805e-12
+        ],
+        [
+          -1.363029181706452e-12,
+          6.877120973996922e-13
+        ]
+      ],
+      "comparison_data_E_BeTi_S_BeAl": [
+        [
+          -3.3e-13,
+          3.8999999999999995e-13
+        ],
+        [
+          -1.32e-12,
+          2.8e-13
+        ]
+      ],
+      "overlap": [
+        true,
+        true
+      ],
+      "W_KCs_outer_with_composition_sensitivity": [
+        -1.6018176647797619e-12,
+        8.080861686637162e-13
+      ]
+    }
+  },
+  "two_coordinate": {
+    "charge_slope": -17.805252480947804,
+    "charges_W_K_Cs": [
+      -2.0201294510358725,
+      0.1509503993337842,
+      -1.3832474054593282
+    ],
+    "B_N_Z_rotor_center": [
+      1.0019003378379163,
+      0.6154282325972961,
+      0.38647210524062026
+    ],
+    "rotor_charge_center": -0.6813817642061155,
+    "rotor_charge_outer": [
+      -1.3416706791002753,
+      -0.020956780148139842
+    ],
+    "rotor_Cu_Pb_difference": 1.994025989637539,
+    "coefficient_central_tilt_unity": -1.3586929466920716,
+    "U_coefficient_outer": [
+      -2.6888400734050593,
+      -0.04157730012600779
+    ],
+    "third_column_pred_outer": [
+      -0.026981317762614646,
+      -0.026429096927062124
+    ],
+    "triple_closes_with_rounding": false,
+    "U_2width_observed_ratio": [
+      -5.000000000000001e-09,
+      7.173913043478261e-09
+    ],
+    "examples": {
+      "1e-10": {
+        "W_KCs": -3.099278168791384e-10,
+        "B_N_only_U_Delta_a_over_g_box": [
+          -2.6888400734050595e-10,
+          -4.157730012600779e-12
+        ],
+        "required_L_eff_if_tilt_unity": [
+          -25.074898852792124,
+          35.977028788788694
+        ],
+        "B_N_only_fits_all_rounding_at_2widths": true,
+        "B_N_only_fails_all_rounding_at_2widths": false
+      },
+      "1e-06": {
+        "W_KCs": -3.0992743115112295e-06,
+        "B_N_only_U_Delta_a_over_g_box": [
+          -2.688840073405059e-06,
+          -4.157730012600779e-08
+        ],
+        "required_L_eff_if_tilt_unity": [
+          -0.0025074898852792127,
+          0.0035977028788788702
+        ],
+        "B_N_only_fits_all_rounding_at_2widths": false,
+        "B_N_only_fails_all_rounding_at_2widths": true
+      }
+    },
+    "column_pair_diagnostics": {
+      "B,N": {
+        "B": 1.0019003378379163,
+        "Z": 0.38647210524062026,
+        "L": -0.6813817642061155,
+        "response_per_epsilon": -1.3586929466920716
+      },
+      "B,N-Z": {
+        "B": 1.0019003378379163,
+        "Z": 0.38220772428208727,
+        "L": -0.7573101438477414,
+        "response_per_epsilon": -1.5100961090485396
+      },
+      "N,N-Z": {
+        "B": 0.9933715759208503,
+        "Z": 0.37794334332355434,
+        "L": -9.362000440555342,
+        "response_per_epsilon": -18.66807219346544
+      }
+    },
+    "twoN_minus_B_minus_NminusZ_box": [
+      -0.011324741041677244,
+      -0.005732906810872018
+    ]
+  },
+  "lattice_scale_comparison": {
+    "Cs_single_species_field_nm_s2": 33.3,
+    "Cs_single_species_error_nm_s2": 6.216912416947821,
+    "two_width_composition_outer_abs_scaled_nm_s2": 5.3340528237166066e-11,
+    "error_over_largest_scaled_signal": 116551384517.71208
+  }
+}

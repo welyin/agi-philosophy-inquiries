@@ -1,0 +1,45 @@
+{
+  "source_doi": "10.1038/nphys2924",
+  "input_cutoff_per_nm": 1.3,
+  "materials": {
+    "SrTiO3": {
+      "input_gap_K": 24,
+      "input_velocity_m_s": 8100,
+      "static_length_nm": 2.5779035,
+      "relative_kernel_deficit_at_cutoff": 0.08175919,
+      "minimum_k_for_10_percent_per_nm": 1.16373635,
+      "part_of_registered_band_meets_test": true,
+      "max_spacing_change_nm_at_10_percent_after_one_potential_calibration": 0.27160924,
+      "force_10_percent_radius_nm_against_same_normalization": 1.370959
+    },
+    "KTaO3": {
+      "input_gap_K": 36,
+      "input_velocity_m_s": 5700,
+      "static_length_nm": 1.20938683,
+      "relative_kernel_deficit_at_cutoff": 0.28803321,
+      "minimum_k_for_10_percent_per_nm": 2.4805959,
+      "part_of_registered_band_meets_test": false,
+      "max_spacing_change_nm_at_10_percent_after_one_potential_calibration": 0.12742162,
+      "force_10_percent_radius_nm_against_same_normalization": 0.64316595
+    }
+  },
+  "isotropic_projection_gradient_TO_weight": 0,
+  "polar_x_TO_weight_for_k123": 0.92857143,
+  "local_bias_source_cases_design_only": [
+    {
+      "background_P": -0.5,
+      "electric_bias": -0.75,
+      "volume_to_polar_response": 0.1
+    },
+    {
+      "background_P": 0.0,
+      "electric_bias": 0.0,
+      "volume_to_polar_response": -0.0
+    },
+    {
+      "background_P": 0.5,
+      "electric_bias": 0.75,
+      "volume_to_polar_response": -0.1
+    }
+  ]
+}

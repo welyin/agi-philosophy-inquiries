@@ -1,0 +1,23 @@
+{
+  "round": 3693,
+  "echo": "../3672/inputs.json",
+  "echo_result": "../3672/results.json",
+  "force_calibration": "../3671/inputs.json",
+  "thermal_calibration": "../3670/inputs.json",
+  "read_drive_duration_s": 0.2,
+  "minimum_single_branch_read_displacement_m": 0.000018,
+  "total_position_error_m": 0.0000018,
+  "free_pointer_flag_threshold_m": 0.000014,
+  "trials_per_setting": 40000,
+  "failure_probability_budget": 0.05,
+  "binary_mean_union_budget": 0.025,
+  "three_tail_controls_union_budget": 0.025,
+  "control_observable_operator_error": 0.01,
+  "known_product_input_trace_distance": 0.002,
+  "example_exchange_gain_spectrum": [0.995,1.005],
+  "example_equal_gap_J": 1e-19,
+  "exchange_gate_duration_s": 0.010,
+  "source": "one excitation shared by original path A and a retained, physically returned partner P; ordinary signed exchange pulses conserve their total occupation; no additional phase ladder or replacement partner",
+  "protocol": "two occupancy-preserving analyzer settings; calibrate populations in both directions on |01>, |10>; two blind witness settings and interleaved no-force controls; same old frame, no erase between echo and final read",
+  "holdout": "difference of the two signed diagonal length outcomes at blind final read; allow unknown AP state, calibrated conditional read error and finite statistical margin"
+}

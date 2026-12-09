@@ -1,0 +1,23 @@
+{
+  "single_cargo_material": "../2935/inputs.json",
+  "two_cargo_control": "../2938/results.json",
+  "docking_program": "../2938/check.py",
+  "row": "outer real rail; separate comparison uses the second identical outer rail for B",
+  "positions": [-2, -1, 0, 1, 2],
+  "contact_site": 0,
+  "exposure": 2.3,
+  "incoming": [
+    {"name":"opposite_ends", "first_flight_over_pi":0.5, "phase_over_pi":null},
+    {"name":"right_packet_outward", "first_flight_over_pi":0.3333333333333333, "phase_over_pi":0.5},
+    {"name":"right_packet_inward", "first_flight_over_pi":0.3333333333333333, "phase_over_pi":-0.5}
+  ],
+  "flight_angle_error_each": 0.0001,
+  "calibrated_single_flight_generator_norm_error": 0.0001,
+  "packet_phase_error": 0.0002,
+  "independent_launches_per_setting": 4000000,
+  "unintended_contact_leak_norm": 0.00002,
+  "family_failure": 0.01,
+  "number_of_counted_probabilities_for_sampling": 36,
+  "number_readout_and_preparation_bias": 0.0003,
+  "optional_elastic_tomography": "Independent 3x3 relative phases mixing left and right output modes of each tagged cargo after isolation, retaining the coincident g1g1 condition. Phases belong to locally calibrated interferometers."
+}

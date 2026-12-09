@@ -1,0 +1,40 @@
+{
+  "round": 3019,
+  "mass_units": "MeV/c^2 (natural c=1 for energies); spin/isospin channels as in original papers",
+  "light_2008": {
+    "source": "https://doi.org/10.1126/science.1163233",
+    "table_1": "https://arxiv.org/pdf/0906.3599",
+    "tuning": "isospin-symmetric 2+1 flavor QCD; fix pion and kaon masses and either Omega or Xi average. Same lattice ensembles, alternative scale settings.",
+    "omega_table_anchor": 1672,
+    "xi_table_anchor": 1318,
+    "rows_order": ["N", "Lambda", "Sigma", "Xi", "Omega"],
+    "omega_scale_central_stat_sys": [[953, 29, 19], [1103, 23, 10], [1157, 25, 15], [1317, 16, 13], [1672, 0, 0]],
+    "xi_scale_central_stat_sys": [[936, 25, 22], [1114, 15, 5], [1169, 18, 15], [1318, 0, 0], [1676, 20, 15]],
+    "experimental_comparison_in_same_paper": [939, 1116, 1191, 1318, 1672]
+  },
+  "bmw_2015": {
+    "source": "https://arxiv.org/pdf/1406.4088",
+    "physical_point_pion_plus_K_plus_K_zero_D_zero_MeV": [139.570, 493.68, 497.61, 1864.9],
+    "scale_Omega_MeV": 1672.4,
+    "inverse_alpha_Thomson": 137.036,
+    "sign": "Xi_cc++ minus Xi_cc+",
+    "total_central_stat_sys": [2.16, 0.11, 0.17],
+    "QCD_component_central_stat_sys": [-2.53, 0.11, 0.06],
+    "QED_component_central_stat_sys": [4.69, 0.10, 0.17],
+    "separation": "Supplement section 10.3 convention Delta_QED M_Sigma = 0. Constant mass anchors and scheme mandatory for the sector-readout counterfactual."
+  },
+  "lhcb_2017": {
+    "source": "https://doi.org/10.1103/PhysRevLett.119.112001",
+    "mass_double_plus_central_stat_sys_Lambda_c": [3621.40, 0.72, 0.27, 0.14]
+  },
+  "lhcb_2026": {
+    "source": "https://doi.org/10.1103/dmv6-7gdv",
+    "text": "https://arxiv.org/pdf/2603.28456",
+    "data_year": 2024,
+    "mass_single_plus_central_stat_sys": [3619.97, 0.83, 0.26],
+    "difference_single_minus_double_central_stat_sys": [-1.77, 0.84, 0.15],
+    "mass_and_difference_lifetime_shift_MeV": [-1.30, 1.90],
+    "lifetime_fs_min_nominal_max": [15, 45, 160],
+    "older_SELEX_single_plus_mass_quoted_in_2026": [3518.7, 1.7]
+  }
+}

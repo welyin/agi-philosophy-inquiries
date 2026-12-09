@@ -1,0 +1,175 @@
+{
+  "modes": 430,
+  "bands": 30,
+  "hold_ns": 17.06528765,
+  "old_rwa_buffer_band_GHz": 16.32993162,
+  "full_frequency_range_GHz": [
+    5.0,
+    20.0
+  ],
+  "postgate_voltage_port_projections": {
+    "no_tap": {
+      "residual_phase_variance": [
+        [
+          0.0699709708,
+          0.0141763909
+        ],
+        [
+          0.0141763909,
+          0.0699709708
+        ]
+      ],
+      "best_single_B_visibility": 0.9656194317,
+      "gate_error_lower_from_B": 0.0171902841
+    },
+    "original_z": {
+      "residual_phase_variance": [
+        [
+          0.0672172665,
+          0.0134338934
+        ],
+        [
+          0.0134338934,
+          0.0684200053
+        ]
+      ],
+      "best_single_B_visibility": 0.9663685434,
+      "gate_error_lower_from_B": 0.0168157283
+    },
+    "original_x": {
+      "residual_phase_variance": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0526779855
+        ]
+      ],
+      "best_single_B_visibility": 0.9740048531,
+      "gate_error_lower_from_B": 0.0129975735
+    },
+    "three_old_contacts_19p5": {
+      "residual_phase_variance": [
+        [
+          0.000132743,
+          -0.000132743
+        ],
+        [
+          -0.000132743,
+          0.0489388143
+        ]
+      ],
+      "best_single_B_visibility": 0.9758275418,
+      "gate_error_lower_from_B": 0.0120862291
+    },
+    "three_old_contacts_full": {
+      "residual_phase_variance": [
+        [
+          0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          0.0488060714
+        ]
+      ],
+      "best_single_B_visibility": 0.9758923111,
+      "gate_error_lower_from_B": 0.0120538445
+    },
+    "four_old_positions_full_and_three_buffers": {
+      "residual_phase_variance": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0482277608
+        ]
+      ],
+      "best_single_B_visibility": 0.9761745363,
+      "gate_error_lower_from_B": 0.0119127319
+    },
+    "both_true_x_19p5": {
+      "residual_phase_variance": [
+        [
+          0.000132743,
+          -0.000132743
+        ],
+        [
+          -0.000132743,
+          0.000132743
+        ]
+      ],
+      "best_single_B_visibility": 0.9999336307,
+      "gate_error_lower_from_B": 3.31846e-05
+    },
+    "both_true_x_full": {
+      "residual_phase_variance": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "best_single_B_visibility": 1.0,
+      "gate_error_lower_from_B": 0.0
+    }
+  },
+  "causal_flux_filters": [
+    {
+      "window_ns": 5,
+      "taps": 251,
+      "condition": 4.29085,
+      "absolute_weight_sum_ns": 0.14403838,
+      "white_noise_weight_norm_ns": 0.01134342
+    },
+    {
+      "window_ns": 20,
+      "taps": 1001,
+      "condition": 1.533574,
+      "absolute_weight_sum_ns": 0.13684786,
+      "white_noise_weight_norm_ns": 0.00532037
+    },
+    {
+      "window_ns": 50,
+      "taps": 2501,
+      "condition": 1.467617,
+      "absolute_weight_sum_ns": 0.13494595,
+      "white_noise_weight_norm_ns": 0.00335695
+    },
+    {
+      "window_ns": 100,
+      "taps": 5001,
+      "condition": 1.442031,
+      "absolute_weight_sum_ns": 0.13453676,
+      "white_noise_weight_norm_ns": 0.00237669
+    }
+  ],
+  "bandwidth_limited_two_true_contacts": {
+    "missing_frequency_bands_GHz": [
+      20.0
+    ],
+    "antiparallel_rail_coherence_from_missing_shell": 0.9997345493,
+    "retained_fringe_01_10_with_read_noise": 0.9995096344,
+    "retained_fringe_00_11_with_read_noise": 0.9997750253,
+    "pointer_error_rad": 0.015,
+    "full_gate_distance_upper": 0.000491205,
+    "remaining_gap_tolerance_Hz": 164.049,
+    "window_filter": {
+      "window_ns": 50,
+      "taps": 2501,
+      "condition": 1.467617,
+      "absolute_weight_sum_ns": 0.13366214,
+      "white_noise_weight_norm_ns": 0.00333728
+    }
+  },
+  "bounded_waveform_error_uV_for_declared_phase_error": 0.09755194,
+  "phase_units": "weights in ns, physical V in volts, multiply q/hbar x 1 ns",
+  "scope": "thermally occupied transverse modes of the registered isotropic zero-clamp finite network; record-recovery test on a single held pulse"
+}

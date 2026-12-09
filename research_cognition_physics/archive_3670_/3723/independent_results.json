@@ -1,0 +1,121 @@
+{
+  "evaluated_point_design": {
+    "a_low_interval_per_s": [
+      1381.132835459889,
+      1445.0816334372005
+    ],
+    "a_low_per_s": 1413.1072344485447,
+    "ratio": 5.0,
+    "eta_unmeasured_example": 0.16,
+    "n_initial_and_bath": 0.19326123576747428,
+    "gamma_per_s": 2890.26524130261,
+    "example_dark_rate_per_s": 5.0
+  },
+  "analytic_blind_efficiency": 0.6843585758950085,
+  "blind_eta_interval_for_registered_n": [
+    0.6795241699952025,
+    0.6886103842445944
+  ],
+  "two_drive_onset": [
+    {
+      "weights": [
+        1
+      ],
+      "h_low_high_per_s": [
+        313.488789640242,
+        1567.4439482012099
+      ],
+      "d_low_high_per_s": [
+        3517.2428205830934,
+        6025.153137705029
+      ],
+      "inferred_ratio": 0.9999999999999998
+    },
+    {
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "h_low_high_per_s": [
+        313.488789640242,
+        1567.4439482012099
+      ],
+      "d_low_high_per_s": [
+        3203.7540309428514,
+        4457.709189503819
+      ],
+      "inferred_ratio": 0.5
+    },
+    {
+      "weights": [
+        0.8,
+        0.2
+      ],
+      "h_low_high_per_s": [
+        313.488789640242,
+        1567.4439482012099
+      ],
+      "d_low_high_per_s": [
+        3369.7186842818032,
+        5287.532456198577
+      ],
+      "inferred_ratio": 0.764705882352941
+    }
+  ],
+  "one_drive_rank_examples": {
+    "low": {
+      "step_us": 500.0,
+      "survival_one": [
+        0.8222247995787865,
+        0.6587929034007867,
+        0.5257511128834892,
+        0.4193247314617311
+      ],
+      "survival_two": [
+        0.8366433964258291,
+        0.6895449487385291,
+        0.5666455270208116,
+        0.46538560003494156
+      ],
+      "D_one_exact": 0,
+      "D_two": 4.541126111197597e-08,
+      "D_standard_error_times_sqrt_N": [
+        0.027563179904943134,
+        0.015149347767057663
+      ],
+      "max_derivative_D_to_independent_time_errors_per_s": [
+        60.62842219896846,
+        33.00867417986064
+      ],
+      "per_cut_independent_bias_ns_for_one_third_gap_linearized": 0.24966981637174898,
+      "N_one_sample_for_mean_gap_over_3_larger_model_SE": 3315690792666
+    },
+    "high": {
+      "step_us": 250.0,
+      "survival_one": [
+        0.535781413186031,
+        0.24669410881693615,
+        0.11170128279636858,
+        0.05049244680580476
+      ],
+      "survival_two": [
+        0.5904656231514033,
+        0.307555862799154,
+        0.155073122087744,
+        0.07756533584408801
+      ],
+      "D_one_exact": 0,
+      "D_two": 4.592858763530532e-05,
+      "D_standard_error_times_sqrt_N": [
+        0.5965416636070169,
+        0.43599827331639407
+      ],
+      "max_derivative_D_to_independent_time_errors_per_s": [
+        2148.6150029317787,
+        1932.9160687334404
+      ],
+      "per_cut_independent_bias_ns_for_one_third_gap_linearized": 7.125301271227575,
+      "N_one_sample_for_mean_gap_over_3_larger_model_SE": 1518301044
+    }
+  }
+}

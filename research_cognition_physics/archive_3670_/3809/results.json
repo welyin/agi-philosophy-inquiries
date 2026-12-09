@@ -1,0 +1,184 @@
+{
+  "beta_exits": {
+    "training_secondary_mode_e": 11.2,
+    "holdout_secondary_mode_e": 11.2,
+    "admissible_scale_ratio": [
+      0.6222222222222221,
+      1.6144578313253013
+    ],
+    "admissible_energy_exponent_rectangle": [
+      -1.2946956280310717,
+      1.3070876380703385
+    ],
+    "models": {
+      "energy_power_0": {
+        "forecast_e": 10.2,
+        "prediction_minus_published_e": 0.0,
+        "range_from_calibration_e": [
+          7.299999999999999,
+          12.5
+        ],
+        "gap_to_holdout_rectangle_e": 0.0
+      },
+      "energy_power_0.5": {
+        "forecast_e": 12.45223486825961,
+        "prediction_minus_published_e": 2.2522348682596114,
+        "range_from_calibration_e": [
+          8.969066911299532,
+          15.21474738584864
+        ],
+        "gap_to_holdout_rectangle_e": 0.0
+      },
+      "energy_power_1": {
+        "forecast_e": 15.15737704918033,
+        "prediction_minus_published_e": 4.95737704918033,
+        "range_from_calibration_e": [
+          10.973770491803279,
+          18.475409836065577
+        ],
+        "gap_to_holdout_rectangle_e": 0.0
+      },
+      "energy_power_2": {
+        "forecast_e": 22.30900295619458,
+        "prediction_minus_published_e": 12.10900295619458,
+        "range_from_calibration_e": [
+          16.273636119322767,
+          27.095673206127394
+        ],
+        "gap_to_holdout_rectangle_e": 3.873636119322768
+      },
+      "momentum": {
+        "forecast_e": 12.454668753523698,
+        "prediction_minus_published_e": 2.254668753523699,
+        "range_from_calibration_e": [
+          8.970870594129169,
+          15.217681086836603
+        ],
+        "gap_to_holdout_rectangle_e": 0.0
+      }
+    }
+  },
+  "beta_stops": {
+    "training_secondary_mode_e": 11.2,
+    "holdout_secondary_mode_e": 12.2,
+    "admissible_scale_ratio": [
+      0.6962962962962962,
+      1.7349397590361446
+    ],
+    "admissible_energy_exponent_rectangle": [
+      -0.9877669648930679,
+      1.5034881188425626
+    ],
+    "models": {
+      "energy_power_0": {
+        "forecast_e": 9.2,
+        "prediction_minus_published_e": -1.0,
+        "range_from_calibration_e": [
+          6.299999999999999,
+          11.5
+        ],
+        "gap_to_holdout_rectangle_e": 0.0
+      },
+      "energy_power_0.5": {
+        "forecast_e": 11.45223486825961,
+        "prediction_minus_published_e": 1.2522348682596114,
+        "range_from_calibration_e": [
+          7.969066911299532,
+          14.21474738584864
+        ],
+        "gap_to_holdout_rectangle_e": 0.0
+      },
+      "energy_power_1": {
+        "forecast_e": 14.15737704918033,
+        "prediction_minus_published_e": 3.95737704918033,
+        "range_from_calibration_e": [
+          9.973770491803279,
+          17.475409836065577
+        ],
+        "gap_to_holdout_rectangle_e": 0.0
+      },
+      "energy_power_2": {
+        "forecast_e": 21.30900295619458,
+        "prediction_minus_published_e": 11.10900295619458,
+        "range_from_calibration_e": [
+          15.273636119322767,
+          26.095673206127394
+        ],
+        "gap_to_holdout_rectangle_e": 2.873636119322768
+      },
+      "momentum": {
+        "forecast_e": 11.454668753523698,
+        "prediction_minus_published_e": 1.254668753523699,
+        "range_from_calibration_e": [
+          7.970870594129169,
+          14.217681086836603
+        ],
+        "gap_to_holdout_rectangle_e": 0.0
+      }
+    }
+  },
+  "timing_halflives_per_fastest_ms_sigma": 5333.333333333334,
+  "energy_label_check": {
+    "acceptance_windows_MeV": {
+      "Bi-212": [
+        5.64,
+        6.56
+      ],
+      "Po-212": [
+        8.534,
+        9.066
+      ]
+    },
+    "wrong_window_bound_per_parent_if_width_transfers": {
+      "0.0": {
+        "Bi_to_Po_max": 0.0088502148812097,
+        "Po_to_Bi_max": 0.0035130059069102063
+      },
+      "0.05": {
+        "Bi_to_Po_max": 0.011536261479288917,
+        "Po_to_Bi_max": 0.005429922868634792
+      }
+    },
+    "clean_gap_MeV": 1.974000000000001
+  },
+  "example_histogram": {
+    "charge_levels": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "Bi": [
+      0.0,
+      0.2,
+      0.6,
+      0.2,
+      0.0,
+      0.0
+    ],
+    "Po_shifted": [
+      0.0,
+      0.0,
+      0.2,
+      0.6,
+      0.2,
+      0.0
+    ],
+    "Po_other": [
+      0.0,
+      0.0,
+      0.2,
+      0.6,
+      0.0,
+      0.2
+    ],
+    "Po_modes_e": [
+      10,
+      10
+    ],
+    "CDF_obstruction_shifted": 0.0,
+    "CDF_obstruction_other": 0.19999999999999996
+  }
+}

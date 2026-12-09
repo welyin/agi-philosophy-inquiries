@@ -1,0 +1,96 @@
+{
+  "transverse_modes": 430,
+  "exact_frequency_groups": 30,
+  "first_wait_ns": 17.065287653522947,
+  "band_GHz": [
+    5.0,
+    20.0
+  ],
+  "least_frequency_separation_MHz": 87.19809404371581,
+  "first_ns_even_with_arbitrary_field_measurement_and_local_unitaries": {
+    "reference_joint_overlap_floor": 0.9399546687590443,
+    "joint_distance_ceiling": 0.34129931244887574,
+    "controlled_phase_magnitude_ceiling_rad": 0.20067738827851678,
+    "graph_state_trace_distance_floor": 0.10861548105433871
+  },
+  "reachable_subspace_checks": {
+    "full": {
+      "first_log_inverse_visibility": 0.03498548547600896,
+      "first_phase_variance_rad2": 0.06997097095201792,
+      "first_min_phase_error": 0.017190284168870078,
+      "late_best_grid_time_ns": 23.197,
+      "late_continuous_log_inverse_visibility_floor": 0.009607545329501517,
+      "late_continuous_min_phase_error": 0.004780770157753588
+    },
+    "mirror_odd_lower": {
+      "first_log_inverse_visibility": 0.0180997183842352,
+      "first_phase_variance_rad2": 0.0361994367684704,
+      "first_min_phase_error": 0.008968451134941118,
+      "late_best_grid_time_ns": 118.602,
+      "late_continuous_log_inverse_visibility_floor": 0.004893672554875612,
+      "late_continuous_min_phase_error": 0.0024408590238846855
+    },
+    "first_only": {
+      "first_log_inverse_visibility": 0.02633899280450655,
+      "first_phase_variance_rad2": 0.0526779856090131,
+      "first_min_phase_error": 0.012997573499363481,
+      "late_best_grid_time_ns": 118.602,
+      "late_continuous_log_inverse_visibility_floor": 0.007789813577571653,
+      "late_continuous_min_phase_error": 0.0038797758045659657
+    },
+    "first_and_wrong_neighbor": {
+      "first_log_inverse_visibility": 0.015436325831362362,
+      "first_phase_variance_rad2": 0.030872651662724723,
+      "first_min_phase_error": 0.007658898211843647,
+      "late_best_grid_time_ns": 138.793,
+      "late_continuous_log_inverse_visibility_floor": 0.0040244729271012546,
+      "late_continuous_min_phase_error": 0.0020081927943299094
+    },
+    "first_and_odd_meter": {
+      "first_log_inverse_visibility": 0.008239274420271359,
+      "first_phase_variance_rad2": 0.016478548840542718,
+      "first_min_phase_error": 0.004102712314244414,
+      "late_best_grid_time_ns": 138.796,
+      "late_continuous_log_inverse_visibility_floor": 0.0022137347400037876,
+      "late_continuous_min_phase_error": 0.0011056431181833434
+    },
+    "first_and_true_neighbor": {
+      "first_log_inverse_visibility": 4.595940646791285e-33,
+      "first_phase_variance_rad2": 9.19188129358257e-33,
+      "first_min_phase_error": 2.2979703233956425e-33,
+      "late_best_grid_time_ns": null,
+      "late_continuous_log_inverse_visibility_floor": 0.0,
+      "late_continuous_min_phase_error": 0.0
+    }
+  },
+  "future_voltage_weights_by_window_ns": {
+    "2": {
+      "bins": 400,
+      "condition": 62654.069545252365,
+      "weight_peak": 610.8183599108543,
+      "weight_L2_squared_ns": 29741.544981517745,
+      "dimensionless_angular_moment_residual_lt": 1e-07,
+      "white_phase_velocity_noise_two_sided_rad2_per_ns_limit": 1.3449200444986014e-08,
+      "white_voltage_noise_two_sided_V_per_sqrt_Hz_limit": 2.4138706848289554e-15
+    },
+    "10": {
+      "bins": 2000,
+      "condition": 1.3327233474707905,
+      "weight_peak": 0.08246144175222457,
+      "weight_L2_squared_ns": 0.0028628462124519107,
+      "dimensionless_angular_moment_residual_lt": 1e-07,
+      "white_phase_velocity_noise_two_sided_rad2_per_ns_limit": 0.1397210923381792,
+      "white_voltage_noise_two_sided_V_per_sqrt_Hz_limit": 7.780307349431104e-12
+    },
+    "25": {
+      "bins": 5000,
+      "condition": 1.1817501524083451,
+      "weight_peak": 0.03330697568218985,
+      "weight_L2_squared_ns": 0.0011356856744734105,
+      "dimensionless_angular_moment_residual_lt": 1e-07,
+      "white_phase_velocity_noise_two_sided_rad2_per_ns_limit": 0.352210130840534,
+      "white_voltage_noise_two_sided_V_per_sqrt_Hz_limit": 1.2352836385532931e-11
+    }
+  },
+  "thermal_generator_rms_mismatch_if_common_clock_shift_rad": 0.01845774092949568
+}

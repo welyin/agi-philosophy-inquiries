@@ -1,0 +1,202 @@
+{
+  "old_Z": 1.7264248756554639,
+  "platforms": [
+    {
+      "J": 1.0,
+      "W": 0.25,
+      "beta_static": 0.5632455103857893,
+      "fixed_source_A_over_original": 0.8735089792284214,
+      "bending_coefficient_over_pi": 4.873508979228421,
+      "N_at_A_over_r_point02": 0.9800257252567024,
+      "dimer_K": 0.25,
+      "dimer_K_from_spectrum": 0.24999994143984042,
+      "dimer_windows": [
+        {
+          "each_side_log_shift": 0.12,
+          "actual_costs_by_cutoff": [
+            0.0035946020677406487,
+            0.003594602067393371
+          ],
+          "two_trial_upper_bound": 0.007157051510774615,
+          "matched_local_basis_swap_cost": 0.0
+        },
+        {
+          "each_side_log_shift": 0.35,
+          "actual_costs_by_cutoff": [
+            0.03023547450460562,
+            0.030235459454894587
+          ],
+          "two_trial_upper_bound": 0.05827207051482408,
+          "matched_local_basis_swap_cost": 0.0
+        }
+      ]
+    },
+    {
+      "J": 16.0,
+      "W": 4.0,
+      "beta_static": 0.8492580525246258,
+      "fixed_source_A_over_original": 0.3014838949507483,
+      "bending_coefficient_over_pi": 4.301483894950748,
+      "N_at_A_over_r_point02": 0.9801398876391942,
+      "dimer_K": 0.47058823529411764,
+      "dimer_K_from_spectrum": 0.4705883070875593,
+      "dimer_windows": [
+        {
+          "each_side_log_shift": 0.12,
+          "actual_costs_by_cutoff": [
+            0.006783083726347616,
+            0.006783083726347616
+          ],
+          "two_trial_upper_bound": 0.0072086441482666075,
+          "matched_local_basis_swap_cost": 0.0
+        },
+        {
+          "each_side_log_shift": 0.35,
+          "actual_costs_by_cutoff": [
+            0.058126062856742156,
+            0.05812606285408739
+          ],
+          "two_trial_upper_bound": 0.061877819155985225,
+          "matched_local_basis_swap_cost": 0.0
+        }
+      ]
+    },
+    {
+      "J": 128.0,
+      "W": 32.0,
+      "beta_static": 0.9744054568187921,
+      "fixed_source_A_over_original": 0.051189086362416036,
+      "bending_coefficient_over_pi": 4.051189086362416,
+      "N_at_A_over_r_point02": 0.9801887574508068,
+      "dimer_K": 0.49612403100775193,
+      "dimer_K_from_spectrum": 0.4961241218342454,
+      "dimer_windows": [
+        {
+          "each_side_log_shift": 0.12,
+          "actual_costs_by_cutoff": [
+            0.007152561795954471,
+            0.007152561795954471
+          ],
+          "two_trial_upper_bound": 0.0072086441482666075,
+          "matched_local_basis_swap_cost": 0.0
+        },
+        {
+          "each_side_log_shift": 0.35,
+          "actual_costs_by_cutoff": [
+            0.06138331322721524,
+            0.06138331322721524
+          ],
+          "two_trial_upper_bound": 0.061877819155985225,
+          "matched_local_basis_swap_cost": 0.0
+        }
+      ]
+    }
+  ],
+  "pulse_holdout": [
+    {
+      "length": 32,
+      "laplacian": 0.038429439193539104,
+      "one_quantum_line": 1.6148710270966258,
+      "two_quanta_on_one_site_line": 2.6148710270966258,
+      "K_log": 0.11757196066747055,
+      "in_phase_zero_frequency": 1.2679938620340836,
+      "drive_frequency": 1.5,
+      "in_phase_kernel_at_drive": -0.06999286083878653,
+      "K_over_leading": 0.7648560786650588,
+      "common_rectangular_duration": 1.2014331188938228,
+      "excited_marker_density_linear_probability": 1.4625120526772266e-07,
+      "absorbed_work_per_site": 3.824280393325294e-07
+    },
+    {
+      "length": 8,
+      "laplacian": 0.585786437626905,
+      "one_quantum_line": 10.37258300203048,
+      "two_quanta_on_one_site_line": 11.37258300203048,
+      "K_log": 0.4120692282640225,
+      "in_phase_zero_frequency": 10.324266469537273,
+      "drive_frequency": 1.5,
+      "in_phase_kernel_at_drive": 0.4105124494653802,
+      "K_over_leading": 0.17586154347195504,
+      "common_rectangular_duration": 1.2014331188938228,
+      "excited_marker_density_linear_probability": 2.1021140581786502e-09,
+      "absorbed_work_per_site": 2.3906466606371827e-08
+    }
+  ],
+  "dimer_pulse": {
+    "J": 1.0,
+    "each_side_log_shift": 0.0025,
+    "duration": 0.73,
+    "exact_two_site_work": 6.173580511248389e-06,
+    "weak_pulse_two_site_work": 6.173589523690884e-06,
+    "cutoff": 8
+  },
+  "budgets": [
+    {
+      "allowed_beta_deficit": 0.01,
+      "min_J_per_copy": 338.3792756284709,
+      "min_wavelength_for_static_precision": 814,
+      "max_frequency_for_separate_temporal_precision": 0.020281747163752372,
+      "source_multiplier_to_restore_baseline_A": 50.0
+    },
+    {
+      "allowed_beta_deficit": 0.001,
+      "min_J_per_copy": 3445.944051808306,
+      "min_wavelength_for_static_precision": 2595,
+      "max_frequency_for_separate_temporal_precision": 0.020302726472870375,
+      "source_multiplier_to_restore_baseline_A": 500.0
+    },
+    {
+      "allowed_beta_deficit": 0.0001,
+      "min_J_per_copy": 34521.591813606654,
+      "min_wavelength_for_static_precision": 8214,
+      "max_frequency_for_separate_temporal_precision": 0.020301489467287128,
+      "source_multiplier_to_restore_baseline_A": 5000.0
+    },
+    {
+      "allowed_beta_deficit": 4e-05,
+      "min_J_per_copy": 86314.33808327056,
+      "min_wavelength_for_static_precision": 12988,
+      "max_frequency_for_separate_temporal_precision": 0.02030189426783018,
+      "source_multiplier_to_restore_baseline_A": 12499.999999999998
+    }
+  ],
+  "local_reference": {
+    "original_clock_ratio": 1.21,
+    "added_clock_ratio": 1.0,
+    "new_vacuum_X2": 0.4132231404958678,
+    "new_vacuum_P2": 0.605,
+    "uniform_quench_P0": 0.9954751131221719,
+    "uniform_quench_P2": 0.004494221298569621,
+    "uniform_quench_mean_absorbed_energy": 0.009111570247933883
+  },
+  "fixed_number_two_site_trials": [
+    {
+      "mean_per_site": 16,
+      "unconditional_oscillator_trial_excess": 0.004256524098908754,
+      "conditional_ground_states_swap_cost": 0.06566234772135215,
+      "pump_hopping_overlap_cost": 2.6861928612489454e-05,
+      "probability_one_site_below_actuator_floor": 0.0010512007866054758
+    },
+    {
+      "mean_per_site": 64,
+      "unconditional_oscillator_trial_excess": 0.0009986675034632242,
+      "conditional_ground_states_swap_cost": 0.015835541368921548,
+      "pump_hopping_overlap_cost": 1.5628662718955032e-06,
+      "probability_one_site_below_actuator_floor": 2.0779977134665287e-09
+    },
+    {
+      "mean_per_site": 256,
+      "unconditional_oscillator_trial_excess": 0.0002454915393874657,
+      "conditional_ground_states_swap_cost": 0.0039191939513968325,
+      "pump_hopping_overlap_cost": 9.593084646046883e-08,
+      "probability_one_site_below_actuator_floor": 1.6452466690797392e-31
+    },
+    {
+      "mean_per_site": 1024,
+      "unconditional_oscillator_trial_excess": 6.111912742690073e-05,
+      "conditional_ground_states_swap_cost": 0.0009773682398458903,
+      "pump_hopping_overlap_cost": 5.969213520184149e-09,
+      "probability_one_site_below_actuator_floor": 4.545220374037394e-119
+    }
+  ]
+}

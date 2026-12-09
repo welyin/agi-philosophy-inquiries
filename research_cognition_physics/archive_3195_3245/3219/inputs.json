@@ -1,0 +1,52 @@
+{
+  "round": 3219,
+  "units": "in the solver, lengths in Bohr radii and energies in Hz multiplied by h",
+  "h_J_s": 6.62607015e-34,
+  "atomic_mass_kg": 1.66053906892e-27,
+  "bohr_radius_m": 5.29177210544e-11,
+  "yb173_mass_u": 172.9382151,
+  "a_plus_a0": 1894,
+  "a_plus_width": 18,
+  "a_minus_a0": 219.7,
+  "a_minus_width": 2.2,
+  "leading_effective_ranges_a0": [216, 126],
+  "slope_Hz_G_m": 110.72,
+  "slope_width": 0.51,
+  "input_sources": {
+    "positive_length_clock": "https://doi.org/10.1103/PhysRevX.9.011028",
+    "negative_length_and_clock_slope": "https://arxiv.org/pdf/1901.09105",
+    "mass": "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=Yb",
+    "theory": "https://doi.org/10.1103/PhysRevLett.115.135301",
+    "range_limit": "https://doi.org/10.1103/PhysRevA.95.013624"
+  },
+  "benchmarks": {
+    "anisotropy_peak_G": [
+      41,
+      1
+    ],
+    "thermalization_peak_G": [
+      55,
+      8
+    ],
+    "thermalization_min_G": [
+      417,
+      7
+    ],
+    "delta_m": 5,
+    "expansion": "https://doi.org/10.1103/PhysRevLett.115.265301",
+    "thermalization": "https://doi.org/10.1103/PhysRevLett.115.265302"
+  },
+  "proposed": {
+    "delta_m": 5,
+    "field_G": 20,
+    "field_gradient_G_m": 100,
+    "incident_energy_Hz": [
+      18000,
+      22000
+    ],
+    "weight": "uniform incident radial probability over energy; one s-wave open channel incident; channel products collected including both orbital populations"
+  },
+  "prior_work": [
+    "../3216/inputs.json"
+  ]
+}

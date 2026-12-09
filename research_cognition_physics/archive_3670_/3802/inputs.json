@@ -1,0 +1,41 @@
+{
+  "archive_doi": "https://doi.org/10.5281/zenodo.7472518",
+  "zip_sha": "67c4c33822ad1c0045f6ba43eb2bd90e6d2761288f43a0bb126816a727fa3f66",
+  "article": "https://doi.org/10.1038/s41565-023-01368-5",
+  "appendices": "https://arxiv.org/html/2210.03452",
+  "reference": "../3801/inputs.json",
+  "tabular_members": {
+    "bar_single": "zenodo/sfig4/data/exp_dircoup_tcw_1e_fit_sigmoid.xlsx",
+    "bar_delta": "zenodo/sfig4/data/delta_fit.txt",
+    "bar_sync": "zenodo/fig5/data/exp_tcw_p11_interacting.txt",
+    "bar_async": "zenodo/fig5/data/exp_tcw_p11_non-interacting.txt",
+    "rf_single": "zenodo/sfig6/data/saw_fit_1e_wide.xlsx",
+    "rf_double": "zenodo/sfig6/data/saw_fit_2e_wide.xlsx",
+    "rf_delta_curves": "zenodo/sfig6/data/saw_bayesian_2e_wide.xlsx",
+    "rf_delta_excess": "zenodo/sfig6/data/saw_bayesian_2e_wide_fit_deltap11.xlsx"
+  },
+  "power_anchor_dBm": 28,
+  "barrier_anchors_V": [
+    -1.15,
+    -1.1
+  ],
+  "reference_high_dBm": 24.5,
+  "rf_confinement_A0_at_28_meV": 42,
+  "rf_confinement_amplitude_uncertainty_meV": 13,
+  "model_inter_distance_nm": 228,
+  "coulomb_beta_meV_nm": 111.6466,
+  "saw_period_nm": 1000,
+  "electrostatic_tilt_meV": 3.7,
+  "electrostatic_detuning_mV": 18.5,
+  "final_energy_law": "calibrate proportionality only at 28 dBm from fitted two-electron detuning of RF curves; hold remaining RF double fits out",
+  "peak_search_mV": [
+    -200,
+    200
+  ],
+  "trial_halfwidth_percentage_points": 3,
+  "mixed_counterexample": {
+    "barrier_offset_V": 0.05,
+    "power_offset_dBm": -2,
+    "coefficient_mV_per_V_dBm": 50
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_calibration": "../2935/inputs.json",
+  "model": "Two tagged nonidentical cargo registers A,B, each with g1,g2,d. Parking in d creates one excitation in the auxiliary at the same physical station. One conserved support momentum and two shared, finite travelling photon modes.",
+  "on_site_rules": ["single_two_level_auxiliary", "separate_identical_sites", "one_harmonic_auxiliary"],
+  "initial": ["g1", "g1"],
+  "central_column_index": 0,
+  "clock_time": 2.3,
+  "source_spin_permission": "Keep the cargo spin and its partner. Shutters close all horizontal and vertical motion for this collisional window; calibrated on-site transitions are spin-independent on the full cargo spin space.",
+  "phase_source": "Both parking sites lie at the same longitudinal coordinate in separate rows. Fixed common mounting phases may differ but are attached to stationary auxiliary excitations.",
+  "time_uncertainty": 0.0001,
+  "other_generator_error": 0.001,
+  "max_second_to_first_amplitude_ratio_error": 0.002,
+  "max_second_step_energy_residual": 0.002,
+  "probability_combined_io_error": 0.003,
+  "all_launches_per_setting": 50000,
+  "family_failure": 0.01,
+  "spectral_line_error_per_setting": 0.01,
+  "tagged_gap_probe": "Opposite-sign g1 population modulation on the two resolved cargo tags; read spectral lines on independent preparations.",
+  "scope": "All parameters dimensionless in the primary horizontal hopping scale. Same-inventory comparison with one particle immobilized per matched row, or both brought to one site. No relative 3D wavefunction or scattering length."
+}

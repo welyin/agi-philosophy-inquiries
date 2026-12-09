@@ -1,0 +1,27 @@
+{
+  "carrier": "../2983/inputs.json",
+  "ring": "../2982/inputs.json",
+  "old_color_selection": "../../archive_1323_1352/research_note_1352.md",
+  "onsite_U_readout_error": 1e-07,
+  "hopping_readout_error": 1e-07,
+  "unwanted_hamiltonian_norm_during_pulse": 1e-07,
+  "clock_error_per_cycle": 1e-09,
+  "integrated_error_during_idle_and_routing": 6e-05,
+  "seam_angle_error": 2e-05,
+  "preparation_and_meter_bias": 0.00015,
+  "trials_per_setting": 10000000,
+  "simultaneous_settings": 8,
+  "family_failure_rate": 0.01,
+  "notes": "One spin per original site, fixed total occupancy four. Only one physical bond is opened per primitive pulse. Three tree links have a common transported frame. The Z/X words are determined before using the fourth link. The interferometer uses independent bypass phase and a compensated timing reference; sampling resources are per setting.",
+  "fixed_angle_per_compiled_gate": true,
+  "registered_probability_settings": [
+    "tree/spin2_after/total_spin_2",
+    "positive_curvature_direct_seam/spin2_after/total_spin_2",
+    "reversed_seam/spin2_after/total_spin_2",
+    "tree/imag_interference/axis_1",
+    "tree/real_interference/axis_1",
+    "positive_curvature_direct_seam/imag_interference/axis_1",
+    "reversed_seam/imag_interference/axis_1",
+    "tree/imag_interference/total_spin_2"
+  ]
+}

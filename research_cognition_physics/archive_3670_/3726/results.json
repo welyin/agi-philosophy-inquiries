@@ -1,0 +1,103 @@
+{
+  "assay": {
+    "bulk_N87_if_representative": 6354547248167193.0,
+    "initial_activity_Bq": 0.0028126446866174664,
+    "approx_activity_box_Bq": [
+      0.0021067651083716524,
+      0.0035226018747504515
+    ],
+    "decays_in_98h_nominal": 992.3010454386422,
+    "approx_98h_count_box": [
+      743.266730233519,
+      1242.7739414119594
+    ]
+  },
+  "models": {
+    "Xi": {
+      "bins": {
+        "L": {
+          "contracted_nominal_expanded_mass": [
+            0.29712948686480023,
+            0.3147039489792303,
+            0.3321998986621938
+          ],
+          "recorded_probability_outer_box": [
+            0.24941653817832019,
+            0.3521998986621938
+          ],
+          "ideal_98h_counts": 312.28105757575935
+        },
+        "H": {
+          "contracted_nominal_expanded_mass": [
+            0.34228185493124585,
+            0.3569408116478577,
+            0.37143751725815755
+          ],
+          "recorded_probability_outer_box": [
+            0.2900536694381213,
+            0.39143751725815756
+          ],
+          "ideal_98h_counts": 354.1927405578866
+        }
+      },
+      "conditional_signal_fraction": [
+        0.3891939764794742,
+        0.5483813810547533
+      ],
+      "conditional_fraction_with_background": [
+        0.36973427765550043,
+        0.5709623120020156
+      ],
+      "low_assay_expected_good_union_98h_floor": 400.97025727347005,
+      "ideal_emitted_electron_power_W_belli": 2.6784651204271432e-12,
+      "ideal_emitted_electron_power_W_lwo": 5.1907389936938444e-17
+    },
+    "empirical": {
+      "bins": {
+        "L": {
+          "contracted_nominal_expanded_mass": [
+            0.482234806876352,
+            0.5137285469487644,
+            0.5456304514517126
+          ],
+          "recorded_probability_outer_box": [
+            0.4160113261887168,
+            0.5656304514517126
+          ],
+          "ideal_98h_counts": 509.77337420893343
+        },
+        "H": {
+          "contracted_nominal_expanded_mass": [
+            0.08349624354320925,
+            0.08819769850411524,
+            0.09301318003609628
+          ],
+          "recorded_probability_outer_box": [
+            0.057146619188888324,
+            0.11301318003609628
+          ],
+          "ideal_98h_counts": 87.51866843091572
+        }
+      },
+      "conditional_signal_fraction": [
+        0.7863743953137957,
+        0.90823904430183
+      ],
+      "conditional_fraction_with_background": [
+        0.7470556755481059,
+        0.9128270920867385
+      ],
+      "low_assay_expected_good_union_98h_floor": 351.6825589448225,
+      "ideal_emitted_electron_power_W_belli": 1.3131469850149333e-12,
+      "ideal_emitted_electron_power_W_lwo": 2.5448168832161305e-17
+    }
+  },
+  "test": {
+    "decision_boundary": 0.6590089937750607,
+    "worst_case_gap": 0.1760933635460903,
+    "max_background_share_for_strict_gap": 0.19224099935772646,
+    "fixed_accepted_union_events_sufficient": 298,
+    "one_sided_error_using_that_many": 0.009849623675496376
+  },
+  "equal_mean_example_keV": 100
+}

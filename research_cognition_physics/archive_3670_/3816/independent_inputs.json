@@ -1,0 +1,36 @@
+{
+  "fast_permalloy_2024": {
+    "paper": "https://doi.org/10.1103/PhysRevB.109.064404",
+    "text_and_supplement": "https://arxiv.org/html/2310.18546",
+    "mode_frequencies_MHz": [3.1, 20.8, 64.4, 114.2, 208.1],
+    "cross_product_high_field_kA_per_m": 53,
+    "lockin_source_mVrms": 180,
+    "high_field_voltage_uV": [1104, 656, 248, 62.1],
+    "reported_voltage_halfwidth_uV": [8, 3, 1, 0.9],
+    "voltage_calibration_indices": [0, 3],
+    "voltage_holdout_indices": [1, 2],
+    "uniform_free_beam": {"length_um": 7.96, "width_nm": 296, "thickness_nm": 220, "young_modulus_GPa": 170, "mass_pg": 2.663},
+    "author_beam_estimates_MHz": [20.5, 56.6, 111, 183],
+    "pickup_frequency_MHz": [3, 21, 64, 114, 200],
+    "pickup_z_no_chip_uV": [6.77, 33.03, 114.1, 165.4, 252.0],
+    "pickup_z_with_chip_uV": [6.865, 33.5, 115.7, 167.6, 255.3],
+    "pickup_y_no_chip_uV": [2.74, 13.23, 46.7, 68.38, 106.6],
+    "pickup_y_with_chip_uV": [2.74, 13.27, 46.7, 68.52, 107.0],
+    "locator": "Mode frequencies are printed in Fig. 2 caption. Bias, source and voltage bars are in main text and S4(ii). Beam inputs and estimates are in S1(i). Induction amplitudes are printed in Table S1. No point was digitized."
+  },
+  "mori_yig_2020": {
+    "paper": "https://doi.org/10.1103/PhysRevB.102.054415",
+    "text": "https://arxiv.org/pdf/2005.08406",
+    "frequency_nominal_MHz": 2.8,
+    "crossover_A_per_m": [170, 5],
+    "rf_field_ratio_y_over_z": [1.41, 0.05],
+    "coefficient_m_per_C": [13000, 1000],
+    "published_g_prime": [1.78, 0.16],
+    "locator": "Equations (7)-(9) and their preceding text. Coefficient uses shape simulation and magnetic hysteresis. 2.8 MHz is rounded, not an additional precision determination."
+  },
+  "two_patch_example": {
+    "weights": [[1, 0.5, 0], [1, -1, 0]],
+    "allocation_central_rim_mount": [[0.5, 0, 0.5], [0, 1, 0]],
+    "assumed_max_abs_error_per_normalized_reading": 0.02
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "round": 3717,
+  "material": "133Cs lowest spin state; broad high-field pole about 787 G",
+  "prior_Cs_C6_file": "../3710/independent_results.json",
+  "prior_Cs_C6_path": [
+    "independent_inputs",
+    "Cs",
+    "C6"
+  ],
+  "atom_mass_u": 132.905451961,
+  "u_in_electron_masses": 1822.88848621,
+  "anchors_2011": [
+    {
+      "B_G": 7.56,
+      "length": 872,
+      "error": 22
+    },
+    {
+      "B_G": 553.3,
+      "length": 1029,
+      "error": 58
+    },
+    {
+      "B_G": 554.71,
+      "length": 957,
+      "error": 80
+    },
+    {
+      "B_G": 853.07,
+      "length": 955,
+      "error": 28
+    }
+  ],
+  "four_pair_theory_2009": [
+    0.43,
+    0.9
+  ],
+  "deep_four_to_three": [
+    0.44,
+    0.01
+  ],
+  "five_to_deep_four": [
+    0.65,
+    0.01
+  ],
+  "holdouts": {
+    "high_field_pair": [
+      {
+        "B_G": 865.4,
+        "length": 444,
+        "error": 8
+      },
+      {
+        "B_G": 855,
+        "length": 862,
+        "error": 9
+      }
+    ],
+    "scan_2013_deep_four": [
+      440,
+      10
+    ],
+    "scan_2013_five_to_four": [
+      0.64,
+      0.02
+    ],
+    "paper_L5_multiplier": 15
+  },
+  "thermal_2013": {
+    "T_nK": [
+      78,
+      3
+    ],
+    "atoms": 60000,
+    "n_peak_per_um3": 4.2,
+    "trap_frequency_Hz": [
+      36.2,
+      0.2
+    ],
+    "hold_s": 0.1,
+    "loss_fractions_approx": [
+      0.1,
+      0.35
+    ]
+  },
+  "density_ratio_blind": 0.6,
+  "density_ratio_candidates": "all 0<q<1",
+  "admissible_orders": [
+    3,
+    4,
+    5
+  ],
+  "error_widths": [
+    1,
+    2
+  ],
+  "sources": {
+    "trimer_2011": "https://arxiv.org/pdf/1106.3933",
+    "two_tetramers": "https://arxiv.org/pdf/1108.1909#page=18",
+    "theory_four": "https://doi.org/10.1038/nphys1253",
+    "theory_five": "https://arxiv.org/abs/1106.2319",
+    "thermal_2013": "https://arxiv.org/pdf/1205.1921",
+    "reanalysis_2025": "https://doi.org/10.1073/pnas.2503390122"
+  }
+}

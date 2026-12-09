@@ -1,0 +1,36 @@
+{
+  "rb_scale": "../3720/inputs.json",
+  "apparatus": "same linear Rb87 cavity and laser scale as 3720; adds a photon-resolved receiver, sealed command latch, random replay selector and a separate terminal matter readout",
+  "C": 0.4,
+  "per_color_counter_efficiency": 0.16,
+  "deadline_s": 0.005,
+  "optional_post_gate_readout_delays_s": [
+    0,
+    0.0001,
+    0.001,
+    0.005
+  ],
+  "max_latency_s": 1e-05,
+  "probability_error_each_arm": 0.02,
+  "number_cap": 28,
+  "refined_number_cap": 38,
+  "rk4_steps": 1024,
+  "rk4_refined_steps": 2048,
+  "gas_energy": "One homogeneous harmonic bright mode in contact with the remaining gas approximated by a constant Markov bath over 5 ms. The ordinary optical field drives on resonance; both sidebands accounted. Independent repetitions; no additional pump in the replay arm.",
+  "clock": "True gate stops at earlier of first count or deadline. Replay command times/flags from independent records of a matched population, no playback of photon records. Timestamps continuous in primary calculation.",
+  "evidence": "Counter efficiency and triggered shutter are proposed grants. No photon-counting or conditional heat datum imported from published heterodyne spectra.",
+  "spatial_holdout": {
+    "power_from": "../3721/results.json",
+    "mean_cavity_photons": 0.1,
+    "deadline_s": 0.002,
+    "effective_readout_channels": [
+      1,
+      2
+    ],
+    "spatial_calibration": "Use only the 3721 on-axis interval from the registered weak spatial scan. Its R=0.9±0.01 is an illustrative independent input, not a measured value.",
+    "counter_efficiency_sensitivity": [
+      0.14,
+      0.18
+    ]
+  }
+}

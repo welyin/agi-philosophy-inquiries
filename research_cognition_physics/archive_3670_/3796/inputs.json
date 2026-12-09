@@ -1,0 +1,23 @@
+{
+  "parent":"../3793/inputs.json",
+  "original_phase":"../3793/phase_inputs.json",
+  "sheet_parameters":"../3782/inputs.json",
+  "matrix_builder":"../3793/check.py",
+  "finite_ramp":"../3789/smooth_check.py",
+  "temperatures_K":[0.001,0.55],
+  "startup_gate_over_V":[0.02,0.10],
+  "ramp_ns":1.0,
+  "hold_ns":8.0,
+  "ramp_steps":96,
+  "wait_windows_ns":[[100,100],[2000,2000],[20000,20000]],
+  "clock_tick_ns":0.125,
+  "tag_frequency_halfwidth_Hz":100,
+  "independent_stationary_wait_jitter_halfwidth_ns":0.05,
+  "release_fractional_tunnel_halfwidth":0.002,
+  "startup_gate_fractional_area_error":0.001,
+  "release_bias_halfwidth_MHz":0.05,
+  "clock_and_readout":"independent uniform continuously timed left and right waits in the declared windows, recorded left phase; ideal insulated holds and right-site coincidence measurement",
+  "family_failure":0.05,
+  "fixed_component_halfwidth":0.0001,
+  "site_rule":"left single site maximizes clamped |n_01|. Right single site maximizes unsigned first-order contrast of the four clamped slopes for the two Hadamard columns; no release outcomes are used."
+}

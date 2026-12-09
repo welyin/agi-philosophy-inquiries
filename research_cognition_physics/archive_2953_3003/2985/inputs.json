@@ -1,0 +1,27 @@
+{
+  "round": 2985,
+  "sources": {
+    "publication": "https://www.nature.com/articles/s41586-020-2051-0",
+    "paper_and_methods": "https://arxiv.org/pdf/1904.05680",
+    "original_arrays": "https://zenodo.org/records/3258941"
+  },
+  "units": "microelectronvolts for all energies",
+  "onsite_U": [2900,2600,2900,3000],
+  "onsite_U_halfwidths": [200,200,300,200],
+  "bonds": [[0,1],[1,2],[2,3],[3,0]],
+  "menus": {
+    "ring": {"t": [19,15,17,19], "t_error": [1,1,2,5]},
+    "weakened": {"t": [16,7.9,20,19], "t_error": [1,0.5,2,2]},
+    "open": {"t": [18,0,21,21], "t_error": [4,0,1,3]}
+  },
+  "generic_detuning_scan": {
+    "common_t": 16,
+    "quoted_typical_t_halfwidth": 4,
+    "signed_site_energies_at_M": [-2500,0,1000,-500],
+    "reported_fast_pulse_peaks_p": [0.99,1.03],
+    "readout": "unresolved singlet-triplet mapping, textual approximate positions for Fig. 3; independent of the Fig. 4 menus"
+  },
+  "subdivisions": 8,
+  "electron_thermal_energy_approx": 6,
+  "source_details": "Main text Fig. 4 caption, Methods and supplementary material: tunnelling from width of a single carrier's charge-transfer line, two other charges localized; U from 1-to-2 charging. Local point N compensates three-electron hole detunings. Authors' detuning spin spectrum uses effective U,t,mu; bare intersite V separately enters gate charge diagrams. Closed, part-open and fully open menus change other tunnelings too. The quoted zero t23 has no numerical resolution bound."
+}

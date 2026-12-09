@@ -1,0 +1,23 @@
+{
+  "energy_unit_t": 1.0,
+  "wilson_r_over_t": 0.65,
+  "radius_over_t": "2*sin(pi/16)",
+  "shape_half_width_radians": 1.0471975511965976,
+  "box_energy_unit_over_t": 0.001,
+  "curves": {
+    "circle": [1.0, 0.0, 0.0],
+    "ellipse": [0.5, 0.0, 0.0],
+    "tangent_matched_ellipse": [0.5, 0.8, 0.1]
+  },
+  "coarse_momentum_shape_mesh": [48, 14],
+  "middle_momentum_shape_mesh": [64, 20],
+  "fine_momentum_shape_mesh": [80, 26],
+  "material_slope_absolute_tolerance_demo": 0.002,
+  "wavefunction_norm_tolerance_per_state_demo": 0.001,
+  "measured_max_abs_relative_theta_assumption": 2.0,
+  "sources": {
+    "band_response": "https://doi.org/10.1103/PhysRevB.78.195424",
+    "dynamical_collective_mode": "https://doi.org/10.1038/nphys1534",
+    "archive": "../3269/results.json"
+  }
+}

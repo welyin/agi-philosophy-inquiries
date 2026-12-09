@@ -1,0 +1,16 @@
+{
+  "authors": "M. Tajmar, G. Hentsch, T. Hutsch",
+  "article": "https://doi.org/10.1016/j.measurement.2020.108917",
+  "table_pdf": "https://arxiv.org/pdf/2105.02114#page=8",
+  "pdf_sha256": "029862f434dfbfa083efc59f70535afc628802161be1c4becff9bf238a972e90",
+  "source": "Table 2 duplicate post-correction fitted slopes, Table 3 sample properties, Table 4 argon. Table 2 uses rounded masses; calculations use more precise Table 3 masses.",
+  "argon": {"pressure_Pa": 101325, "rho_ref_kg_m3": 1.642, "R_J_per_kg_K": 208.1, "resolution_ug": 0.5},
+  "samples": [
+    {"label":"Cu", "temp_C":[119,393], "mass_mg":4845.6, "listed_volume_m3":5.21e-7, "shape":"block", "dims_mm":[8.3,7.93,8.63], "alpha_linear_per_K":1.65e-5, "gamma_per_K":[4.9e-9,4.0e-8], "printed_width":[1.0e-9,3.0e-9], "Rsquared":[0.01,0.05]},
+    {"label":"90Pt10Rh","temp_C":[115,1065], "mass_mg":4158.1, "listed_volume_m3":2.11e-7, "shape":"cylinder", "dims_mm":[0.5,1074.1], "alpha_linear_per_K":9.0e-6, "gamma_per_K":[1.3e-9,7.8e-9], "printed_width":[4.7e-11,1.4e-11], "Rsquared":[0.07,0.97]},
+    {"label":"Al2O3","temp_C":[127,1060], "mass_mg":3561.3, "listed_volume_m3":9.25e-7, "shape":"cylinder", "dims_mm":[10,11.78], "alpha_linear_per_K":8.0e-6, "gamma_per_K":[7.5e-9,1.0e-8], "printed_width":[1.2e-10,1.6e-10], "Rsquared":[0.27,0.27]}
+  ],
+  "copper": {"M_g_per_mol":63.546, "Shomate_A_to_E":[17.72891,28.09870,-31.25289,13.97243,0.068611],"valid_K":[298,1358],"source":"https://webbook.nist.gov/cgi/cbook.cgi?ID=C7440508&Mask=2"},
+  "c_m_s":299792458,
+  "interpretation": "Repeat pairs are the printed coefficients on the same sample type. Fitted slopes times span are secant-equivalent signals, not independently reported endpoint differences. One-common-residual test applies under the specified shared-baseline hypothesis."
+}

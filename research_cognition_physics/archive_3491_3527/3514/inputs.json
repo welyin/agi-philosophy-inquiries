@@ -1,0 +1,19 @@
+{
+  "masses": [0.25, 0.8, 1.6],
+  "relay_detunings": [12,48],
+  "h_over_d": 0.5,
+  "matched_arm_strength_squared_over_d": 0.125,
+  "routings": [1,-1],
+  "calibration_mass": 0.8,
+  "arm_phase_step": 0.003,
+  "open_arc_read_times": [4,8],
+  "magnetic_periods": [512,2048,8192],
+  "actuator_strip": 129,
+  "actuator_field": 0.016,
+  "actuator_field_per_displacement": 0.002,
+  "actuator_field_step": 0.0002,
+  "full_matrix": {"width": 4, "B": 0.08, "mass": 0.8, "d": 12},
+  "actual_legs": "Four separate oriented elementary square leaves at each root for each of the xy,yz,zx planes. Each leaf contributes three new Dirac quartets at its three other vertices. All on the same U(1) transport links with active components, no tunneling between unlike leaves.",
+  "reference": "Unaugmented odd/Wilson spatial and temporal terms as in 3512. Reference arm spins use i*sigma_normal times a locally measurable phase. The two mass scans either move all relay on-site values with 1+m or hold the original calibration sample's auxiliaries fixed.",
+  "tree": "../3512/check.py"
+}

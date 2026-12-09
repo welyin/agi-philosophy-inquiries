@@ -1,0 +1,13 @@
+{
+  "network": "../3692/inputs.json",
+  "three_modes": "../3695/inputs.json",
+  "mechanical_reference": "../3695/results.json",
+  "local_port": "one z-oriented electric link at cell (0,0,0), matched passive rotating-wave exchange with a local auxiliary S, bare carrier f*=f_A",
+  "local_exchange_calibration": "S to the resonant normalized A component has g_A/(2pi)=2 MHz; each other transverse component has the same local-charge participation times sqrt(f_j/f_A), no individual adjustments",
+  "pulse": "single unshaped square pulse of 125 ns; no frequency pull compensation or fitted pulse time",
+  "memory": "S,A,B,R have independent zero-temperature Markov population lifetime 15 microseconds. The remaining 427 modes start thermal at the enrolled temperature and are isolated from their reservoirs during the added pulse",
+  "initial": "S supplied, entangled with the original R for partner read; A and the other 427 start thermal, B has no resonant z-link overlap. Single S versus vacuum is a separate force calibration with matched A and spectator thermal occupations",
+  "partners": "hold the old relative visibility 0.98 and demodulate the exact resonant exchange phase -i, without adjusting the carrier to the held-out response",
+  "force": "instantaneous secular occupation response after switch-off; use the uniform-strain generator and all supported residual photon amplitudes to bound matched injection-minus-vacuum force; distinguish the earlier 0.5 microsecond average",
+  "support_class": "instantaneous real scalar weights on z links; physical sector transverse, global flux fixed; no individual mode-control permission"
+}

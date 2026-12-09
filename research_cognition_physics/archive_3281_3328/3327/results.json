@@ -1,0 +1,147 @@
+{
+  "minimal_mass_ratio_D5_D1_at_parent": 131072,
+  "physical_inventory": [
+    {
+      "D1_count_each_sign": 131072,
+      "D5_count_each_sign": 1,
+      "delta": 0.0,
+      "same_sample_slow_over_tensor": 1.0,
+      "D1_neutral_slow_over_tensor": 1.0,
+      "D5_neutral_slow_over_tensor": 1.0,
+      "normalized_light_over_same_sample_slow": 1.0
+    },
+    {
+      "D1_count_each_sign": 6684672,
+      "D5_count_each_sign": 49,
+      "delta": 0.02,
+      "same_sample_slow_over_tensor": 1.0012,
+      "D1_neutral_slow_over_tensor": 1.06,
+      "D5_neutral_slow_over_tensor": 0.94,
+      "normalized_light_over_same_sample_slow": 0.998801438274071
+    }
+  ],
+  "fixed_inventory_radius_change": {
+    "four_dimensional_gauge_coupling_ratio": 1,
+    "gs_new": 0.01771561000000001,
+    "mass_factors_D1_D5": [
+      0.8264462809917354,
+      1.2100000000000002
+    ],
+    "total_mass_factor": 1.0182231404958677,
+    "delta": -0.1883446288705817,
+    "same_sample_slow_over_tensor": 1.1064210976731914,
+    "D1_neutral_slow_over_tensor": 0.43496611338825486,
+    "D5_neutral_slow_over_tensor": 1.565033886611745,
+    "normalized_light_over_same_sample_slow": 0.9038150141053931
+  },
+  "metric_tests": {
+    "rectangular": {
+      "shear": 0,
+      "integer_pairing": 1,
+      "chi": 1.0,
+      "min_scalar_over_tensor": 0.0,
+      "rows": [
+        {
+          "delta": 0,
+          "scalar_over_tensor": 0.0,
+          "full_metric_fd": 2.6716500185886903e-20,
+          "normalized_light_over_slow": 1.0
+        },
+        {
+          "delta": 0.02,
+          "scalar_over_tensor": 0.0012000000000000001,
+          "full_metric_fd": 0.001200000004665893,
+          "normalized_light_over_slow": 0.998801438274071
+        },
+        {
+          "delta": -0.2,
+          "scalar_over_tensor": 0.12000000000000002,
+          "full_metric_fd": 0.12000000004067514,
+          "normalized_light_over_slow": 0.8928571428571428
+        }
+      ]
+    },
+    "tilted_original": {
+      "shear": 0.6,
+      "integer_pairing": 1,
+      "chi": 0.6399999999999998,
+      "min_scalar_over_tensor": 0.3600000000000002,
+      "rows": [
+        {
+          "delta": 0,
+          "scalar_over_tensor": 0.3600000000000002,
+          "full_metric_fd": 0.36000000007527694,
+          "normalized_light_over_slow": 0.7352941176470587
+        },
+        {
+          "delta": 0.02,
+          "scalar_over_tensor": 0.3610560000000002,
+          "full_metric_fd": 0.36105600006900207,
+          "normalized_light_over_slow": 0.734723626360708
+        },
+        {
+          "delta": -0.2,
+          "scalar_over_tensor": 0.46560000000000024,
+          "full_metric_fd": 0.4656000001018499,
+          "normalized_light_over_slow": 0.6823144104803492
+        }
+      ]
+    },
+    "tilted_rotated_integer": {
+      "shear": 0.6,
+      "integer_pairing": 5,
+      "chi": 0.9999999999999999,
+      "min_scalar_over_tensor": 1.1102230246251565e-16,
+      "rows": [
+        {
+          "delta": 0,
+          "scalar_over_tensor": 1.1102230246251565e-16,
+          "full_metric_fd": 4.2308829012864003e-20,
+          "normalized_light_over_slow": 1.0
+        },
+        {
+          "delta": 0.02,
+          "scalar_over_tensor": 0.0012000000000001111,
+          "full_metric_fd": 0.0012000000030996049,
+          "normalized_light_over_slow": 0.998801438274071
+        },
+        {
+          "delta": -0.2,
+          "scalar_over_tensor": 0.12000000000000013,
+          "full_metric_fd": 0.12000000003982474,
+          "normalized_light_over_slow": 0.8928571428571428
+        }
+      ]
+    },
+    "irrational_integer_approximation": {
+      "shear": 0.282842712474619,
+      "integer_pairing": 25,
+      "chi": 0.9999912163660511,
+      "min_scalar_over_tensor": 8.783633948850067e-06,
+      "rows": [
+        {
+          "delta": 0,
+          "scalar_over_tensor": 8.783633948850067e-06,
+          "full_metric_fd": 8.783633988959256e-06,
+          "normalized_light_over_slow": 0.9999912164432027
+        },
+        {
+          "delta": 0.02,
+          "scalar_over_tensor": 0.0012087801204952705,
+          "full_metric_fd": 0.001208780125213116,
+          "normalized_light_over_slow": 0.9987926792648085
+        },
+        {
+          "delta": -0.2,
+          "scalar_over_tensor": 0.12000843228859091,
+          "full_metric_fd": 0.12000843232302454,
+          "normalized_light_over_slow": 0.8928504207389142
+        }
+      ]
+    }
+  },
+  "finite_window": {
+    "size_over_readout_distance": 0.01,
+    "displacement_over_d_bound": 0.000144
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "published_design": {
+    "N": 11,
+    "coupler_prefactor_per_mm": 3.6,
+    "coupler_inv_length_per_um": 0.19,
+    "min_spacing_um": 12,
+    "accessible_inputs": [
+      1,
+      6,
+      10
+    ],
+    "fabricated_length_min_max_mm": [
+      21.5,
+      29
+    ],
+    "number_devices": 16,
+    "reported_best_length_mm": 22.5,
+    "quoted_design_length_mm": 23,
+    "differential_assumption": "The pair calibration is used on the graded nearest neighbours; extending it to all more distant pairs is a separate model sensitivity test."
+  },
+  "published_readouts": {
+    "dominant_outputs": [
+      11,
+      6,
+      2
+    ],
+    "input_reference_counts_per_s_approx": 2000,
+    "output_coincidence_counts_per_s_approx": 100,
+    "propagation_loss_db": 1.8,
+    "propagation_loss_uncertainty_db": 0.2,
+    "approx_total_insertion_db": 13,
+    "mean_compensated_process_fidelity": [
+      0.982,
+      0.003
+    ],
+    "mean_coincidence_state_fidelity_to_reference": [
+      0.971,
+      0.014
+    ],
+    "similarity_of_QPT_predicted_state_to_independently_reconstructed_two_photon_output": [
+      [
+        0.986,
+        0.005
+      ],
+      [
+        0.985,
+        0.011
+      ],
+      [
+        0.99,
+        0.007
+      ]
+    ],
+    "two_photon_fidelity_to_reference_waveguide": [
+      [
+        0.991,
+        0.005
+      ],
+      [
+        0.957,
+        0.011
+      ],
+      [
+        0.965,
+        0.007
+      ]
+    ],
+    "input_dependent_compensation_phase_deg": [
+      -68.5,
+      44.7,
+      45.3
+    ]
+  },
+  "mechanical_example": {
+    "deformation_um": 0.1,
+    "additional_birefringent_slope_per_mm_per_um": 0.01,
+    "finite_derivative_step_um": 0.00001,
+    "planck_j_s": 6.62607015e-34,
+    "origin": "Sensitivity example in a frozen-heavy-support, unitary guided-mode scattering model. Birefringence derivative and mechanical compliance are not measured in the PST publication."
+  },
+  "sources": {
+    "published": "https://doi.org/10.1038/ncomms11339",
+    "authors_full_paper_and_supplement": "https://arxiv.org/pdf/1603.00089",
+    "authors_university_copy_final": "https://re.public.polimi.it/retrieve/handle/11311/999405/141829/ncomms11339.pdf",
+    "finite_chain_original": "https://doi.org/10.1103/PhysRevLett.92.187902"
+  }
+}

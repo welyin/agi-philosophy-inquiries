@@ -1,0 +1,47 @@
+{
+  "round": 3897,
+  "date": "2026-12-09",
+  "status": "ACCEPTED_CONDITIONAL_SCOPE",
+  "new_axioms": 0,
+  "scope": "已知带电微球的独立强弱驱动、双轴读数、搜索峰时差构成、源和接收端的交叉响应。",
+  "python_checks": [
+    {
+      "interpreter": "D:/workspace/agi-soca/.venv/Scripts/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "check.py --extract <digest-verified October 17 calibration pickle> --check",
+        "timing_check.py --check --source <same calibration file>",
+        "independent_check.py --check --notebook <digest-verified original October 17 notebook>"
+      ]
+    },
+    {
+      "interpreter": "C:/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "check.py --extract <digest-verified October 17 calibration pickle> --check",
+        "timing_check.py --check --source <same calibration file>",
+        "independent_check.py --check --notebook <digest-verified original October 17 notebook>"
+      ]
+    }
+  ],
+  "sha256": {
+    "archive_3670_/3896/check.py": "dc7623caf0621a0a175e65ec5fb24cd6d371066620efbcb10e32d6720272ff55",
+    "archive_3670_/3897/check.py": "9bac72da04274b6ef8c2140508be8e21187063cf57b2c0974c16a16430d082ce",
+    "archive_3670_/3897/independent_check.py": "225596a94c467d2d81b7ec9a2bb36a42b55ea57044425eaa5d040cb882df39cc",
+    "archive_3670_/3897/independent_inputs.json": "a623be714d280560bc835ba4b8e08b42bb0d41117fe34699252e4e2833744b18",
+    "archive_3670_/3897/independent_results.json": "e57b99196f4184c08e32c60cd747c24f6c8bfa6dd55274727d64337736d18fa2",
+    "archive_3670_/3897/independent_review.md": "c38f337ced82d28c7cd9c1cc34668cb188ea58ac3b447f95cfb0760aebfd6398",
+    "archive_3670_/3897/inputs.json": "722df369ba92662acbe03c4f87217445d9400044419fa7b2230fd04e5db5d291",
+    "archive_3670_/3897/proof.md": "70818e154c418db86a2598a429cdd370e04a69f6972260c4ff6100f4b075a45d",
+    "archive_3670_/3897/protocol.md": "a9836eafb5061bd0818a0c99abbc93cfc7810db1881926b769d1f750b80e519f",
+    "archive_3670_/3897/results.json": "79deeb4023ddce7cc6a9e61442a9a284fc81344f4a43c2d703a5b1dcded42049",
+    "archive_3670_/3897/timing.md": "a18758d8d6bb845ea5caf99ad701715d2efb45a255e4376bc668477818d20d8e",
+    "archive_3670_/3897/timing_check.py": "e7a3b831d6d36521957504d10a569b0f02ef623a124fbf9ce3392b05655eebff",
+    "archive_3670_/3897/timing_inputs.json": "188b493a88eb172f57592d92a1a5808a808f216c5c8d7e61ad821869f347483f",
+    "archive_3670_/3897/timing_results.json": "442751fe1458942a4b636aafdbf3e5ee30f7bb7fe1a25bc33721dee1eddd67f7",
+    "archive_3670_/research_note_3896.md": "f0ef77e3cc1e7e02267eb76b652a678c47f94b617fca817e3e10a2c7bd0f17cf",
+    "archive_3670_/research_note_3897.md": "c5085ee16c0993785b2979761c7692dc423408649ed12522603cd079ca320d8e"
+  }
+}

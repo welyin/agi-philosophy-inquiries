@@ -1,0 +1,60 @@
+{
+  "references": {
+    "eccs": "https://doi.org/10.1088/0026-1394/44/6/010",
+    "hall": "https://doi.org/10.1088/0026-1394/45/3/010",
+    "mechanical": "https://arxiv.org/abs/1708.02473",
+    "silicon": "https://doi.org/10.1088/1681-7575/aa77d1",
+    "molar_h": "https://pml.nist.gov/cuu/pdf/CODATA_JPCRD2016.pdf#page=62",
+    "atomic": "https://arxiv.org/abs/1812.04130",
+    "si": "https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1"
+  },
+  "eccs": {
+    "run_I_program_count": 114294785,
+    "voltage_approx_V90": 10,
+    "aggregate_offset_ppm": -0.1,
+    "aggregate_u_ppm": 0.92,
+    "old_ohm_normalizer": 25812.807449,
+    "loading_subtracted_pF": 0.0000015,
+    "pump_hz_effective": 0.01,
+    "bridge_Hz": 1000,
+    "bridge_rms_V": 15,
+    "frequency_u_ppm": 0.2,
+    "typical_shuttle_error": 1e-8
+  },
+  "calibrators": {
+    "KJ90_GHz_per_V90": 483597.9,
+    "RK_ohm": [
+      25812.80818,
+      0.00047
+    ],
+    "h_balance_1e34_Js": [
+      6.626069934,
+      8.9e-8
+    ],
+    "NA_sphere_1e23_per_mol": [
+      6.02214084,
+      1.5e-7
+    ],
+    "molar_h_1e10_Js_per_mol": [
+      3.990312711,
+      1.8e-9
+    ],
+    "alpha_inverse": [
+      137.035999046,
+      2.7e-8
+    ],
+    "c_m_per_s": 299792458
+  },
+  "counterexample": {
+    "example_ramp_s": 100,
+    "example_plateau_s": 10,
+    "relative_slow_capacitance_ppm": 0.1,
+    "relaxation_Hz": 1,
+    "trial_lambda": 1.000001
+  },
+  "remarks": [
+    "Voltage rounded as reported in text, never used at ppm precision.",
+    "All uncertainties are one standard uncertainty. Laboratory/ECCS reference chains can have covariance.",
+    "The 2007 normalizer is a fixed published convention to reconstruct their measurement; a new estimate of h/e² must only enter once."
+  ]
+}

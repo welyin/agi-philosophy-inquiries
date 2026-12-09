@@ -1,0 +1,122 @@
+{
+  "sample": {
+    "center_or_tip_box": 5.0,
+    "a": 0.35,
+    "c": 1.0,
+    "T": 0.45,
+    "units": "hbar=m=k_B=1"
+  },
+  "wall_models": {
+    "walls_locate_centers": {
+      "available_length": 4.65,
+      "singlet_levels": {
+        "(1, 1)": {
+          "energy": 0.69209372583,
+          "wall_flux": 0.26163340257,
+          "collision_density": 0.16759212972
+        },
+        "(1, 2)": {
+          "energy": 1.4761660492,
+          "wall_flux": 0.57986152191,
+          "collision_density": 0.25597602154
+        },
+        "(2, 2)": {
+          "energy": 2.0855016952,
+          "wall_flux": 0.85120459825,
+          "collision_density": 0.21290200863
+        }
+      },
+      "triplet_ground": {
+        "energy": 1.1411266506,
+        "pressure": 0.49080716155,
+        "contact": 0.0
+      },
+      "finite_T": {
+        "one_up_one_down": {
+          "pressure": 0.38985350038,
+          "contact_dF_dc": 0.13833065558,
+          "mean_energy": 0.97557471616
+        },
+        "polarized": {
+          "pressure": 0.54174874087,
+          "contact_dF_dc": 0.0,
+          "mean_energy": 1.2595658225
+        }
+      }
+    },
+    "hard_caps_locate_rod_tips": {
+      "available_length": 4.3,
+      "singlet_levels": {
+        "(1, 1)": {
+          "energy": 0.7942423601,
+          "wall_flux": 0.32523980187,
+          "collision_density": 0.18995357216
+        },
+        "(1, 2)": {
+          "energy": 1.7032858966,
+          "wall_flux": 0.72534713341,
+          "collision_density": 0.2875791195
+        },
+        "(2, 2)": {
+          "energy": 2.4198287634,
+          "wall_flux": 1.07052058,
+          "collision_density": 0.23641903265
+        }
+      },
+      "triplet_ground": {
+        "energy": 1.3344516497,
+        "pressure": 0.6206751859,
+        "contact": 0.0
+      },
+      "finite_T": {
+        "one_up_one_down": {
+          "pressure": 0.45204423775,
+          "contact_dF_dc": 0.15948679762,
+          "mean_energy": 1.05163851
+        },
+        "polarized": {
+          "pressure": 0.66036467405,
+          "contact_dF_dc": 0.0,
+          "mean_energy": 1.4197840492
+        }
+      }
+    },
+    "point_control": {
+      "available_length": 5.0,
+      "singlet_levels": {
+        "(1, 1)": {
+          "energy": 0.60925190752,
+          "wall_flux": 0.21394481823,
+          "collision_density": 0.14877972391
+        },
+        "(1, 2)": {
+          "energy": 1.2930876756,
+          "wall_flux": 0.47139546786,
+          "collision_density": 0.22919801184
+        },
+        "(2, 2)": {
+          "energy": 1.8174294205,
+          "wall_flux": 0.68840004903,
+          "collision_density": 0.19285859591
+        }
+      },
+      "triplet_ground": {
+        "energy": 0.98696044011,
+        "pressure": 0.39478417604,
+        "contact": 0.0
+      },
+      "finite_T": {
+        "one_up_one_down": {
+          "pressure": 0.3416556689,
+          "contact_dF_dc": 0.12170237727,
+          "mean_energy": 0.91499036088
+        },
+        "polarized": {
+          "pressure": 0.45570632363,
+          "contact_dF_dc": 0.0,
+          "mean_energy": 1.1392658091
+        }
+      }
+    }
+  }
+}

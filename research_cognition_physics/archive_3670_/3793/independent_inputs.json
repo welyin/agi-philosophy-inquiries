@@ -1,0 +1,35 @@
+{
+  "base": "../3790/inputs.json",
+  "flux_builder": "../3787/check.py",
+  "original": "../3782/inputs.json",
+  "pin": "../3786/inputs.json",
+  "static_geometry": "../3789/independent_inputs.json",
+  "calibration_MHz": [
+    250,
+    350,
+    450
+  ],
+  "holdouts_MHz": [
+    400,
+    500
+  ],
+  "times_ns": [
+    0.5,
+    1,
+    2
+  ],
+  "temperature_K": [
+    0.001,
+    0.55
+  ],
+  "phase_slopes": [
+    0,
+    1
+  ],
+  "family_alpha": 0.01,
+  "binomial_mean_stat_goal": 0.001,
+  "each_probability_bias": 0.0005,
+  "tunnel_MHz_tolerance": 0.05,
+  "holdout_probability_halfwidth": 0.005,
+  "training_and_testing_use_distinct_preparations": true
+}

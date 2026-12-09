@@ -1,0 +1,57 @@
+{
+  "experiment": "Dai et al., four 87Rb atoms, https://doi.org/10.1038/nphys4243",
+  "numerical_source": "https://arxiv.org/pdf/1602.05709 ; Fig. 2 and supporting information S6–S15",
+  "settings": [
+    {
+      "name": "fast",
+      "short_depths_Er": [
+        16.7,
+        17.2
+      ],
+      "tunneling_over_U": [
+        0.12,
+        0.11
+      ],
+      "frequency_Hz": 21.6,
+      "frequency_fit_width_Hz": 0.4
+    },
+    {
+      "name": "slow",
+      "short_depths_Er": [
+        19.2,
+        18.2
+      ],
+      "tunneling_over_U": [
+        0.064,
+        0.075
+      ],
+      "frequency_Hz": 2.9,
+      "frequency_fit_width_Hz": 0.1
+    }
+  ],
+  "short_depth_reported_width_Er": 0.1,
+  "scalar_long_depth_Er": 10,
+  "gradient_xy_Hz": [
+    115,
+    145
+  ],
+  "gradient_width_Hz": 1,
+  "lambda_m": 7.67e-7,
+  "rb87_mass_kg": 1.4431606e-25,
+  "z_trap_Hz": 6550,
+  "spin_independent_scattering_length_in_bohr": 100,
+  "bohr_radius_m": 5.29177210544e-11,
+  "planck_J_s": 6.62607015e-34,
+  "symmetric_scalar_1D_reconstruction": "V=Vs cos²(u)+Vl sin²(u/2). Symmetric doublet at the two extrema of quasimomentum; average half splitting. Assumes isolated lowest two bands; real spin dependence reduced to independently calibrated site gradients.",
+  "fixed_uniform_hopping_enhancements": [
+    1,
+    1.03,
+    1.04
+  ],
+  "fluxes_in_units_pi": [
+    0,
+    0.5,
+    1
+  ],
+  "phase_step_rad": 0.002
+}

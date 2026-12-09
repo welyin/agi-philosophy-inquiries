@@ -1,0 +1,63 @@
+{
+  "round": 3794,
+  "date": "2026-12-08",
+  "status": "ACCEPTED_CONDITIONAL_SCOPE",
+  "new_axioms": 0,
+  "scope": "木卫一引力耗散和红外发射的同物料检验、三卫星轨道源账、频率留出与热库存、覆盖和模型依赖。",
+  "python_checks": [
+    {
+      "interpreter": "D:/workspace/agi-soca/.venv/Scripts/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "orbit_check.py --check",
+        "flyby_check.py --check",
+        "ppr_check.py --check",
+        "ppr_check.py --check --source-dir <NASA PDS Galileo I31 GLOBAL01 calibrated radiation, geometry and labels>"
+      ]
+    },
+    {
+      "interpreter": "C:/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "orbit_check.py --check",
+        "flyby_check.py --check",
+        "ppr_check.py --check",
+        "ppr_check.py --check --source-dir <NASA PDS Galileo I31 GLOBAL01 calibrated radiation, geometry and labels>"
+      ]
+    }
+  ],
+  "sha256": {
+    "archive_3042_3092/research_note_3056.md": "aee89975ec62c798c83984c9ed319033ec4f73731a5f622d835c187a0d9c6440",
+    "archive_3093_3142/research_note_3103.md": "b37b1e2bb0c69ee0c1bfae6fd3f5d84ef16b86c6ea7ae88afbac1b85fa157360",
+    "archive_3281_3328/3290/proof.md": "cea9e6668217bb5ae4c7b34ea43ad079878bc5758e45839d53af535df7d29654",
+    "archive_3281_3328/3293/proof.md": "2223e104a67014b24fd2cd89b8401f1cbc83e53b875ebbb61b520b56a371e0e0",
+    "archive_3281_3328/research_note_3290.md": "66e87a2171b21a05fcf4a09d635f89e230282f5af958bd5484beaed2113e4f0d",
+    "archive_3281_3328/research_note_3293.md": "e1589c15a81e828256d7ab6856e32d6eb1ac6ab2798d26a4f9d84b7a758a7477",
+    "archive_3670_/3794/check.py": "ebb469ccb69caa6ff3497b7c6cd8bf7045e57b5c2fe03511ee32851c3da452f3",
+    "archive_3670_/3794/flyby_check.py": "6783eb95da6d2fa5c225fbbcefd20c0a134b4ad762e02ff41967a6d019b1ba45",
+    "archive_3670_/3794/flyby_inputs.json": "7ffed1f241b5921a7f8607c69b5088bb58d0cfa638a905c035dddf2e3fe23890",
+    "archive_3670_/3794/flyby_results.json": "7ed55cc94847ca908af2795ded4321ae20c26e42074a0b8cdf8dd89091b71609",
+    "archive_3670_/3794/independent_check.py": "eb3d987b81a521383119b2d98011793e840cd95c728a7826cc4863902a9a64d3",
+    "archive_3670_/3794/independent_inputs.json": "c9cd64ade07d97a40e47974703d8dd7e6f06f45e49ac010fe97a4fcb7fe7caf2",
+    "archive_3670_/3794/independent_protocol.md": "f144ea251b87914aff0059f940fdc45115350afabadc72c4d6351e0fda79da7a",
+    "archive_3670_/3794/independent_results.json": "98fd0962d4b53ea24405c7d6e41b3f14b7a32856e499ba43db158cc52e9d5c50",
+    "archive_3670_/3794/independent_review.md": "4466e3352a5302bd09c82b7a223b051897109e18014dcdb7ac54f550c6af35b1",
+    "archive_3670_/3794/inputs.json": "208634baa3b383910750e069cd0df72c28fbfc4875c4531f919e2b051a0a3a3e",
+    "archive_3670_/3794/orbit_check.py": "55e23c23151a826880e14ca296274560f6d828e6bc658974d2cb370c38336569",
+    "archive_3670_/3794/orbit_inputs.json": "74100b25b9a84b9d2f873a9b817586f13ffbadd5602ceab5d0485e356a8cbb49",
+    "archive_3670_/3794/orbit_protocol.md": "88df49ca880774606bbd6794e0e15b0efda60fdada0f78a8b525f671e222bf66",
+    "archive_3670_/3794/orbit_results.json": "9cae5655471b176d9a0a0804cf67a019d20d5a7f1fa76d7216ea7e8dc5324a77",
+    "archive_3670_/3794/orbit_review.md": "74c77039c124c3944e3cfbc359236e4d0d2f273792db20ac60c09ddc940ce4e7",
+    "archive_3670_/3794/ppr_check.py": "561720ab091231de487924d7ba704e51f414a13fc847f35a60d04d8644ed8fe7",
+    "archive_3670_/3794/ppr_features.json": "7af41c025d3255a6206ec8686bd0ebd998c21f84577f09aa1f49beab881844ad",
+    "archive_3670_/3794/ppr_inputs.json": "c53dffc8b3a37caf464715efe2a216606def260f2a80ca0df0322973acaa9bda",
+    "archive_3670_/3794/ppr_protocol.md": "753e1522c5422c3173a56febcb15749c969c669812bcbc051335cfdf760dc05d",
+    "archive_3670_/3794/ppr_results.json": "4258ee9dee0e73de00023034457cde71215fb926e03562fb9993ca47012ecbf3",
+    "archive_3670_/3794/proof.md": "c3648145a04d6e5d4611d1a6f22f4e42b47afae156e79040aebbc2334564c821",
+    "archive_3670_/3794/protocol.md": "2a667f32d538afc70f78b45a380d49046cbb0beb08099dc592d48155bdb55391",
+    "archive_3670_/3794/results.json": "e999ad607fb242718246320a1453e1851ef376f566470805349f8b41e4994145",
+    "archive_3670_/research_note_3794.md": "f5fc00aa6a4453b0229adcfbb9ea27115b62c54e65132eba63ac2fcb0cbd4cf2"
+  }
+}

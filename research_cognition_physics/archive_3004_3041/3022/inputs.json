@@ -1,0 +1,18 @@
+{
+  "scope": "Synthetic finite-work forecast from a specified massless 1+1D Schwinger current algebra. No experimental force or frequency measurements supplied.",
+  "units": "hbar=c=1, Maxwell energy E^2/2; length, clock and force units calibrated jointly",
+  "ring": {"length": 12.0, "length_halfwidth": 0.012, "L_over_uniform_charge_width": 120, "L_over_work_window": 60},
+  "probe_stations": {"train_R_over_L": [0.16666666666666666, 0.3333333333333333], "holdout_R_over_L": 0.25},
+  "calibration_force": {"two_values": [0.213046, 0.028314], "absolute_halfwidth_each": 0.0004, "holdout_instrument_halfwidth": 0.0004},
+  "synthetic_generator_for_code_verification_only": {"fermion_charge_squared_over_pi": 1.0, "probe_charge_in_fermion_units": 1, "flavors": 1, "kinetic_Z": 1.0},
+  "mode_readout": {"mode_n": 1, "drive_h": 0.2, "drive_h_halfwidth": 0.001, "pulse_duration": 1.0, "pulse_duration_halfwidth": 0.002, "elapsed_after_pulse": [1.0, 3.0], "elapsed_halfwidth": 0.003, "acquisition_width": 0.1, "additive_output_error": 0.003},
+  "conditional_quadrature_sampling": {"independent_vacuum_preparations_per_window": 26000000, "independent_added_variance_max": 0.05, "calibrated_bias_max": 0.001, "two_window_failure_target": 0.01},
+  "contact_force_contrast": 0.01,
+  "periodic_fourier_modes": 4000,
+  "sources": {
+    "mass_generation": "https://doi.org/10.1103/PhysRev.128.2425",
+    "finite_circle_and_zero_mode": "https://www.sciencedirect.com/science/article/pii/000349168590199X",
+    "static_external_sources": "https://doi.org/10.1016/0003-4916(75)90212-2",
+    "gauged_current_interaction_and_bosonization": "https://arxiv.org/abs/1808.00444"
+  }
+}

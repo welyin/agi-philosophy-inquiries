@@ -1,0 +1,68 @@
+{
+  "source": "../3226/check.py",
+  "calibration_port": "calibration",
+  "holdout_port": "holdout",
+  "microscopic_edges": [
+    [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ]
+    ]
+  ],
+  "edge_wait": 0.015,
+  "detector_gate_width": 0.002,
+  "gauss_nodes": 6,
+  "probe_phase_time_fraction_of_half_period": 0.5,
+  "holdout_times": [
+    1.5,
+    3.5
+  ],
+  "absolute_error_per_signed_energy_difference": 0.00001,
+  "energy_order": [
+    "hopping",
+    "auxiliary",
+    "charge",
+    "fixture_binding",
+    "probe",
+    "contact"
+  ],
+  "reference": "detached probe frequency / unit excitation normalizes weight of probe; reference and source offsets cancel in changes",
+  "regime": "clamped intact_two_dimers with two indistinguishable spectator words; times in hbar/Jzz, energies Jzz. All finite readouts here are forecasts."
+}

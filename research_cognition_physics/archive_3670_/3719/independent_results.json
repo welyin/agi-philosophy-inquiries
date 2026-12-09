@@ -1,0 +1,101 @@
+{
+  "zero_modulation_hold": {
+    "source_rows_ms_um_um": [
+      [
+        66,
+        -7.30701338148446,
+        0.177486892365801
+      ],
+      [
+        99,
+        -5.83762493006381,
+        0.183744436962777
+      ],
+      [
+        132,
+        -6.73101596435046,
+        0.113758510507613
+      ],
+      [
+        165,
+        -7.11222601221311,
+        0.127191814107169
+      ]
+    ],
+    "all_triples": [
+      {
+        "t_ms": [
+          66,
+          99,
+          132
+        ],
+        "offset_um": 1.18138974285365,
+        "box_cost_um": 0.329367138399484,
+        "minimum_width_multiplier": 3.5868476393682047,
+        "two_widths_curvature_lower_bound_mm_per_s2": 0.9598814803575426
+      },
+      {
+        "t_ms": [
+          66,
+          99,
+          165
+        ],
+        "offset_um": 1.4044593283302005,
+        "box_cost_um": 0.3444663032423674,
+        "minimum_width_multiplier": 4.0772038225812155,
+        "two_widths_curvature_lower_bound_mm_per_s2": 0.6570493313548813
+      },
+      {
+        "t_ms": [
+          66,
+          132,
+          165
+        ],
+        "offset_um": 0.4461391709531002,
+        "box_cost_um": 0.25771535070099266,
+        "minimum_width_multiplier": 1.7311315361680617,
+        "two_widths_curvature_lower_bound_mm_per_s2": 0.0
+      },
+      {
+        "t_ms": [
+          99,
+          132,
+          165
+        ],
+        "offset_um": -0.2560904932119996,
+        "box_cost_um": 0.269226636042586,
+        "minimum_width_multiplier": 0.9512078632943713,
+        "two_widths_curvature_lower_bound_mm_per_s2": 0.0
+      }
+    ],
+    "minimum_width_multiplier_all": 4.0772038225812155,
+    "minimum_width_multiplier_omitting_ramp_endpoint": 0.9512078632943713,
+    "largest_curvature_lower_bound_at_two_widths_mm_per_s2": 0.9598814803575426
+  },
+  "nominal_density_from_same_experiment": {
+    "density_cm_minus3": 28000000000000.0,
+    "g_ac_times_n_over_h_Hz_for_a0_15": 21.24049756360038,
+    "a_ac_threshold_in_Bohr_radii_by_epsilon_over_h_Hz": {
+      "21.5": 15.183260139473614,
+      "22.0": 15.536359212484628,
+      "23.0": 16.242557358506655,
+      "24.0": 16.948755504528684
+    },
+    "conditional_crossing_ms_in_15_to_45_ramp_for_these_four_epsilons": [
+      0.40317230684195027,
+      1.1799902674661822,
+      2.7336261887146414,
+      4.287262109963105
+    ]
+  },
+  "sampled_density_counterexample": {
+    "period_ms": 33,
+    "fractional_modulation": 0.01,
+    "density_rate_over_nominal_per_s_at_frames": 1.9039955476301778,
+    "equivalent_a0_per_s_at_a_ac_15_30_45": [
+      28.559933214452666,
+      57.11986642890533,
+      85.679799643358
+    ]
+  }
+}

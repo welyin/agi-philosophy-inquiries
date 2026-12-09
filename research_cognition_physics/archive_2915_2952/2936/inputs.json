@@ -1,0 +1,39 @@
+{
+  "publication": "A. Valdes-Curiel, D. Trypogeorgos, E. E. Marshall and I. B. Spielman, New Journal of Physics 19, 033025 (2017)",
+  "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5935008/",
+  "doi": "https://doi.org/10.1088/1367-2630/aa6279",
+  "units": {
+    "planck_J_s": 6.62607015e-34,
+    "mass_unit_kg": 1.66053906892e-27,
+    "rubidium87_mass_u": 86.9091805310,
+    "mass_url": "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ascii=ascii&ele=Rb",
+    "mass_unit_url": "https://physics.nist.gov/cgi-bin/cuu/Value?u"
+  },
+  "source_inputs": {
+    "wavelength_nm": 790.032,
+    "inter_beam_degrees": 90,
+    "zero_spin_lowering_Hz": 28450.0,
+    "static_spectroscopy_omega0_E_L": 9.9,
+    "static_modulation_E_L": 0,
+    "ramp_detuning_approx_E_L": 0.5,
+    "final_resonant_detuning_E_L": 0,
+    "form": "Spin-1 F_x has adjacent matrix elements 1/sqrt(2). Ground-band energy is computed from the literal 0, +/-2 k_L physical recoils. The power for the separate mechanical run is identified with the static spectroscopy only in the nominal matched-setting test.",
+    "numeric_power_uncertainty_for_mechanical_run": null,
+    "trap_principal_Hz_mechanical": [35.6, 32.2],
+    "trap_sds_Hz_mechanical": [0.4, 0.3],
+    "trap_axes_degrees_to_recoil": 45
+  },
+  "holdout": {
+    "measurement": "Effective mass section and Fig.4. Inverse effective-mass ratios extracted from centre-of-mass dipole oscillations of the lowest band; bare Raman-off oscillations are measured separately.",
+    "regime": ["static Raman", "purely modulated Raman", "static and modulated Raman"],
+    "m_over_mstar": [1.04, 0.71, 0.62],
+    "quoted_errors": [0.08, 0.07, 0.04],
+    "raw_dressed_frequencies_Hz": null
+  },
+  "checks": {
+    "static_spectral_settings_fig5_and_fig6": [9.9, 9.9],
+    "mixed_fig5_fig6_omega0_E_L": [1.5, 4.9],
+    "illustrative_fixed_momenta_k_L": [-1, 0, 1],
+    "illustrative_inverse_temperatures_per_E_L": [0.4, 1.2]
+  }
+}

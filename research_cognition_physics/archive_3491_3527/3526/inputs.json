@@ -1,0 +1,31 @@
+{
+  "species": "12C16O, electronic X 1Sigma+, v=0 rotational absorption",
+  "units": "IR term energies divided by hc in cm^-1; rotation data in MHz; 1 cm^-1=29979.2458 MHz",
+  "infrared": {
+    "citation": "Plyler, Blaine & Tidwell, J. Res. Natl. Bur. Stand. 55, 183 (1955), Eq. (1) and Table 3",
+    "url": "https://nvlpubs.nist.gov/nistpubs/jres/55/jresv55n4p183_A1b.pdf",
+    "B0": [1.922523, 0.000037], "B1":[1.904994,0.000036],
+    "omega_e":[2169.830,0.004],"omega_ex_e":[13.297,0.017],
+    "equilibrium_B_from_low_v":"B_e=(3 B0-B1)/2, dropping quadratic and higher vibration dependence; no measured distortion supplied",
+    "additional_independent_vibrational_data":"Authors also used two overtone differences from Goldberg & Müller solar IR spectra in their vibrational constants."
+  },
+  "microwave_and_far_ir": {
+    "citation":"Varberg & Evenson, ApJ 385, 763 (1992), Table 2, observed = calculated + observed minus calculated (MHz)",
+    "url":"https://tf.nist.gov/general/pdf/938.pdf",
+    "columns":["upper_J","calculated_MHz","obs_minus_calc_MHz","experimental_one_sigma_MHz","source"],
+    "rows":[
+      [2,230538.001,-0.001,0.001,"Belov et al., cited in Table 2 footnote d"],
+      [4,461040.770,-0.001,0.002,"Belov et al., cited in Table 2 footnote d"],
+      [6,691473.078,0.012,0.012,"Varberg and Evenson"],
+      [10,1151985.447,0.007,0.011,"Varberg and Evenson"],
+      [12,1381995.106,0.004,0.013,"Varberg and Evenson"],
+      [20,2299569.865,-0.018,0.010,"Varberg and Evenson"],
+      [30,3438364.603,0.015,0.010,"Varberg and Evenson"]
+    ],
+    "distortion_contrasts":[[2,4],[6,12],[20,30]],
+    "sextic_contrast":[10,20,30],
+    "printed_calculated_plus_residual_rounding_bound_MHz":0.001
+  },
+  "radial_model":{"potential":"Morse and infrared-alpha-constrained polynomial in 1-exp[-a(r/re-1)]", "dimensionless_radius_interval":[0.55,1.75],"larger_radius_interval":[0.45,2.0],"sine_grids":[72,108,144],
+    "dimensionless_meaning":"radius divided by equilibrium radius; Dirichlet interval boundaries"}
+}

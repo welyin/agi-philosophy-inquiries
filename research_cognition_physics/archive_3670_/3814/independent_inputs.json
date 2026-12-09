@@ -1,0 +1,31 @@
+{
+  "previous": "../3811/inputs.json",
+  "order": [
+    "bank_B",
+    "left_L",
+    "right_R",
+    "degenerate_flag"
+  ],
+  "active_pair": [
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1
+    ]
+  ],
+  "budget_groups": [
+    1,
+    2,
+    20
+  ],
+  "checked_event": "positive change of physical R by one in BOTH groups, for each initial run (read old and new R)",
+  "alternative": "apply old-F-controlled left/right swap, then apply the two-state involution",
+  "work": "no other controller or work reservoir changes state in restoration theorem"
+}

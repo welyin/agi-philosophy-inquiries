@@ -1,0 +1,64 @@
+{
+  "fused_silica_2018": {
+    "density_kg_m3": 2200,
+    "young_Pa": 72000000000,
+    "poisson": 0.17,
+    "thickness_m": 0.012,
+    "radius_m": 0.0254,
+    "laser_radius_m": 0.00205,
+    "wavelength_m": 0.000001064,
+    "pulse_energy_J": 0.16,
+    "energy_reported_half_width_J": 0.003,
+    "duration_s": 1.7e-7,
+    "R": 0.9993,
+    "tip_radius_m": 0.0005,
+    "record_length_s": 0.000009,
+    "front_positions": 15,
+    "back_positions": 11,
+    "repetitions": 200,
+    "floor_fm": 40,
+    "reference": "https://doi.org/10.1038/s41467-018-05706-3",
+    "correction": "https://doi.org/10.1038/s41467-019-11969-1"
+  },
+  "fused_silica_2015": {
+    "thickness_m": 0.00635,
+    "reported_P_S_3P_2PS_us": [
+      1.07,
+      1.7,
+      3.21,
+      3.84
+    ],
+    "initial_heat_al_pm": 5,
+    "residual_heat_tube_fm": 40,
+    "longitudinal_peak_pm": 1.4,
+    "PZT_average_count": 200,
+    "ray_model_annotation_only": [
+      "P",
+      "S",
+      "3P"
+    ],
+    "detected_with_reported_ray_time": [
+      "2PS"
+    ],
+    "reference": "https://doi.org/10.1364/OE.23.007978",
+    "locator": "section 3.2, Figure 4, source 60 mJ; section 3.3 uses a different undiverged source and is not amplitude data for this run"
+  },
+  "force_meter_2024": {
+    "HALO_W": 1973.8,
+    "HALO_expanded_W": 3.9,
+    "thermal_W": 1958.8,
+    "thermal_expanded_W": 21.2,
+    "wavelength_m": 0.00000107,
+    "reference": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=956950",
+    "locator": "section 3.3, expanded intervals k=2, thermal transfer referenced to electrical substitution, three two-kilowatt runs"
+  },
+  "prospective_central_map": {
+    "gate_s": 0.0000024,
+    "max_front_heat_depth_m": 0.00002,
+    "readout_integrated_error_m3": 1e-17,
+    "material_impedance_fraction": 0.01,
+    "common_pulse_force_law_extension": "transfer a scalar gain across 1070/1064 nm, continuous/pulsed operation; must be checked independently",
+    "all_other_integrated_nuisance_m3": 1e-17,
+    "interpretation": "design allowances; not uncertainties of the published mirror scans"
+  }
+}

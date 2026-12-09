@@ -1,0 +1,14 @@
+{
+  "sample": "Sr2RuO4, zero magnetic field, tensile stress positive, superconductor minus normal",
+  "stress_sources": {
+    "a": {"stress_direction": "[110]", "slope_mK_GPa": 64, "width_mK_GPa": 7, "three_sample_slopes": [68.3, 65.8, 58.5], "fit_window_GPa": [-0.2, 0.2], "reference": "https://doi.org/10.1103/PhysRevB.110.064514"},
+    "c": {"stress_direction": "[001]", "slope_mK_GPa": 76, "width_mK_GPa": 5, "calibrating_sample": 4, "reference": "https://doi.org/10.1038/s41467-022-32177-4"}
+  },
+  "calorimetry": {"reference": "https://doi.org/10.7566/jpsj.95.014704", "manuscript_with_supplement": "https://arxiv.org/pdf/2511.06938", "sample": "#3-B", "jump_C_over_T_mJ_mol_K2_approx": 30, "molar_volume_cm3": 57.5, "sample_mass_mg": 50, "inclusion_mass_mg_assumed": 5.5, "normal_gamma_mJ_mol_K2_approx": {"214": 40, "327": 220}, "molar_mass_ratio_214_to_327_approx": 0.590, "Tc_midpoint_K": 1.483, "Tc_onset_K": 1.525, "Tc_length_kink_K": 1.515, "width_K_approx": 0.09},
+  "dilatometry_holdout": {
+    "a": {"measurement_axis": "[100]", "jump_1e8_per_K": -5.0, "width_1e8_per_K": 0.7, "length_mm_approx": 2.7},
+    "c": {"measurement_axis": "[001]", "jump_1e8_per_K": -7.5, "width_1e8_per_K": 0.5, "length_mm_approx": 1.1}
+  },
+  "finite_load_holdout_c": {"stress_GPa": -3.0, "delta_Tc_K_approx": -0.13},
+  "proposed_compensating_c_stress_MPa": 10
+}

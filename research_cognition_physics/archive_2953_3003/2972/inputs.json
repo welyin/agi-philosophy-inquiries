@@ -1,0 +1,38 @@
+{
+  "source_reference": "../2970/independent_results.json",
+  "source_case": "warm",
+  "force_reference": "../2971/results.json",
+  "force_setup": "../2971/inputs.json",
+  "number_of_AP_modes": 131072,
+  "coordinate": "k=(j+1/2)2pi/N, positive group velocity from left, negative from right; sites support frozen same-shot charge flags; no intermediate occupancy measurement before rotation",
+  "beam_splitter_bond_J": 0.1,
+  "positive_and_negative_gate_angles_over_pi": [
+    0.25,
+    0.75
+  ],
+  "two_unread_signs": "independent unbiased coins for the two incident reservoirs, one common sign per reservoir per run",
+  "pair_distances": [
+    2,
+    4,
+    12,
+    32
+  ],
+  "block_sizes": [
+    3,
+    4,
+    6
+  ],
+  "balanced_source_symbol_sup_error_per_sign": 0.00001,
+  "common_sign_prior_total_variation": 0.00001,
+  "beam_angle_error": 0.0001,
+  "four_site_provenance": "two independent synchronized meters or the same meter reset and reused on four stored number flags. Require independent pointer errors conditional on the flags with uniform conditional RMS, or certify directly RMS[(X-Xprime)(Y-Yprime)/2] <= 2 Bx By; separately certify the residual conditional covariance. Marginal RMS alone cannot bound the product.",
+  "covariance_pairs_each_source": 2000000000,
+  "covariance_test_failure_each": 0.0025,
+  "isolated_rms_per_x_meter": 2.2,
+  "isolated_rms_per_z_meter": 3.2,
+  "second_meter_absolute_gain_error": 0.001,
+  "residual_conditional_instrument_covariance": 0.0002,
+  "extra_two_site_gate_and_storage_force_bias": 0.0001,
+  "max_readout_range_gain_error_first": 0.001,
+  "scope": "mechanical force versus arrival phase is measured after a physical coherent local mixer, separately from the live undisturbed chain. Finite AP ring defines the numerical input; the infinite-distance statement uses the matched conditional parent symbols."
+}

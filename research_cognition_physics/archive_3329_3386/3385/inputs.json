@@ -1,0 +1,65 @@
+{
+  "ogi": {
+    "paper": "https://doi.org/10.1063/1.1497702",
+    "fulltext": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=851242",
+    "temperature_C": 30.0,
+    "temperature_control_C": 0.02,
+    "density_kg_m3": 4636,
+    "cut_tolerance_deg": 1,
+    "used_identified_modes": 56,
+    "frequency_range_MHz": [0.3, 1.2],
+    "C_order_GPa": ["11","12","13","14","33","44"],
+    "C_values": [199.5,55.27,67.67,8.7,235.2,59.48],
+    "C_published_widths": [0.2,0.13,0.26,0.2,0.4,0.04],
+    "e_order_C_m2": ["15","22","31","33"],
+    "e_values": [3.65,2.39,0.31,1.72],
+    "e_published_widths": [0.03,0.03,0.04,0.18],
+    "permittivity_S_fixed_pF_m": [398.9,232.0],
+    "note": "Table III. The two dielectric constants are fixed inputs, not recovered by the joint resonance inversion."
+  },
+  "kushibiki": {
+    "paper": "https://doi.org/10.1109/58.796136",
+    "fulltext": "https://fileserver-az.core.ac.uk/download/pdf/235797999.pdf",
+    "measurement_temperature_C": 23.0,
+    "capacitance_frequency_kHz": 10,
+    "dielectric_axes_x_z_relative": [[83.3,0.8],[28.5,0.3]],
+    "density_kg_m3": [4642.8,0.2],
+    "table_II_velocities_m_s": {
+      "X_L": [6544.53,0.30], "Y_QL": [6806.55,0.26], "Z_L": [7328.20,0.32],
+      "Y_Xpolarized": [3940.49,0.21], "Z_T": [3590.41,0.23],
+      "X_fast_T": [4750.67,0.59]
+    },
+    "note": "Tables II and IV are measurements. The clamped dielectric constants in Table V are derived using their Eq. 11 and are excluded from validation."
+  },
+  "capacitance_bridge": {
+    "paper": "https://doi.org/10.3390/app11083313",
+    "fulltext": "https://mdpi-res.com/d_attachment/applsci/applsci-11-03313/article_deploy/applsci-11-03313.pdf",
+    "temperature": "room temperature",
+    "frequency_kHz": 1,
+    "axes": ["X","Z"],
+    "corrected_material_capacitance_pF": [113.20,48.55],
+    "corrected_empty_cell_pF": [1.35,1.63],
+    "reported_relative_permittivity": [83.73,29.75],
+    "nominal_plate_area_cm2": [1.6445,1.0],
+    "nominal_plate_thickness_mm": [1.0,0.5],
+    "note": "Tables 3/4 and methods. Rounded recorded capacitances are separate from the ratio reported by authors. ±0.3% is a meter specification, not an overall sample error."
+  },
+  "abarkan": {
+    "paper": "https://arxiv.org/pdf/0808.2802",
+    "note": "Table 1. The same composition probed on the low- and high-frequency sides of its acoustic resonances, at room temperature. Rows are [transverse free, transverse clamped, axial free, axial clamped], each with printed width. Hf fraction in mol percent as labeled by authors.",
+    "reported_relative": {
+      "undoped": [[95,6],[60,3],[35,2],[30,2]],
+      "4molpct_Hf": [[87,5],[75,4],[34,2],[32,2]]
+    }
+  },
+  "strain_comparisons": {
+    "order": ["15","22","31","33"],
+    "chen": {"paper":"https://doi.org/10.1016/j.jmat.2018.10.001","d_pC_N":[67.7,18.9,-1.0,7.9],"note":"Independent cut-resonator electroelastic estimates, Table 2. Polarity axes set with quasi-static meter."},
+    "yamada": {"paper":"https://doi.org/10.1143/JJAP.6.151","d_at_20C_in_1e_minus8_statC_dyn":[222,62.3,-2.59,48.7],"fractional_temperature_per_C":[0.00028,0.00024,0.0011,0.00029],"note":"Original bar-length resonance/antiresonance fits. 1 statC = 3.33564095198e-10 C, 1 dyn = 1e-5 N."}
+  },
+  "additional_method_check": {
+    "paper": "https://doi.org/10.3390/ma15134716",
+    "treatment": "Full 20 Hz–20 MHz joint impedance inversion. Not used as an independent within-specimen measurement of clamped vs. free."
+  },
+  "epsilon0_F_m": 8.8541878128e-12
+}

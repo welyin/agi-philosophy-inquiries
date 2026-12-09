@@ -1,0 +1,18 @@
+{
+  "round": 3679,
+  "matter": "../../archive_3491_3527/3509/inputs.json",
+  "related_code": "../3675/inputs.json",
+  "periods_per_direction": 4,
+  "dimensionless_mass": 0.25,
+  "isotropic_hopping": 1.0,
+  "pulse_time": 0.20,
+  "potential_phase": "-(pi/2)*(y-1.5) + tag_span*((x+4*z)/15-0.5)",
+  "tag_span": 0.02,
+  "integrated_hamiltonian_error_bound": 0.005,
+  "collector_difference_mean_error": 0.01,
+  "pulse_slots": ["H", "H+V"],
+  "source": "one excess particle in the uniform mixture on the rest beta-positive sector inside P0, paired matched no-injection block",
+  "code": "P(k) = U(k) (1+i eta_y eta_z) U(k)^dagger / 2; k in [-pi,pi); U=exp(-i sum(k_i Z_i)/4)",
+  "holdout": "matched excess particle number in the aggregate complement of P after the original hopping plus scalar pulse",
+  "scope": "one selected mass, quadratic effective lattice with 8 colocated orbitals, finite 4^3 box, calibrated spatial source, all costs and errors of coherent readout additional"
+}

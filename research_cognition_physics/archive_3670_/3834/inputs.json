@@ -1,0 +1,141 @@
+{
+  "paper": "https://doi.org/10.1038/s41586-021-04203-w",
+  "authors_tables_1_3_4": "https://pure.mpg.de/rest/items/item_3361316_5/component/file_3552865/content",
+  "base_cern_month_windows": "https://cds.cern.ch/record/2799733/files/SPSC-SR-304.pdf",
+  "base_cern_method_check": "https://cds.cern.ch/record/2846377/files/SPSC-SR-320.pdf",
+  "H_over_p_mass_reference": 1.0010892187538,
+  "columns": [
+    "campaign",
+    "start_month_first_day",
+    "end_exclusive_covering_published_months",
+    "acquired_count",
+    "absolute_H_minus_ratio_table1",
+    "raw_minus_reference_ppt",
+    "stat_ppt",
+    "systematic_shift_ppt",
+    "sys_ppt",
+    "corrected_minus_reference_ppt",
+    "combined_ppt",
+    "Hminus_minus_pbar_axial_temperature_K",
+    "temperature_standard_error_K",
+    "B2_shift_ppt"
+  ],
+  "rows": [
+    [
+      "2018-1-SB",
+      "2017-12-01",
+      "2018-03-01",
+      9941,
+      "1.001089218748",
+      13.02,
+      27.12,
+      18.65,
+      26.04,
+      -5.63,
+      37.6,
+      0.29,
+      0.21,
+      20.27
+    ],
+    [
+      "2018-2-SB",
+      "2018-04-01",
+      "2018-06-01",
+      3557,
+      "1.001089218727",
+      -5.04,
+      46.57,
+      22.11,
+      49.22,
+      -27.15,
+      67.76,
+      0.12,
+      0.21,
+      8.38
+    ],
+    [
+      "2018-3-PK",
+      "2018-11-01",
+      "2019-02-01",
+      2583,
+      "1.001089218748",
+      7.99,
+      18.57,
+      13.6,
+      13.5,
+      -5.61,
+      22.66,
+      0.46,
+      0.56,
+      10.79
+    ],
+    [
+      "2019-1-SB",
+      "2019-04-01",
+      "2019-07-01",
+      8106,
+      "1.001089218781",
+      18.34,
+      18.89,
+      -9.13,
+      22.71,
+      27.47,
+      29.54,
+      0.16,
+      0.22,
+      3.75
+    ]
+  ],
+  "orbit": {
+    "eccentricity": 0.017,
+    "semimajor_m": 149597870700,
+    "GM_solar_m3_s2": 132712440000000000000,
+    "c_m_s": 299792458,
+    "period_days": 365.256,
+    "perihelion_anchor": "2018-01-03",
+    "perihelion_timing_envelope_days": 2,
+    "paper_span_fraction": 0.8,
+    "paper_annual_limit": 0.03,
+    "absolute_potential_over_c2": 0.0000299,
+    "published_static_limit": 1.8e-7
+  },
+  "temperature_sensitivities_fractional_ppt_K": {
+    "older": -70.02,
+    "rebuilt": -23.44
+  },
+  "old_training_indices": [
+    0,
+    1
+  ],
+  "holdout_indices": [
+    2,
+    3
+  ],
+  "grouped_intercepts": {
+    "one_intercept": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "one_per_hardware_era": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "era_and_independent_peak_offset": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "one_per_campaign": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "notes": "Published corrected campaign summaries. No shot timestamps, pointwise ratios or author covariance were imputed. Month ranges taken from CERN report; last window is conservatively allowed through June."
+}

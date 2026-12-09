@@ -1,0 +1,16 @@
+{
+  "previous_preparation": "../3001/inputs.json",
+  "units": "Reported energies in J, time in hbar/J, currents in J^2/hbar, strain impulse in hbar.",
+  "initial_exp_beta_J": 15,
+  "clock": {"early_multiple_pi": 1.3333333333333333, "recurrence_multiple_pi": 4,
+            "current_window_halfwidth_multiple_pi": 0.1111111111111111},
+  "drive_g_over_J": 0.0625,
+  "real_bonds": "Always present during the observation: AW and AB, each J Si dot Sj. Programmable third contact -g SWAP_WB. Drive off at recurrence, AB left on unless an explicit reset is specified.",
+  "old_partner": "B and R initially form a singlet independent of thermal AW. R is stored and isolated.",
+  "mechanics": {"lambda": 0.1, "differential_strain": "d(J_AW/J)/de=+lambda and d(J_AB/J)/de=-lambda; e measured from the equal-bond point; control g and support background held fixed",
+                "common_strain": "both derivatives +lambda; paired source calibration is an input"},
+  "contract": {"preparation_trace_distance": 0.0004, "loaded_h_norm_error_in_J": 0.00008,
+               "clock_halfwidth_in_hbar_over_J": 0.00008, "single_bond_readout_halfwidth_in_J": 0.0003,
+               "force_operator_error_in_J": 0.0002, "integrated_pointer_halfwidth_in_hbar": 0.001,
+               "independent_identically_prepared_batches": true}
+}

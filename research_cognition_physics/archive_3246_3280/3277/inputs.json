@@ -1,0 +1,15 @@
+{
+  "band_inputs": "../3264/inputs.json",
+  "band_fit": "../3264/results.json",
+  "collective_spectrum": "../3271/results.json",
+  "matter_triangle_code": "../3275/check.py",
+  "mesh_sizes": [40, 64, 88],
+  "static_axial_q": [0.02, 0.04, 0.1, 0.3, 0.6, 1.2, 2.0, 3.141592653589793],
+  "ward_momenta": [[0, 0, 0.37], [0.31, -0.47, 0.52], [1.4, 0.3, -2.1]],
+  "target_axial_q_bracket": [0.29, 0.35],
+  "bare_per_flavor_controls": [[0, 0], [0.02, 0], [0, 0.02]],
+  "haar_dimer_time_steps": [4, 16, 64, 256, 1024],
+  "field_convention": "A is the dimensionless phase on the physical singly charged link. K is the action Hessian per four-orbital flavor and volume for transversely polarized fields. Euclidean K(i nu) is positive near zero for nonpure gauge fields.",
+  "assumptions": "Gauge link variables and Gauss law supplied; zero bare quadratic Maxwell coefficients. Large flavor number first in the smooth, flux-free saddle, T=0 and half filling. The alternative independent-slice compact Haar measure at fixed finite N has a different continuous-time limit.",
+  "references": ["https://doi.org/10.1103/PhysRevD.49.466"]
+}

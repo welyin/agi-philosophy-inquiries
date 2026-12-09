@@ -1,0 +1,10 @@
+{
+  "species": [256, 10000000000, 1000000000000],
+  "mass": 1, "lambda_squared": 0.00001, "proper_time": 0.0009765625,
+  "bar_charges": [2000, 4000], "radial_meshes": [[26,520],[26,1040],[32,1280],[32,2560]],
+  "quadrature_orders": [14,24], "integration_end_in_decay_lengths": 48,
+  "conventions": "M_Pl^2=NT/6, 8 pi G M_Pl^2=1. Only a single neutral scalar fluctuates on the clamped charged profile in the one-loop calculation. Primary line C=exp[-tau*(p^2+1)]/(p^2+1); match vacuum, charged quadratic and quartic zero-momentum vertices by local counterterms. Compare separate full-operator heat prescription.",
+  "thresholds": {"max_mass_over_cutoff": 0.2, "max_loop_over_bag": 0.001, "max_loop_slope_over_tree_slope": 0.02, "max_compactness_or_clock": 0.01},
+  "radial_solver": "../3308/check.py",
+  "prior_profile": "../3308/results.json"
+}

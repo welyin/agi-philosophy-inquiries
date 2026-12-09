@@ -1,0 +1,52 @@
+{
+  "instrument": "Advanced Virgo, north end (NE) photon calibrator and its reflection bench; NCal acts gravitationally on the NE end test mass",
+  "sources": {
+    "O4_intercomparison_talk": "https://indico.in2p3.fr/event/32918/contributions/138459/attachments/85686/128389/S%C3%A9minaire_CSI_2ndYear.pdf#page=51",
+    "O4_run_paper_3_2": "https://arxiv.org/html/2607.19273#S3.SS2",
+    "dec_tx_and_rx": "https://logbook.virgo-gw.eu/virgo/report/68394",
+    "dec_corrected_rx_two_references": "https://logbook.virgo-gw.eu/virgo/report/68411",
+    "pre_replacement": "https://logbook.virgo-gw.eu/virgo/report/69187",
+    "post_replacement": "https://logbook.virgo-gw.eu/virgo/report/69199",
+    "O3_same_mirror_comparison": "https://arxiv.org/pdf/2011.03728#page=12"
+  },
+  "reference_discrepancy": {
+    "NE_initial_NCal_PCal_difference_fraction_reported_in_seminar": 0.009,
+    "WE_initial_difference_upper_fraction": 0.002,
+    "June_team_prediction_fraction_Rx_increase_if_old_M4_only": 0.009,
+    "O4_run_paper_printed_NE_factor": 1.09,
+    "O4_run_paper_printed_WE_factor": 1.00
+  },
+  "december": {
+    "old_calibration_date": "2024-03-12",
+    "measurement_date": "2025-12-16",
+    "tx_signal_start_GPS": 1449930618,
+    "tx_signal_duration_s": 5400,
+    "tx_dark_start_GPS": 1449919818,
+    "tx_dark_duration_s": 3600,
+    "rx_signal_start_GPS": 1449957618,
+    "rx_signal_duration_s": 28800,
+    "rx_dark_start_GPS": 1449943218,
+    "rx_dark_duration_s": 3600,
+    "laser_setpoint_W": 1.3,
+    "tx1_old_gain": -0.775253,
+    "tx1_new_gain": -0.773079,
+    "tx2_old_gain": -0.858946,
+    "tx2_new_gain": -0.859106,
+    "old_rx_gain_W_per_V": 0.730861,
+    "old_rx_offset_W": -0.002632,
+    "rx_gain_via_tx1_W_per_V": 0.729448,
+    "rx_offset_via_tx1_W": -0.002623,
+    "rx_gain_via_tx2_W_per_V": 0.729643,
+    "rx_offset_via_tx2_W": -0.002654
+  },
+  "june": {
+    "former_tx_comparison": "2026-06-08 versus December 2025, prior to replacement, Rx sphere absent",
+    "former_tx_ratio_absolute_change_approx_fraction": 0.005,
+    "new_M4_and_rx_sphere_in_service": "2026-06-09 14:00 UTC",
+    "rx_tx2_change_upper_fraction_reported": 0.001,
+    "rx_tx2_comparison_epoch_as_printed": "during O5",
+    "old_M4_angle_degrees": [18, 19],
+    "new_M4_angle_degrees": [20, 25],
+    "electronics": "Hameg29 replaced by Hameg32; common ground wiring changed. Stored photodiode and sphere gains retained."
+  }
+}

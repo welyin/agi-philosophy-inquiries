@@ -1,0 +1,83 @@
+{
+  "round": 2950,
+  "units": "All data and derived acceleration coefficients in numerical script are in units 1e-13, except dimensionless composition or labeled quantities. Experimental eta=2*(a1-a2)/(a1+a2).",
+  "torsion": {
+    "primary": "https://arxiv.org/pdf/1207.2442",
+    "publication": "https://doi.org/10.1088/0264-9381/29/18/184002",
+    "original_BeTi": "https://arxiv.org/pdf/0712.0607",
+    "table1": {
+      "Be": {
+        "B": 0.99865,
+        "Z": 0.44384,
+        "N": 0.5548
+      },
+      "Ti": {
+        "B": 1.00107,
+        "Z": 0.45961,
+        "N": 0.54147
+      },
+      "Al": {
+        "B": 1.00068,
+        "Z": 0.48181,
+        "N": 0.51887
+      }
+    },
+    "rounded_composition_width": 0.000005,
+    "table3": {
+      "Be_minus_Ti": {
+        "eta": 0.3,
+        "width": 1.8
+      },
+      "Be_minus_Al": {
+        "eta": -0.7,
+        "width": 1.3
+      }
+    },
+    "g_horizontal_m_s2": 0.0168,
+    "gold_nominal_nm": 300,
+    "metadata": "The eight bodies together are ~40 g, in a 70 g pendulum; matching external dimensions and masses. The dipole uses 4 Be and 4 Ti or Al. Entire pendulum plated; source does not report coating mass fraction per test body in these tables. 2008 Be/Ti bodies are 4.84 g each, hollow Ti."
+  },
+  "rubidium": {
+    "ziaaw": "https://ciaaw.org/rubidium.htm",
+    "atomic_number": 37,
+    "mass85_u": 84.91178974,
+    "mass85_width": 3e-8,
+    "mass87_u": 86.90918053,
+    "mass87_width": 4e-8,
+    "source": "https://arxiv.org/pdf/2005.11624",
+    "doi": "https://doi.org/10.1103/PhysRevLett.125.191101",
+    "eta_85_minus_87": 16,
+    "stat": 18,
+    "sys": 34,
+    "convention": "Fig. 3 phi85 - phi87 and delta phi=n k delta g T^2. Direction of gravity used consistently."
+  },
+  "satellite": {
+    "source": "https://arxiv.org/pdf/2209.15487",
+    "doi": "https://doi.org/10.1103/PhysRevLett.129.121102",
+    "alloy_charge_source": "https://arxiv.org/pdf/1712.00856",
+    "physical_alloys": {
+      "Ti_Al_V": [
+        0.9,
+        0.06,
+        0.04
+      ],
+      "Pt_Rh": [
+        0.9,
+        0.1
+      ]
+    },
+    "delta_B_Z_fayet_table_II": [
+      0.00079,
+      0.05704
+    ],
+    "delta_N_Z_fayet_table_II": [
+      -0.05625,
+      0.05704
+    ],
+    "table_pair_round_width": 0.000005,
+    "eta_Ti_alloy_minus_Pt_alloy": -0.015,
+    "stat": 0.023,
+    "sys": 0.015
+  },
+  "extrapolation": "Two affine response coefficients to the same effective long-range Earth source, unscreened stationary composition coupling. Test-body N and Z sums refer to neutral matter. Inter-laboratory source orientation and composition, orbital height, coatings, and atom/macroscopic body equivalence must be transported, not fitted implicitly."
+}

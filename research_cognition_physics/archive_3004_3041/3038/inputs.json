@@ -1,0 +1,24 @@
+{
+  "round": 3038,
+  "paper": "Feldker et al., Applied Physics B 114, 11–16 (2014), https://doi.org/10.1007/s00340-013-5673-1",
+  "authors_text": "https://arxiv.org/pdf/1306.1109",
+  "external_numeric_source": "Article sec. 2–5 (printed prose, no digitized figures). Published text reproduced in Pelzer, https://openscience.ub.uni-mainz.de/server/api/core/bitstreams/80bf64b9-e405-49fd-aa8f-b3f08787ff3e/content, printed pp. 13–15 of article.",
+  "six_ion": {
+    "single_calcium_kHz_xyz":[480.0,630.0,119.0],
+    "rf_kHz":10660.0,
+    "charges_in_order":[1,1,2,1,1,1],
+    "measured_four_middle_kHz":[403,423,463,468],
+    "two_additional_modes_not_counted_as_measured_kHz":[352,1006],
+    "rough_spread_note":"Section 3 quotes a typical 0.5 kHz resonance-picking error and about 10 kHz single-ion radial drift per day in the three-ion scan. Section 5 gives integer frequencies only; no individual four-line uncertainty or full scan covariance.",
+    "source_selection":"Five singly ionized 40Ca and one doubly ionized 40Ca at position three; positions three and four are interchanged by reflection. The omitted modes are the lowest and highest predicted in that article. In addition to the four middle ranks used for the primary comparison, all 15 increasing assignments are checked for every competing arrangement."
+  },
+  "SI_nominal_length":{"elementary_charge_C":1.602176634e-19,"epsilon0_F_per_m":8.8541878128e-12,"mass_unit_kg":1.66053906660e-27,"mass_label_u":40,"role":"Nominal length scale only. 40 u rounds the true ionic mass; use the dimensionless length ratio for the primary comparison."},
+  "three_ion":{
+    "beta_kV_per_m2":[14.7,0.2],
+    "beta_rad_kV_per_m2":[37,1],
+    "central_length_growth_percent_approx":21,
+    "central_length_growth_um_approx":8,
+    "paper_theory_given_alongside_observation_outer_and_pure_alpha":[0.37,0.42],
+    "text_observations":"Outer impurity softens first, then pure, central impurity remains linear in this window and ultimately migrates to an end. Below/above crossing, visible mode shifts have opposite signs for outer/central impurity. Threshold decimals accompany simulations; not new independent numerical measurements."
+  }
+}

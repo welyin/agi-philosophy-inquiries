@@ -1,0 +1,25 @@
+{
+  "gosling": {
+    "source": "https://doi.org/10.1103/PhysRevResearch.6.013129",
+    "text": "https://iris.cnr.it/bitstream/20.500.14243/536721/1/PhysRevResearch.6.013129.pdf",
+    "locators": "Published paper, Sec. III, Fig. 2(b), Sec. IV Eqs. (4)-(5) and measured on/off temperatures from ordinary PSDs. No figure points extracted.",
+    "axis_order": ["x", "y"],
+    "noise_off_mK": [297.0, 215.7],
+    "noise_off_quoted_width_mK": [2.0, 0.6],
+    "axis_aligned_noise_on_mK": [936.0, 641.0],
+    "noise_on_quoted_width_mK": [3.0, 0.2],
+    "cross_spectrum_model_beta_approx": 1.4,
+    "gene_voltage_psd_V2_per_Hz": 1.4e-8,
+    "gene_bandwidth_Hz": 2500000,
+    "gene_voltage_gain": 80,
+    "feedback_width_reported_kHz": [2.1, 2.5],
+    "scope": "Effective center-of-mass temperatures. Applied white noise directions are separate settings at the same pressure. The approximate cross-spectrum fit has no reported uncertainty here. The readouts share displacement channels and apparatus."
+  },
+  "wang": {
+    "source": "https://doi.org/10.1103/PhysRevLett.133.023602",
+    "frozen_input": "../3897/independent_inputs.json",
+    "frozen_input_sha256": "a623be714d280560bc835ba4b8e08b42bb0d41117fe34699252e4e2833744b18",
+    "notebook_locator": "20231017 notebook, 0-based cell 29 prints signed mode coefficients. Cell 32 calls get_noise_template_3D, which applies Welch to one readout at a time and takes medians across files.",
+    "physical_assumption": "Three mode columns represent the signed readout of the separately excited mechanical coordinates. New two-channel protocol requires matched complex mechanical response at a common frequency. Actual command-to-readout transfer columns replace the idealized mode columns whenever electrode or feedback cross-talk is present."
+  }
+}

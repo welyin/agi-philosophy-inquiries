@@ -1,0 +1,117 @@
+{
+  "round": 2940,
+  "quantities": {
+    "kF": "(3*pi^2*n)^(1/3) uses total number density",
+    "x": "1/(kF*a)",
+    "contact": "C/(N*kF) or local contact density/(n*kF)",
+    "e": "E/(N*EF)",
+    "tau": "T/TF",
+    "u": "k/kF",
+    "y": "omega/omega_r",
+    "B": "coefficient of y^(-7/2) at infinity in Carcy Eq. (4) convention"
+  },
+  "thermodynamic": {
+    "source": "Navon et al., Science 328, 729 (2010), Eq. (4), BCS-side fit and supporting methods",
+    "url": "https://arxiv.org/pdf/1004.1465",
+    "published": "https://doi.org/10.1126/science.1187582",
+    "zeta": 0.93,
+    "zeta_width": 0.05,
+    "xi": 0.41,
+    "xi_width": 0.01,
+    "tau_anchor": 0.03,
+    "tau_width": 0.03,
+    "field_reference_G": 834
+  },
+  "early_bragg": {
+    "source": "Hoinka et al., PRL 110, 055305 (2013); abstract, Eq. (8), section Homogeneous zero-temperature contact and final field correction",
+    "url": "https://arxiv.org/pdf/1209.3830",
+    "published": "https://doi.org/10.1103/PhysRevLett.110.055305",
+    "tau_trap": 0.08,
+    "tau_width": 0.01,
+    "trap": 3.06,
+    "trap_width": 0.08,
+    "trap_zero_estimate": 3.15,
+    "trap_zero_width": 0.09,
+    "uniform_zero_estimate": 3.17,
+    "uniform_zero_width": 0.09,
+    "xi_for_LDA": 0.37,
+    "xi_width": 0.005,
+    "field_G": 833,
+    "revised_pole_G": 832.18,
+    "revised_pole_width_G": 0.08,
+    "estimated_upward_fraction": 0.025
+  },
+  "rf": {
+    "source": "Mukherjee et al., PRL 122, 203402 (2019), Eq. (1) and associated text; Fig. 2 caption for temperature, no plotted points used",
+    "url": "https://arxiv.org/pdf/1902.08548",
+    "published": "https://doi.org/10.1103/PhysRevLett.122.203402",
+    "spins": [
+      1,
+      3
+    ],
+    "resonance_G": 690,
+    "tau": 0.1,
+    "tau_width": 0.01,
+    "contact": 3.07,
+    "width": 0.06,
+    "fit_min_energy_EF": 3,
+    "detuning_max_EF": 31
+  },
+  "focused_bragg": {
+    "source": "Carcy et al., PRL 122, 203401 (2019), Eq. (1), (4)-(8), Table I; row closest to the independently selected RF sample",
+    "url": "https://arxiv.org/pdf/1902.07853",
+    "published": "https://doi.org/10.1103/PhysRevLett.122.203401",
+    "spins": [
+      1,
+      2
+    ],
+    "resonance_G": 832.2,
+    "tau": 0.11,
+    "u": 3.3,
+    "fit": 0.025,
+    "fit_width": 0.004,
+    "from_same_static_moments": 0.044,
+    "lower_fit_y": 1.5,
+    "upper_sensitivity_y": 2.5,
+    "neighbor_rows": [
+      [
+        0.07,
+        3.3,
+        0.024,
+        0.004,
+        0.046
+      ],
+      [
+        0.12,
+        3.3,
+        0.025,
+        0.004,
+        0.045
+      ]
+    ],
+    "thermometry_and_wavevector_note": "Table has explicit .07(1),3.3(1) at first row; independent budget .10 on u in the .11 row is an assumption, not an unprinted per-row error."
+  },
+  "budget": {
+    "u_assumed_width": 0.1,
+    "illustrative_total_contact_shift": 0.25,
+    "interpretation": "Includes temperature, spatial weighting and range/channel transfer; illustrative tolerance, not an experimentally certified systematic bound."
+  },
+  "moment_witness": {
+    "mass_per_particle": 0.005,
+    "frequencies_over_recoil": [
+      3,
+      5,
+      9
+    ],
+    "other_upper_locations": [
+      7,
+      16,
+      30
+    ],
+    "model_remainder": {
+      "onset_y": 4,
+      "absolute_envelope_amplitude": 0.01,
+      "convention": "Bound on error of the sum of positive- and negative-frequency spectral densities in dimensionless moment measure; this extra uniform envelope is not measured in Table I."
+    }
+  }
+}

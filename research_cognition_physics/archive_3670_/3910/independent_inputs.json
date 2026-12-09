@@ -1,0 +1,33 @@
+{
+  "round": 3910,
+  "experiment": {
+    "citation": "Asenbaum et al., Phys. Rev. Lett. 125, 191101 (2020)",
+    "doi": "https://doi.org/10.1103/PhysRevLett.125.191101",
+    "full_primary_source": "https://arxiv.org/pdf/2005.11624",
+    "readouts": "Main pp.2-4: symmetric splitting, timing, orders, lever arms, phase and uncertainty table. Supplement II: the extra pulses at order 8 double the residual AC-Stark phase without driving Bragg transitions; measured difference below 0.96 mrad.",
+    "time_2T_s": 1.910,
+    "successive_subpulses_ms": 3,
+    "nominal_laser_wavelength_nm": 780,
+    "momentum_orders": [4, 8, 12],
+    "extra_stark_order": 8,
+    "published_control_limit_mrad": 0.96,
+    "printed_arm_separations_cm": [6.9, 6.7],
+    "published_overall_eta_units_1e_minus12": {"best": 1.6, "statistical": 1.8, "systematic": 3.4},
+    "paper_total_estimator_Stark_error_units_1e_minus12": 2.7
+  },
+  "rubidium": {
+    "mass_u": [84.9117897379, 86.9091805310],
+    "neutral_B_minus_L_neutron_numbers": [48, 50],
+    "source": "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ascii=ascii&ele=Rb"
+  },
+  "unit_conversions": {
+    "planck_J_s": 6.62607015e-34,
+    "atomic_mass_unit_kg": 1.66053906892e-27,
+    "nominal_gravity_m_per_s2": 9.80665
+  },
+  "conditional_model": {
+    "columns": ["intercept","uniform differential acceleration","residual differential Stark phase","common potential cubic coefficient and finite arm sampling"],
+    "order_16": "Hypothetical extension for a fifth-order potential; not among source's realized three momentum orders.",
+    "limits": "Independent-atom weak perturbation, fixed midpoint trajectory to leading order, symmetric instantaneous pulses and leading Stark scaling; matched ordinary-source geometry and light/laser phase as needed."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "round": 3366,
+  "source_Ba_neutron_published": "https://doi.org/10.1016/j.scib.2024.07.040",
+  "source_Ba_neutron_supplement": "https://ars.els-cdn.com/content/image/1-s2.0-S209592732400536X-mmc1.pdf",
+  "source_Ba_neutron_preprint": "https://arxiv.org/html/2308.00249",
+  "source_Ba_NMR": "https://doi.org/10.1103/PhysRevLett.127.077201",
+  "source_CoNb_THz": "https://doi.org/10.1103/PhysRevB.102.104431",
+  "source_scaling_Ising": "https://doi.org/10.1142/S0217751X8900176X",
+  "Ba_NMR": {"field_T":4.7, "field_fit_width_T":0.3, "temperature_fit_K":[6,12], "field_3D_T":10.4, "field_3D_width_T":0.1},
+  "Ba_neutron": {
+    "fixed_field_T":4.7,
+    "l_center_rlu":2.0,
+    "projected_spacing_A_used_in_paper":2.105,
+    "IN12": {"T_K":1.5, "crystal_g":3.66, "zone_center_meV":[1.26,2.05,2.49], "published_speed_m_s":1643, "speed_fit_width_m_s":41, "preprint_gamma_meV_per_rlu":8.07, "energy_resolution_meV":0.114, "momentum_resolution_rlu":0.067},
+    "LET": {"T_K":0.3, "crystal_g":4.13, "zone_center_meV":[1.26,2.04,2.52], "published_speed_m_s":1794, "speed_fit_width_m_s":8, "preprint_gamma_meV_per_rlu":8.81, "preprint_table_I_lowest_meV":1.28, "weak_fourth_center_meV":3.04, "continuum_12_feature_meV":3.30, "elastic_energy_resolution_at_Ei6_meV":0.14},
+    "iTEBD": {"speed_m_s":1441, "fit_width_m_s":96, "kind":"microscopic model simulation"}
+  },
+  "CoNb_THz": {"T_K":0.25, "field_b_T":4.75, "text_peak_THz":[0.16,0.26,0.32,0.40,0.47,0.51], "frequency_resolution_THz":0.006, "printed_decimal_step_THz":0.01},
+  "effective_E8_adjacency_edges": [[0,1],[0,2],[2,3],[0,4],[4,5],[5,6],[6,7]],
+  "holdout": {"offsets_rlu":[0.05,0.25], "opposite_squared_slope_fraction":0.1},
+  "hbar_meV_ps":0.6582119569
+}

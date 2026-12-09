@@ -1,0 +1,27 @@
+{
+  "material": "cubic single-crystal MgO, ambient conditions, speeds in km/s",
+  "input_order": ["LA100", "TA100", "TA110 polarised along [1,-1,0]"],
+  "yoneda_1990": {
+    "url": "https://doi.org/10.4294/jpe1952.38.19",
+    "location": "Table 1, Present data, atmospheric pressure",
+    "test_order": ["LA110", "LA111"],
+    "uncorrected": {"train": [9.136, 6.606, 5.348], "test": [9.936, 10.173]},
+    "diffraction": {"train": [9.127, 6.600, 5.340], "test": [9.928, 10.171]},
+    "diffraction_and_bond": {"train": [9.112, 6.592, 5.319], "test": [9.918, 10.166]}
+  },
+  "finkelstein_2018": {
+    "url": "https://doi.org/10.1029/2017JB015349",
+    "location": "pure MgO ambient-pressure control, zone-centre sine slopes fitted to reduced Q <= 0.2",
+    "train": [9.20, 6.59, 5.408],
+    "widths": [0.03, 0.03, 0.017],
+    "Q06_to_Q02_axial_ratios": [0.975, 0.967]
+  },
+  "zhang_2023": {
+    "url": "https://doi.org/10.1029/2022JB026311",
+    "location": "Sec. 2.1 and Table 1, This study, pre-pressure-cell TDBS",
+    "order": ["LA100", "LA111"],
+    "test": [9.09, 10.17],
+    "widths": [0.17, 0.12]
+  },
+  "conditional_packet": {"phase_angle_degrees": 10, "flight_along_x_mm": 1.0}
+}

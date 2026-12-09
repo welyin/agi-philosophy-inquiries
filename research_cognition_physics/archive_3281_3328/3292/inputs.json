@@ -1,0 +1,24 @@
+{
+  "source": "D. Estevez, B. Mours, T. Pradier, Newtonian calibrator tests during the Virgo O3 data taking, doi:10.1088/1361-6382/abe2da, https://arxiv.org/pdf/2011.03728",
+  "run": "2020-03-24, six hours, reconstructed strain and independent rotor photodiode angle; published Tables 3, 4, 5 before fitting mirror position",
+  "d_near_m": 1.2666,
+  "d_far_m": 1.9466,
+  "arm_m": 3000,
+  "geometry_m": {
+    "active_inner_radius": 0.032,
+    "active_outer_radius": 0.095045,
+    "active_axial_thickness": 0.0738,
+    "mirror_radius": 0.175,
+    "mirror_axial_thickness": 0.200,
+    "arm_angle_rad": 0.6058
+  },
+  "table3_realistic_strain_times_signal_hz_squared_near_far": [3.35721e-18, 6.03901e-19],
+  "table4_5_order": "far at f, near at f-1 Hz, near at f+1 Hz; phase is reconstructed minus injected, milliradians",
+  "lines": [
+    {"f_hz": 31, "amplitude": [0.9301, 0.9258, 0.9267], "phase_mrad": [24.7, 3.0, 0.0]},
+    {"f_hz": 35, "amplitude": [0.9381, 0.9292, 0.9285], "phase_mrad": [21.5, 0.7, 5.4]},
+    {"f_hz": 55, "amplitude": [0.9561, 0.9429, 0.9449], "phase_mrad": [33.1, 14.6, 18.0]}
+  ],
+  "display_half_increment_amplitude": 0.00005,
+  "display_half_increment_phase_mrad": 0.05
+}

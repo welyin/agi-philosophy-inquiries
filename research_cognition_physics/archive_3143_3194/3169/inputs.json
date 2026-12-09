@@ -1,0 +1,84 @@
+{
+  "group_order": 12,
+  "charges": [
+    -2,
+    -2,
+    -2,
+    3,
+    3
+  ],
+  "cases": [
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      24,
+      6
+    ]
+  ],
+  "scan_L_inclusive": [
+    3,
+    60
+  ],
+  "J": 1,
+  "paired_spin_exchange": {
+    "triplet_cost_over_J": 0.2,
+    "coupling_over_J": 0.25,
+    "calibration_observables": "standalone internal reference singlet-triplet gap Delta; isotropic uniform coupling lambda; fixed without choosing any holonomy k"
+  },
+  "mobile_local_reference": {
+    "triplet_cost_over_J": 0.16,
+    "onsite_exchange_over_J": 3.2,
+    "neutral_carrier_hopping_over_J": 2000,
+    "held_volumes": [[8, 2], [16, 4]]
+  },
+  "hubbard_control": {
+    "L": 4,
+    "n": 2,
+    "U_over_J": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ]
+  },
+  "readout": {
+    "charges": [
+      -2,
+      3
+    ],
+    "clock_probe_ref": "../3168/proof.md"
+  },
+  "refs": {
+    "preceding": "../3167/proof.md",
+    "spin_context": "https://arxiv.org/abs/cond-mat/9708229"
+  }
+}

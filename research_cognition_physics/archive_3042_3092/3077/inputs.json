@@ -1,0 +1,80 @@
+{
+  "round": 3077,
+  "conventions": {
+    "c_m_s": 299792458,
+    "solar_mass_kg": 1.98847e+30,
+    "day_s": 86400,
+    "moment_unit_kgm2": 1e+38,
+    "one_fs_s": 1e-15
+  },
+  "solar": {
+    "archive_inputs": "../../archive_2346_2375/2347/inputs.json",
+    "archive_results": "../../archive_2346_2375/2347/results.json",
+    "fit": "EPM2019",
+    "comment": "Transfer of solar photon response to spinning compact matter is an extra universality input. For binary timing, use fixed-G solar slice; separately display earlier marginal range."
+  },
+  "double": {
+    "source": "https://arxiv.org/pdf/2112.06795",
+    "physics": "https://arxiv.org/abs/2007.07725",
+    "spin_Hz": 44.05406864196281,
+    "spin_derivative_obs_Hz_s": -3.4158071e-15,
+    "period_days": 0.1022515592973,
+    "total_mass_solar": 2.587052,
+    "external_orbital_term_fs_s": -0.168,
+    "I45_range": [
+      1.15,
+      1.48
+    ],
+    "intrinsic_orbital_fs_s": [
+      -1247.752,
+      0.079
+    ],
+    "GW_template_fs_s": [
+      -1247.827,
+      0.007,
+      0.006
+    ],
+    "published_calculated_spin_term_fs_s": [
+      0.029,
+      0.002
+    ],
+    "note": "Kramer et al. table IV and eqs 41,42,43,47. Template widths below/above respectively. The published spin correction is a comparison only. Positive spin contribution is calculated from the intrinsic frequency derivative and external inertia interval; no Eq.44 residual used."
+  },
+  "J1012": {
+    "catalogue": "https://academic.oup.com/mnras/article/519/4/4982/6948353",
+    "radio": "https://arxiv.org/abs/0908.0285",
+    "optical": "https://academic.oup.com/mnras/article/494/3/4031/5819465",
+    "spin_period_s": 0.00525574901411947,
+    "intrinsic_spin_Pdot": [
+      1.02e-20,
+      3e-22
+    ],
+    "period_days": 0.60467271355,
+    "companion_mass_solar": [
+      0.174,
+      0.011
+    ],
+    "mass_ratio": [
+      10.44,
+      0.11
+    ],
+    "intrinsic_orbital_fs_s": [
+      -7.9,
+      5
+    ],
+    "GW_template_fs_s": [
+      -13,
+      1
+    ],
+    "published_excess_fs_s": [
+      5.1,
+      5.1
+    ],
+    "I45_examples": [
+      1,
+      2,
+      3
+    ],
+    "note": "I45 values are conditional sample values, not a measurement or equation-of-state posterior for J1012. Bound contrast uses central GW template ratio; one-width numerator sensitivity uses reported excess, not counting its GW and kinematic components again."
+  }
+}

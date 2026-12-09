@@ -1,0 +1,113 @@
+{
+  "parameters": {
+    "Omega": 1.0,
+    "J": 1.0,
+    "thermal_state": "cold",
+    "kappa_y_old": 0.43160621891386597,
+    "two_site_density_modulation": 0.36,
+    "probe_clock": 1.21
+  },
+  "curvature_and_width": {
+    "0.0": {
+      "local_curvature_in_y": -0.125,
+      "longwave_crossover_length": 1.988177494921147,
+      "axis_mode_total_curvature_by_length": {
+        "16": -0.05066639156924842,
+        "32": -0.1060814796220483,
+        "64": -0.12024659378974166,
+        "128": -0.1238100186623114
+      }
+    },
+    "0.96": {
+      "local_curvature_in_y": -0.0050000000000000044,
+      "longwave_crossover_length": 9.94088747460573,
+      "axis_mode_total_curvature_by_length": {
+        "16": 0.06933360843075158,
+        "32": 0.013918520377951703,
+        "64": -0.0002465937897416675,
+        "128": -0.0038100186623113994
+      }
+    },
+    "1.0": {
+      "local_curvature_in_y": 0.0,
+      "longwave_crossover_length": null,
+      "axis_mode_total_curvature_by_length": {
+        "16": 0.07433360843075158,
+        "32": 0.018918520377951706,
+        "64": 0.004753406210258337,
+        "128": 0.001189981337688605
+      }
+    },
+    "1.04": {
+      "local_curvature_in_y": 0.0050000000000000044,
+      "longwave_crossover_length": 9.94088747460573,
+      "axis_mode_total_curvature_by_length": {
+        "16": 0.07933360843075159,
+        "32": 0.02391852037795171,
+        "64": 0.009753406210258341,
+        "128": 0.0061899813376886095
+      }
+    }
+  },
+  "two_site_Fock_cutoffs": {
+    "9": {
+      "cold_energy_both_wirings": 0.008616065432477676,
+      "fixed_budget_dE_ds": 0.05098054122479323,
+      "one_spin_sector_gap": {
+        "stationary": 0.7999999999999999,
+        "carried": 0.9662598306187387
+      }
+    },
+    "14": {
+      "cold_energy_both_wirings": 0.008616065382064449,
+      "fixed_budget_dE_ds": 0.05098053959832517,
+      "one_spin_sector_gap": {
+        "stationary": 0.8,
+        "carried": 0.9662598306106113
+      }
+    }
+  },
+  "ring_12": {
+    "stationary": {
+      "probability_distance_0_1_2_on_positive_side": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "local_pulse_mean_energy": 1.21,
+      "time": 1.0
+    },
+    "carried": {
+      "probability_distance_0_1_2_on_positive_side": [
+        0.05012708271532015,
+        0.3326114774758726,
+        0.12449202925955004
+      ],
+      "local_pulse_mean_energy": 3.21,
+      "time": 1.0
+    }
+  },
+  "one_cell_finite_compliance": {
+    "finite_bias_spin_flip_lines": [
+      1.21,
+      3.209999999999999,
+      5.210000000000002,
+      7.210000000000001
+    ],
+    "first_four_weights": [
+      0.6065306597126331,
+      0.30326532985631655,
+      0.07581633246407922,
+      0.0126360554106799
+    ],
+    "mean_work": 2.2099999999999995,
+    "zero_point_plus_down_bias": 1.616025
+  },
+  "spectra_q_pi_over_3": {
+    "oscillator_X_line": 2.21,
+    "stationary_spin_line": 1.21,
+    "carried_spin_line": 2.21,
+    "clock_modulation_even_line": 3.42,
+    "static_kernel_log_clock": 0.1769005847953216
+  }
+}

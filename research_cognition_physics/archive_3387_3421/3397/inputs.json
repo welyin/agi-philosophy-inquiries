@@ -1,0 +1,47 @@
+{
+  "experiment": "A. Bienfait et al., Science 364, 368–371 (2019)",
+  "doi": "https://doi.org/10.1126/science.aaw8415",
+  "author_manuscript_and_supplement": "https://clelandlab.uchicago.edu/pdf/bienfait%20sawQST%20science%202019.pdf",
+  "alternate_author_copy": "https://arxiv.org/pdf/1903.05672",
+  "provenance": {
+    "geometry_and_operation": "Main text surrounding Figs. 1–2; supplementary I.A–D and Table S1. The effective 4.034 km/s was fitted to the transit, so these two observations cannot independently validate each other.",
+    "ringdown_window": "Supplement I.C reports independent passive mode Q values typically 40000–60000. The separate 1.2 microsecond value in I.D is an adjusted parameter of the Fig. S3 multimode fit.",
+    "complete_capture": "Main text accompanying Fig. 2: ratio of readout-corrected final to initial population.",
+    "half_capture": "Main text accompanying Fig. 3a explicitly reports the two final populations. The phase and duration are stated in the Fig. 3 caption. No digitization.",
+    "tomography": "Table S2 and supplement I.A: process overlap with the ideal channel. Uncorrected and corrected analyses share acquisitions. Double swap is a single joint process, not two observations."
+  },
+  "controls": {
+    "mirror_separation_mm": 2.0,
+    "effective_acoustic_return_us": 0.508,
+    "read_final_us": 0.65,
+    "operating_GHz": 3.95,
+    "Q1_T1_us": [21.7, 0.1],
+    "Q1_T2_Ramsey_us": [2.10, 0.04],
+    "Q2_T1_us": [26.1, 0.1],
+    "Q2_T2_Ramsey_us": [0.60, 0.01],
+    "coupler_fastest_inv_kappa_ns": [7.6, 10.6],
+    "waveform_inv_kappa_c_us": 0.010,
+    "phase_drive_MHz": 20,
+    "Q1_preparation_thermal_excited_after_cooling": [0.0059, 0.0004],
+    "passive_mode_Q_range": [40000, 60000],
+    "fit_S3_T1_SAW_us": 1.2,
+    "full_capture_efficiency": [0.67, 0.01]
+  },
+  "held_out_half_capture_P0_Ppi": [0.77, 0.08],
+  "process_measurements": {
+    "directions_order": ["1_to_1", "1_to_2", "2_to_2", "2_to_1"],
+    "uncorrected": {"single": [0.83, 0.81, 0.77, 0.71], "joint": 0.63},
+    "readout_corrected": {"single": [0.84, 0.82, 0.78, 0.72], "joint": 0.64},
+    "single_width": 0.002,
+    "joint_width": 0.01,
+    "printed_decimal_half_unit": 0.005
+  },
+  "analysis_design": {
+    "quadrature_bins": [480, 960],
+    "population_rounding_half_unit": 0.005,
+    "sensitivity_widths": 2,
+    "phase_noise": "markovian pure dephasing of Q1 during emission, flight and capture",
+    "window": "Emission and time-reversed absorption have equal normalized sech envelopes truncated to the available interval tf-tau; no dispersive packet distortion in the parametrized selected mode.",
+    "units": "microseconds for time, MHz for cycles per microsecond, energy in joules using the SI Planck constant"
+  }
+}

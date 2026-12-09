@@ -1,0 +1,165 @@
+{
+  "calibration": {
+    "template_by_source_width_center_mV": {
+      "upper": [
+        15.165746708396,
+        -4.187104076178
+      ],
+      "lower": [
+        15.056506926769,
+        0.45899262127
+      ]
+    },
+    "effective_displacement_reference_RF_mV": 17.471241828612,
+    "barrier_two_training_points_mV": [
+      18.57275242,
+      17.09718814
+    ],
+    "candidate_at_26dBm_before_barrier_shift_mV": 15.879961629039,
+    "additive_mV": 14.404397349039,
+    "mixed_mV": 9.404397349039
+  },
+  "real_fig4_marginals_not_joint_control": [
+    {
+      "detuning_mV": -10,
+      "interpolated_probabilities_LL_split_UU_and_reported_error": {
+        "interacting": [
+          0.187911050868,
+          0.757467578185,
+          0.051581799123,
+          0.015438426149
+        ],
+        "non-interacting": [
+          0.424509403398,
+          0.462214678306,
+          0.110410168947,
+          0.015139388973
+        ]
+      },
+      "matched_orientation_from_marginals": 0.787331827577,
+      "nominal_accept_from_marginals": 0.408407355635,
+      "one_source_error_box": [
+        0.757830784745,
+        0.815050628505
+      ]
+    },
+    {
+      "detuning_mV": 10,
+      "interpolated_probabilities_LL_split_UU_and_reported_error": {
+        "interacting": [
+          0.04348194341,
+          0.737090701787,
+          0.217030551936,
+          0.015790010865
+        ],
+        "non-interacting": [
+          0.127301566208,
+          0.473543612524,
+          0.395795847511,
+          0.015699268354
+        ]
+      },
+      "matched_orientation_from_marginals": 0.82004907177,
+      "nominal_accept_from_marginals": 0.114423397337,
+      "one_source_error_box": [
+        0.735167815552,
+        0.894644574011
+      ]
+    }
+  ],
+  "prospective_joint_control": [
+    {
+      "detuning_mV": -10,
+      "delayed_counts": [
+        0.396642880255,
+        0.468381269387,
+        0.134975850358
+      ],
+      "additive": {
+        "sync_counts": [
+          0.227291412931,
+          0.695893473782,
+          0.076815113288
+        ],
+        "matched_orientation": 0.721661326472,
+        "accept_prob_pair": 0.382480232301,
+        "expected_pair_offers_for_target": 41832.22725985604
+      },
+      "mixed": {
+        "sync_counts": [
+          0.282619118389,
+          0.621638545379,
+          0.095742336232
+        ],
+        "matched_orientation": 0.650676093339,
+        "accept_prob_pair": 0.378942004541,
+        "expected_pair_offers_for_target": 42222.81987289905
+      }
+    },
+    {
+      "detuning_mV": 10,
+      "delayed_counts": [
+        0.097699092483,
+        0.433094640826,
+        0.46920626669
+      ],
+      "additive": {
+        "sync_counts": [
+          0.057926468029,
+          0.665788370316,
+          0.276285161655
+        ],
+        "matched_orientation": 0.721664562531,
+        "accept_prob_pair": 0.090134562431,
+        "expected_pair_offers_for_target": 177512.37226230025
+      },
+      "mixed": {
+        "sync_counts": [
+          0.071234113545,
+          0.588195115372,
+          0.340570771083
+        ],
+        "matched_orientation": 0.650678483688,
+        "accept_prob_pair": 0.088317241796,
+        "expected_pair_offers_for_target": 181165.07801553965
+      }
+    }
+  ],
+  "prospective_precision": [
+    {
+      "displacement_halfwidth_mV": 0,
+      "low_model_upper": 0.666068570623,
+      "high_model_lower": 0.707145500698,
+      "gap": 0.041076930075,
+      "accepted_per_voltage_for_disjoint_count_bands": 5195,
+      "planned_count_bands_disjoint": true
+    },
+    {
+      "displacement_halfwidth_mV": 0.5,
+      "low_model_upper": 0.673964515702,
+      "high_model_lower": 0.700632283072,
+      "gap": 0.02666776737,
+      "accepted_per_voltage_for_disjoint_count_bands": 12324,
+      "planned_count_bands_disjoint": true
+    },
+    {
+      "displacement_halfwidth_mV": 1,
+      "low_model_upper": 0.681762961604,
+      "high_model_lower": 0.69403688427,
+      "gap": 0.012273922666,
+      "accepted_per_voltage_for_disjoint_count_bands": 58176,
+      "planned_count_bands_disjoint": false
+    },
+    {
+      "displacement_halfwidth_mV": 1.5,
+      "low_model_upper": 0.689460823383,
+      "high_model_lower": 0.687361019685,
+      "gap": -0.002099803698,
+      "accepted_per_voltage_for_disjoint_count_bands": null,
+      "planned_count_bands_disjoint": false
+    }
+  ],
+  "log_odds_systematic_budget": 0.018714285714,
+  "joint_Hoeffding_halfwidth": 0.011702065302,
+  "equal_width_contrast_gauge_max_error": 0.0
+}

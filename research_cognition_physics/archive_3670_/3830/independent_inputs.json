@@ -1,0 +1,49 @@
+{
+  "source_constants_and_material": "../3829/inputs.json",
+  "empirical_reference": "https://doi.org/10.1038/s41467-024-45232-z",
+  "synthetic_static_challenge": [
+    {
+      "distance_um": 14,
+      "unperturbed_kHz": [
+        416.3452,
+        571.5388
+      ],
+      "local_probe_kHz": [
+        428.4659,
+        613.5283
+      ]
+    },
+    {
+      "distance_um": 16.8,
+      "unperturbed_kHz": [
+        475.0465,
+        576.1066
+      ],
+      "local_probe_kHz": [
+        520.4048,
+        588.8522
+      ]
+    }
+  ],
+  "maximum_each_frequency_error_kHz": 0.05,
+  "maximum_probe_angle_degree": 0.5,
+  "distance_fraction_error_each": 0.002,
+  "alternative_ratio_at_nominal_pair_additive": 0.06,
+  "mechanical_control": {
+    "reference_kHz": 500,
+    "distance_um": 16.8,
+    "detune_in_coupling_units": 3,
+    "before_pulse_resonant_time_fractions": [
+      0.5,
+      0.9
+    ],
+    "raised_cosine_ramp_us": 2,
+    "second_raised_cosine_ramp_us": 4,
+    "refinement": [
+      40,
+      80,
+      160
+    ]
+  },
+  "registration": "Prospective settings; numerical spectra and mechanical waveforms are designed examples, not original experimental data."
+}

@@ -1,0 +1,128 @@
+{
+  "scope": "synthetic finite simultaneous validation plan",
+  "material_port_observables": {
+    "correct": [
+      0.994,
+      0.989
+    ],
+    "crossed": [
+      0.002,
+      0.005
+    ],
+    "analyzer_plus_minus_by_input": [
+      [
+        0.9858121977,
+        0.009187802259
+      ],
+      [
+        0.009187802259,
+        0.9858121977
+      ]
+    ],
+    "target_Choi_overlap": 0.9840621977
+  },
+  "no_uncertainty_bounds": {
+    "signed_contrast": 0.9766243955,
+    "correct_path_real_cross_min": 0.9734621178,
+    "process_fidelity_min": 0.9824810589,
+    "arbitrary_pure_input_and_reference_fidelity_min": 0.8690414148
+  },
+  "finite_design_bounds": {
+    "signed_contrast": 0.9766243955,
+    "correct_path_real_cross_min": 0.9480785233,
+    "process_fidelity_min": 0.96759098,
+    "arbitrary_pure_input_and_reference_fidelity_min": 0.7991166502
+  },
+  "one_Bernoulli_halfwidth": 0.003396563262,
+  "signed_contrast_total_halfwidth": 0.02079308486,
+  "launches": 1500000,
+  "single_input_fringe_underdetermines_process": {
+    "probabilistic_swap": {
+      "correct": [
+        0.8,
+        0.8
+      ],
+      "crossed": [
+        0.2,
+        0.2
+      ],
+      "analyzer_plus_minus_by_input": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "target_Choi_overlap": 0.8
+    },
+    "relaxation_toward_symmetric_input": {
+      "correct": [
+        0.8,
+        0.8
+      ],
+      "crossed": [
+        0.2,
+        0.2
+      ],
+      "analyzer_plus_minus_by_input": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.64,
+          0.36
+        ]
+      ],
+      "target_Choi_overlap": 0.64
+    }
+  },
+  "analyzer_remembers_input": {
+    "material_port_before_memory_eraser": {
+      "correct": [
+        1.0,
+        1.0
+      ],
+      "crossed": [
+        0.0,
+        0.0
+      ],
+      "analyzer_plus_minus_by_input": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "target_Choi_overlap": 0.5
+    },
+    "memory_assisted_terminal": {
+      "correct": [
+        1.0,
+        1.0
+      ],
+      "crossed": [
+        0.0,
+        0.0
+      ],
+      "analyzer_plus_minus_by_input": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "target_Choi_overlap": 1.0
+    },
+    "pi_phase_mismatch_before_same_laser_unwinds": 0.0
+  }
+}

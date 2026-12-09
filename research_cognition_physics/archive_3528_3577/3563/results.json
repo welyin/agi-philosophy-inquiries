@@ -1,0 +1,207 @@
+{
+  "inputs": {
+    "units": "hbar=1, equilibrium bond length=1",
+    "orbital_width": 0.7071067811865476,
+    "local_role_exchange": 1.6487212707001282,
+    "p_detuning": 1.0,
+    "node_mass": 100.0,
+    "three_neighbor_axes_degrees": [
+      0,
+      60,
+      120
+    ],
+    "wave_tests": [
+      [
+        0.25,
+        0
+      ],
+      [
+        1.3,
+        0
+      ],
+      [
+        1.3,
+        17
+      ],
+      [
+        1.3,
+        30
+      ]
+    ],
+    "hexagon_radius_in_edges": 2,
+    "grip_extensions": [
+      -0.02,
+      0,
+      0.02
+    ],
+    "dark_edge_axial_coordinates": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "overlap_integrals": [
+    {
+      "displacement": [
+        0.55,
+        0.72
+      ],
+      "signed_overlaps": [
+        -0.6015251088253404,
+        -0.787451051553173
+      ]
+    },
+    {
+      "displacement": [
+        -0.7,
+        0.38
+      ],
+      "signed_overlaps": [
+        0.8404019884497312,
+        -0.4562182223012829
+      ]
+    }
+  ],
+  "bond": {
+    "equilibrium_length": 1.0000000000000002,
+    "hopping_at_equilibrium": 1.0,
+    "lower_energy": -0.6180339887498949,
+    "upper_minus_lower": 2.23606797749979,
+    "dark_minus_lower": 1.618033988749895,
+    "radial_stiffness": 1.7888543819998308
+  },
+  "elasticity": {
+    "lame_lambda": 0.774596669241483,
+    "lame_mu": 0.774596669241483,
+    "areal_density": 115.47005383792512,
+    "sound_T": 0.081903625881272,
+    "sound_L": 0.14186124135047637
+  },
+  "waves": [
+    {
+      "wavenumber": 0.25,
+      "angle_degrees": 0,
+      "transverse_like": {
+        "adiabatic_frequency": 0.02046257840544712,
+        "longitudinal_weight": 0.0
+      },
+      "longitudinal_like": {
+        "adiabatic_frequency": 0.03538072052177395,
+        "longitudinal_weight": 1.0
+      }
+    },
+    {
+      "wavenumber": 1.3,
+      "angle_degrees": 0,
+      "transverse_like": {
+        "adiabatic_frequency": 0.10461018934973998,
+        "longitudinal_weight": 1.3204390400042136e-31
+      },
+      "longitudinal_like": {
+        "adiabatic_frequency": 0.172784613059037,
+        "longitudinal_weight": 1.0
+      }
+    },
+    {
+      "wavenumber": 1.3,
+      "angle_degrees": 17,
+      "transverse_like": {
+        "adiabatic_frequency": 0.10237755839293036,
+        "longitudinal_weight": 0.0003276768010655362
+      },
+      "longitudinal_like": {
+        "adiabatic_frequency": 0.17404334489775705,
+        "longitudinal_weight": 0.9996723231989344
+      }
+    },
+    {
+      "wavenumber": 1.3,
+      "angle_degrees": 30,
+      "transverse_like": {
+        "adiabatic_frequency": 0.10093994111851658,
+        "longitudinal_weight": 3.962480327752608e-33
+      },
+      "longitudinal_like": {
+        "adiabatic_frequency": 0.17483310653028158,
+        "longitudinal_weight": 1.0
+      }
+    }
+  ],
+  "finite_hexagon": {
+    "all_lower": {
+      "sites": 19,
+      "lower_bonds": 42,
+      "dark_partners": 0,
+      "zero_load_energy_including_dark": -25.957427527495568,
+      "free_sheet_zero_modes": 3,
+      "smallest_positive_free_hessian": 0.6513174107487804,
+      "force_per_extension": 0.7513188404235457,
+      "loads": [
+        {
+          "extension": -0.02,
+          "excess_energy": 0.0001500267876863859,
+          "right_external_holding_force": -0.014990704283533374,
+          "left_external_holding_force": 0.01499070428353347,
+          "diagonal_span_change": 0.002790097839288741,
+          "lowest_constrained_hessian": 0.168240141146141
+        },
+        {
+          "extension": 0,
+          "excess_energy": 0.0,
+          "right_external_holding_force": -3.9720546451956367e-16,
+          "left_external_holding_force": 3.9720546451956367e-16,
+          "diagonal_span_change": 0.0,
+          "lowest_constrained_hessian": 0.16811226533820828
+        },
+        {
+          "extension": 0.02,
+          "excess_energy": 0.00015049572067482586,
+          "right_external_holding_force": 0.015061043788165463,
+          "left_external_holding_force": -0.015061043788165463,
+          "diagonal_span_change": -0.0028096688866208197,
+          "lowest_constrained_hessian": 0.1679731883348659
+        }
+      ]
+    },
+    "one_dark": {
+      "sites": 19,
+      "lower_bonds": 41,
+      "dark_partners": 1,
+      "zero_load_energy_including_dark": -24.339393538745675,
+      "free_sheet_zero_modes": 3,
+      "smallest_positive_free_hessian": 0.38533849035493245,
+      "force_per_extension": 0.5529508297548756,
+      "loads": [
+        {
+          "extension": -0.02,
+          "excess_energy": 0.0001102448782717147,
+          "right_external_holding_force": -0.01100716567388804,
+          "left_external_holding_force": 0.011007165673888026,
+          "diagonal_span_change": 0.0031001119880667005,
+          "lowest_constrained_hessian": 0.1686205181752895
+        },
+        {
+          "extension": 0,
+          "excess_energy": 0.0,
+          "right_external_holding_force": -3.9720546451956367e-16,
+          "left_external_holding_force": 3.9720546451956367e-16,
+          "diagonal_span_change": 0.0,
+          "lowest_constrained_hessian": 0.16811226533820828
+        },
+        {
+          "extension": 0.02,
+          "excess_energy": 0.00011093314669707866,
+          "right_external_holding_force": 0.011110406125123214,
+          "left_external_holding_force": -0.011110406125122901,
+          "diagonal_span_change": -0.003133338509605288,
+          "lowest_constrained_hessian": 0.16760586110977663
+        }
+      ]
+    }
+  }
+}

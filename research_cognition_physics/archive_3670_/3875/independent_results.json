@@ -1,0 +1,72 @@
+{
+  "DARM_force_ASD_free_mass_N_per_sqrtHz": 4.1452338484575303e-13,
+  "DARM_strain_ASD_per_sqrtHz_design": 3.3333333333333333e-23,
+  "minimum_sum_position_PSD_over_DARM_PSD": 0.25,
+  "cases": {
+    "two_arm_dipoles_opposed": {
+      "signed_position_ratios_to_darm": [
+        0.25,
+        -0.25,
+        -0.25,
+        0.25
+      ],
+      "CARM_over_DARM": 0.0,
+      "MICH_over_DARM": -0.5,
+      "force_ASDs_N_per_sqrtHz_free_case": [
+        1.0363084621143826e-13,
+        1.0363084621143826e-13,
+        1.0363084621143826e-13,
+        1.0363084621143826e-13
+      ],
+      "sum_position_PSD_over_DARM_PSD": 0.25,
+      "kinetic_energy_spectral_density_J_per_Hz": 5.181542310571913e-33,
+      "damped_loss_per_bandwidth_W_per_Hz_design": 1.0363084621143827e-33
+    },
+    "north_arm_dipole": {
+      "signed_position_ratios_to_darm": [
+        0.5,
+        -0.5,
+        0,
+        0
+      ],
+      "CARM_over_DARM": 0.5,
+      "MICH_over_DARM": -0.5,
+      "force_ASDs_N_per_sqrtHz_free_case": [
+        2.0726169242287652e-13,
+        2.0726169242287652e-13,
+        0.0,
+        0.0
+      ],
+      "sum_position_PSD_over_DARM_PSD": 0.5,
+      "kinetic_energy_spectral_density_J_per_Hz": 1.0363084621143826e-32,
+      "damped_loss_per_bandwidth_W_per_Hz_design": 2.0726169242287653e-33
+    },
+    "north_end_actuator": {
+      "signed_position_ratios_to_darm": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "CARM_over_DARM": 0.5,
+      "MICH_over_DARM": 0,
+      "force_ASDs_N_per_sqrtHz_free_case": [
+        4.1452338484575303e-13,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sum_position_PSD_over_DARM_PSD": 1,
+      "kinetic_energy_spectral_density_J_per_Hz": 2.0726169242287653e-32,
+      "damped_loss_per_bandwidth_W_per_Hz_design": 4.145233848457531e-33
+    }
+  },
+  "unobserved_mode_three_ports": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "lossless_mechanical_power_absorbed_W_per_Hz": 0,
+  "tolerance_in_each_signed_aux_ratio_to_separate_half_unit_gap_strictly_below": 0.25
+}

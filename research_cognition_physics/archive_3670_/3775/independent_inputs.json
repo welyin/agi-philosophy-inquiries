@@ -1,0 +1,49 @@
+{
+  "memory_dimension": 8,
+  "initial_address": 0,
+  "U_angle_radians": 0.7853981633974483,
+  "V_angle_radians": 0.7853981633974483,
+  "U_axis": "x",
+  "V_axis": "z",
+  "time_order": "left to right",
+  "word": [
+    "U",
+    "V",
+    "u",
+    "v"
+  ],
+  "probe_word": [
+    "U",
+    "V",
+    "u"
+  ],
+  "target_return_probabilities": [
+    1,
+    0,
+    0.4
+  ],
+  "temperature_K": 0.12,
+  "preparation_error_maximum": 0.01,
+  "boltzmann_J_K": 1.380649e-23,
+  "planck_J_s": 6.62607015e-34,
+  "main_word": [
+    "v",
+    "u",
+    "V",
+    "U"
+  ],
+  "main_probe_word": [
+    "v",
+    "u",
+    "V"
+  ],
+  "main_first_to_last_explanation": "U V U^-1 V^-1 as matrix product, rightmost factor acts first; lowercase is inverse",
+  "main_hidden_edges": [
+    "V6 (third step)",
+    "U5 (fourth step)"
+  ],
+  "main_three_step_observables": {
+    "X_axis_targets": "YXZ",
+    "Z_axis_targets": "XXX"
+  }
+}

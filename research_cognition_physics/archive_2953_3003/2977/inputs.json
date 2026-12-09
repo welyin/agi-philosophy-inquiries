@@ -1,0 +1,39 @@
+{
+  "round": 2977,
+  "study": "Kannan et al., Nature 583, 775-779 (2020)",
+  "sources": {
+    "publication": "https://www.nature.com/articles/s41586-020-2529-9",
+    "author_full_text": "https://arxiv.org/html/1912.12233v3",
+    "theory": "https://arxiv.org/abs/1711.08863"
+  },
+  "calibration_two_tap": {
+    "dark_GHz": 4.645,
+    "individual_tap_gamma_over_2pi_MHz": 2.0,
+    "tap_coordinates_A": [0, 2],
+    "tap_coordinates_B_braided": [1, 3],
+    "T1_chip_A_us": [31.5, 26.1],
+    "provenance": "Single-qubit relaxation with the other detuned, Eq. (4), Table S1. Frequency sweep combined nominally same-design chip A, 4.2-4.7 GHz, and chip B, 4.7-5.1 GHz. Two lifetimes at the dark frequency are both from chip A. The authors separately checked qubit B's fitted dark frequency and tap rate."
+  },
+  "two_tap_holdout": {
+    "abs_g_over_2pi_MHz": 2.0,
+    "provenance": "Chip A, Fig. 3b caption and main text. Separate two-qubit near-resonant spectroscopy. The text supplies rounded central values, no numerical uncertainty for these two 2 MHz values."
+  },
+  "countermodel_B_tap_coordinates": [3, 5],
+  "proposed_chip_A_test_frequencies_GHz": [4.32, 4.69],
+  "illustrative_bounds_not_reported_errors": {
+    "tap_rate_relative": 0.05,
+    "common_step_phase_rad": 0.05,
+    "lower_lifetime_fraction": 0.90,
+    "exchange_readout_over_2pi_MHz": 0.10
+  },
+  "three_tap_chip_C": {
+    "dark_frequencies_GHz": [4.51, 5.23],
+    "resonant_abs_g_over_2pi_MHz": 0.735,
+    "population_period_ns": 680,
+    "selected_entangling_time_ns": 170,
+    "readout_corrected_Bell_fidelity": 0.94,
+    "minimum_residual_exchange_over_2pi_MHz_near_4_95_GHz": 0.070,
+    "provenance": "Main text, Fig. 4 caption, Methods Entangling Pulse Sequence. Exchange spectrum involved a fit; time-domain population oscillations are a second port. The 170 ns pulse was chosen from the measured interaction. The corrected maximum-likelihood state tomography has no separately quoted confidence interval here."
+  },
+  "h_J_s": 6.62607015e-34
+}

@@ -1,0 +1,37 @@
+{
+  "provenance": "Factual extracts of IGS/DLR release 2446 (identifier and assignment) and USCG NAVCEN GPS Operational Advisory section 1 (clock in use that day). The clock field gives a technology class, not unit serial number, intraday telemetry, oscillator lock, or a bare atomic frequency measurement.",
+  "igs": {
+    "url": "https://files.igs.org/pub/station/general/igs_satellite_metadata.snx",
+    "terms": "https://igs.org/wp-content/uploads/2020/09/IGS-Data-and-Product-Disclaimer-and-Terms-of-Use-200805.pdf",
+    "definition": "https://doi.org/10.57677/metadata-sinex",
+    "release": 2446,
+    "sha256": "189274f65f8a512f5ccca9a7e86966d1e727bb3645fe9247d8e03244f255b96c",
+    "identifier_fields": ["SVN", "COSPAR", "NORAD", "block"],
+    "identifier": [
+      ["G063", "2011-036A", "37753", "GPS-IIF"],
+      ["G073", "2015-062A", "41019", "GPS-IIF"],
+      ["G064", "2014-008A", "39533", "GPS-IIF"]
+    ],
+    "prn_fields": ["SVN", "start", "stop", "PRN"],
+    "prn": [
+      ["G063", "2011:197:00000", "2024:103:00000", "G01"],
+      ["G073", "2015:304:00000", "0000:000:00000", "G10"],
+      ["G064", "2014:052:00000", "0000:000:00000", "G30"]
+    ]
+  },
+  "advisory_definition": "https://www.navcen.uscg.gov/gps-operational-advisory-tutorial",
+  "advisories": [
+    {
+      "date": "2016-12-20",
+      "url": "https://navcen.uscg.gov/sites/default/files/gps/opsadvisory/2016/355.OA1",
+      "sha256": "9567e99b9353fe96c8aa3928fa983060ff5bd563f022eafc1b28d754d75d07d6",
+      "clock_by_prn": {"G01":"RB","G10":"RB","G30":"RB","G08":"CS","G24":"CS"}
+    },
+    {
+      "date": "2021-12-20",
+      "url": "https://navcen.uscg.gov/sites/default/files/gps/opsadvisory/2021/354.OA1",
+      "sha256": "4605bf669d35467ef0ac1e465a8b72d47a1d88a9808159d1db7cb027d60133cd",
+      "clock_by_prn": {"G01":"RB","G10":"RB","G30":"RB","G08":"CS","G24":"RB"}
+    }
+  ]
+}

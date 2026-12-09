@@ -1,0 +1,24 @@
+{
+  "source": "https://arxiv.org/abs/2003.08945v2",
+  "journal": "https://doi.org/10.1038/s41586-020-2910-8",
+  "previous": "../../archive_3042_3092/research_note_3064.md",
+  "onsite_Hz": 1170,
+  "onsite_error_Hz": 10,
+  "hopping_Hz": 105,
+  "hopping_error_Hz": 1,
+  "gradient_Hz_per_site": 57,
+  "detuning": "delta=(U+4*J^2/U)/2, retuned for each setting",
+  "time_s": 0.003,
+  "initial": "exactly two indistinguishable atoms at center site x=0; other sites initially empty",
+  "potentials": "x even (including center) low; matter sites x odd have +delta. Both potentials also contain x*gradient.",
+  "model": "flat 1D BH; compare hard wall at |x|=1 to uniform continuation; no other pairs, trap curvature, atom losses or imaging noise",
+  "large_radius": 34,
+  "grid_radius": 26,
+  "grid_counts": [
+    5,
+    5
+  ],
+  "steps": 96,
+  "taylor_degree": 16,
+  "units": "atomic steps x; probability dimensionless; dipole in atom-sites"
+}

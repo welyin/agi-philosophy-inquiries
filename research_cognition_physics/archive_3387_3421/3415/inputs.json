@@ -1,0 +1,20 @@
+{
+  "J": 1,
+  "internal_hopping": 1,
+  "search_bracket_tan_theta": [0.15, 0.18],
+  "thermodynamic_mesh_per_axis": [36, 60],
+  "heavy_weight_sum": -2,
+  "free_rotor_inertia_per_site": 20,
+  "alternative_occupation_scale": 0.5,
+  "state": "At each signed internal standing wave and folded k, each paired upper/lower orbital contains exactly one electron. Both heavy upper bands are filled. Each light pair occupies its lower member with the same probability p, independently. All -2 countercharges per original site remain in place.",
+  "paths": "Shared fixed-budget straight one- and three-link transfers of round 3414. Charge, lattice spacing, and hbar are one. No bare electric, magnetic, or restoring term.",
+  "pulse": {
+    "amplitude": 0.002,
+    "duration": 48,
+    "frequencies": [2.0, 8.3],
+    "quadrature_folded_bins": [24, 40],
+    "midpoint_steps": [1024, 2048],
+    "shape": "A_y(t)=amplitude*sin(pi*t/duration)^2*cos(frequency*t), from 0 to duration, zero before and after"
+  },
+  "previous": ["../3414/proof.md", "../3413/proof.md", "../3411/proof.md", "../3408/proof.md"]
+}

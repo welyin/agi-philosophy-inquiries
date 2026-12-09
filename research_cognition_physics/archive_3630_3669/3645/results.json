@@ -1,0 +1,73 @@
+{
+  "cryogenic_endpoints": [
+    {
+      "phase": "liquid",
+      "ortho_equilibrium": 0.0006573904268103412,
+      "old_rate_per_1000h": 13.86003566897244,
+      "forward_ortho": 0.1394403758222444,
+      "forward_if_old_rate_varied_by_training_envelope": [
+        0.13420824086337763,
+        0.1450980988492486
+      ],
+      "Raman_minus_forward": -0.028440375822244388,
+      "new_microwave_fit_predicted_ortho": 0.11329475858141613,
+      "Raman_end_inferred_rate_per_1000h": 18.23467001826626,
+      "relative_rate_factor": 1.3156293716535687,
+      "relative_rate_box_Raman_width_only": [
+        1.211553412019297,
+        1.4359243834033868
+      ],
+      "ideal_rotational_energy_released_J_mol_from_Raman_end": 904.3116700137105,
+      "ideal_rotational_energy_released_J_mol_forward": 863.9998145973603
+    },
+    {
+      "phase": "supercritical",
+      "ortho_equilibrium": 0.11686123311597095,
+      "old_rate_per_1000h": 5.2503787628535346,
+      "forward_ortho": 0.48043953452428195,
+      "forward_if_old_rate_varied_by_training_envelope": [
+        0.472758782922956,
+        0.48841632364854015
+      ],
+      "Raman_minus_forward": -0.02843953452428194,
+      "new_microwave_fit_predicted_ortho": 0.46404806030265827,
+      "Raman_end_inferred_rate_per_1000h": 6.233810748430427,
+      "relative_rate_factor": 1.1873068648941445,
+      "relative_rate_box_Raman_width_only": [
+        1.0851970271130003,
+        1.2976984308892578
+      ],
+      "ideal_rotational_energy_released_J_mol_from_Raman_end": 420.95187912989485,
+      "ideal_rotational_energy_released_J_mol_forward": 380.6432074141507
+    }
+  ],
+  "liquid_calibrated_supercritical_prediction": 0.434673296705575,
+  "liquid_calibrated_supercritical_box": [
+    0.4197911209867237,
+    0.4486020033615218
+  ],
+  "gas": {
+    "normal_at_294K": {
+      "ortho": 0.7491619747747127,
+      "para": 0.2508380252252873,
+      "U_ortho_minus_para_J_mol": 83.37192558584756,
+      "Cv_equilibrium_J_mol_K": 20.491796676723474,
+      "Cv_same_composition_but_frozen_J_mol_K": 20.48997915371511,
+      "Cv_normal_fixed_3to1_J_mol_K": 20.488631187027565,
+      "conversion_part_Cv_J_mol_K": 0.001817523008364116
+    },
+    "equilibrium_at_77K": {
+      "ortho": 0.49416432559396645,
+      "para": 0.5058356744060335,
+      "U_ortho_minus_para_J_mol": 1389.6670002372603,
+      "Cv_equilibrium_J_mol_K": 23.49521063127315,
+      "Cv_same_composition_but_frozen_J_mol_K": 13.702865793025726,
+      "Cv_normal_fixed_3to1_J_mol_K": 13.100515915226667,
+      "conversion_part_Cv_J_mol_K": 9.792344838247423
+    },
+    "paper_rigid_model_para_at_77K": 0.5208590819241836,
+    "rotational_heat_released_normal_to_eq_at_77K_J_mol": 354.3618182045609,
+    "rotational_heat_absorbed_clean_tube_18h_J_mol": 1.167206958201867,
+    "max_ortho_fraction_change_if_J_cut_from_10_to_8": 4.356648375392069e-11
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "round": 3837,
+  "date": "2026-12-08",
+  "status": "ACCEPTED_CONDITIONAL_SCOPE",
+  "new_axioms": 0,
+  "scope": "双棒驱动的复数扫频、消去平滑背景后的独立反向相位，以及真实温度和相控的跨日留出。",
+  "python_checks": [
+    {
+      "interpreter": "D:/workspace/agi-soca/.venv/Scripts/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "check.py --check --source-xml <ETH Source_Data.xml>",
+        "independent_check.py --check --source-xml <ETH Source_Data.xml>"
+      ]
+    },
+    {
+      "interpreter": "C:/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "check.py --check --source-xml <ETH Source_Data.xml>",
+        "independent_check.py --check --source-xml <ETH Source_Data.xml>"
+      ]
+    }
+  ],
+  "sha256": {
+    "archive_3670_/3835/results.json": "e1215eaf3799445d32fd9fdb6320d90cb5630a61fc12ef9dd0b0d12c6aad7153",
+    "archive_3670_/3837/check.py": "19fbfc8b8256b1cea98c379ddbd99f3d0d032cf5a307e1ee7b4c661edaf47fbe",
+    "archive_3670_/3837/independent_check.py": "5bfdeba812806d108cbe9f67f0f4e8ac8574515e1f2f720cabfbe858012e4b9b",
+    "archive_3670_/3837/independent_inputs.json": "3a8dfd3d1c558494cb7496282aa026e5cd5aeb6c4cd8cd6753b4198f31fb0dff",
+    "archive_3670_/3837/independent_protocol.md": "2747c368ed312f5cfc01b4acab2d3da7682b8cde4f8f1de8a9ba1347d7751879",
+    "archive_3670_/3837/independent_results.json": "db30ebd5a0eb4fabb77f020a85f6bd67d530ef24d66edff10959acba56ba41a8",
+    "archive_3670_/3837/independent_review.md": "fad443c1c7c92c22c3c4972e121d33beb006697267040826720c7db4a75f2aef",
+    "archive_3670_/3837/inputs.json": "802a39fc4c67b4c17322edb1120ae60a7cd7eabccd4602269e5d32b2a2bd5074",
+    "archive_3670_/3837/proof.md": "c84aa7cc5f5d568d68c7f25eb681a69ab763a924957bf42879549f85f68f20d6",
+    "archive_3670_/3837/protocol.md": "a080c90700bd9e684d038cdebb66c3740917a87b316cb3d24e5b4b09e0dfd9ed",
+    "archive_3670_/3837/results.json": "7feaebb69033b01b2440e646252c09ccb10f260bbfe32ec3986bc7f81f387f6d",
+    "archive_3670_/research_note_3835.md": "aa155c52d2387699354bf4eeb835d2609eabb089650bb533c61de4b0721b84d8",
+    "archive_3670_/research_note_3837.md": "eef05b4b66c0fb31b5f676e61cf1d2fed8f6587a0973acc1cdb581289ebe614f"
+  }
+}

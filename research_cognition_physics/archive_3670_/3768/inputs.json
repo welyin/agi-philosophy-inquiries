@@ -1,0 +1,50 @@
+{
+  "source": "https://doi.org/10.1088/1367-2630/17/10/103030",
+  "author_copy": "https://arxiv.org/pdf/1502.04446",
+  "experiment": {
+    "T_ns": 50,
+    "gate_lag_ns": 13.6,
+    "dc_wait_us": 1.9,
+    "count_wait_ms": 750,
+    "bath_mK": 180,
+    "group": 22,
+    "repetitions_per_voltage": 12,
+    "first_window": 50,
+    "P1_first_window_lower": 0.99,
+    "counts_per_position_bin": 2000,
+    "resets_per_bin": 200,
+    "mean_count": [
+      0.998,
+      0.004
+    ],
+    "mean_dc": [
+      1,
+      0.006
+    ],
+    "voltage_points_count": 30,
+    "voltage_points_dc": 100,
+    "mean_error_level": "95% intervals; reviewed article states these are plateau averages",
+    "sensor_area_pC_per_e": 1.15,
+    "sigma_area_pC": [
+      0.37,
+      0.37,
+      0.33,
+      0.37,
+      0.37
+    ],
+    "charging_C_est_fF": 1.8,
+    "source_est_e2_over_C_ueV": 87,
+    "source_est_back_voltage_50_mV": 4.3,
+    "gate_shift_mV": -7
+  },
+  "models": {
+    "p0_p1_p2": [
+      0.004,
+      0.994,
+      0.002
+    ],
+    "deviation_threshold_e": 11,
+    "planned_detection_probability": 0.95
+  },
+  "e_C": 1.602176634e-19
+}

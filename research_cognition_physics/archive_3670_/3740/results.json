@@ -1,0 +1,145 @@
+{
+  "unique_delays": 21,
+  "normalization_by_time": [
+    6.09093082,
+    6.22536069,
+    5.33765764,
+    5.14940184,
+    5.09667494,
+    4.53019678,
+    4.13942606,
+    2.8029802,
+    3.83863863,
+    2.85042409,
+    3.1254039,
+    2.99395985,
+    3.77178543,
+    3.08723113,
+    0.692619935,
+    0.997710715,
+    1.04779137,
+    0.295624282,
+    0.789316944,
+    0.778141616,
+    0.734412037
+  ],
+  "central_ratio_by_time": [
+    0.899761179,
+    0.389530462,
+    -0.341332477,
+    -0.892317332,
+    -0.855547073,
+    -0.00725947292,
+    0.804882906,
+    -1.06379337,
+    -0.615811157,
+    0.264133792,
+    0.822050227,
+    0.91697275,
+    0.227293717,
+    -0.218913135,
+    -1.51091802,
+    -0.687191258,
+    -0.03988953,
+    1.90410586,
+    1.44141074,
+    0.547809182,
+    -0.595804447
+  ],
+  "training_harmonic_coefficients": [
+    0.0320774637,
+    -0.971602647
+  ],
+  "time_window_data": {
+    "early": {
+      "mean_same_plus_different_minus_two": 5.22423554,
+      "correct_difference_signs": 7,
+      "prediction_signed_mean": 3.18909542,
+      "observed_signed_mean": 3.14960751,
+      "locally_finite_ratio_intervals_at_one_box": 7
+    },
+    "middle": {
+      "mean_same_plus_different_minus_two": 3.21006046,
+      "correct_difference_signs": 7,
+      "prediction_signed_mean": 1.93357933,
+      "observed_signed_mean": 1.8494741,
+      "locally_finite_ratio_intervals_at_one_box": 7
+    },
+    "late": {
+      "mean_same_plus_different_minus_two": 0.762230985,
+      "correct_difference_signs": 5,
+      "prediction_signed_mean": 0.547552267,
+      "observed_signed_mean": 0.333920441,
+      "locally_finite_ratio_intervals_at_one_box": 6
+    }
+  },
+  "smallest_common_error_box_multipliers": {
+    "early": {
+      "relaxed_amplitude": 0.640335381,
+      "registered_h": 0.640335381
+    },
+    "middle": {
+      "relaxed_amplitude": 0.427929418,
+      "registered_h": 0.427929418
+    },
+    "late": {
+      "relaxed_amplitude": 0.549799592,
+      "registered_h": 1.07653064
+    },
+    "early_middle": {
+      "relaxed_amplitude": 0.692484712,
+      "registered_h": 0.692484712
+    },
+    "all": {
+      "relaxed_amplitude": 1.60936744,
+      "registered_h": 1.60936744
+    }
+  },
+  "frequency_sensitivity_MHz": {
+    "8.0": {
+      "registered_h": 2.16116566,
+      "relaxed_amplitude": 2.16116566
+    },
+    "8.2": {
+      "registered_h": 1.12597368,
+      "relaxed_amplitude": 1.06684861
+    },
+    "8.25": {
+      "registered_h": 1.08742439,
+      "relaxed_amplitude": 0.954856298
+    }
+  },
+  "one_box_frequency_free_min_h": 0.0272002119,
+  "one_box_min_h_from_time_us": 1.06666667,
+  "saturated_ledger": {
+    "common_read_given_herald_range": [
+      0.00100852369,
+      0.00478028348
+    ],
+    "common_read_given_no_herald_range": [
+      0.000996215932,
+      0.000999991468
+    ],
+    "max_abs_required_cosine": 0.919780986,
+    "channels": [
+      {
+        "label": "phase",
+        "ZZ_matching": 1.0,
+        "XX_at_reference": 0.55,
+        "reproduced_S6_rows": 55
+      },
+      {
+        "label": "replace",
+        "ZZ_matching": 0.775,
+        "XX_at_reference": 0.55,
+        "reproduced_S6_rows": 55
+      }
+    ],
+    "independent_ZZ_threshold": {
+      "accepted_pairs": 65,
+      "max_mismatches_for_phase": 6,
+      "worst_phase_error": 0.0432868911,
+      "worst_replacement_error": 0.0481252462
+    }
+  }
+}

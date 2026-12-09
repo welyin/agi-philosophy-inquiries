@@ -1,0 +1,128 @@
+{
+  "material": "fused silica (SiO2)",
+  "scattered_power_provenance": "Model estimate sigma times inferred focal intensity. Mechanical heating rates are fits to experimental ring-up trajectories.",
+  "reference": {
+    "cross_section_m2": 1.1222965812046504e-17,
+    "mass_kg": 1.1381495169484582e-18,
+    "scattered_uW": 3.531728510432072,
+    "events_per_s": 18916997518840.49,
+    "per_event_y_impulse_second_moment_SI": 1.5512750025694288e-55,
+    "power_into_y_W": 1.2891744422703156e-24,
+    "rate_kphonons_s": 12.970729387466724
+  },
+  "SI_nominal": {
+    "small": {
+      "cross_section_m2": 1.5761417556915196e-17,
+      "mass_kg": 1.3487862680418683e-18,
+      "scattered_uW": 4.959923132870304,
+      "events_per_s": 26566836414803.668,
+      "per_event_y_impulse_second_moment_SI": 1.5512750025694288e-55,
+      "power_into_y_W": 1.5277612993297785e-24,
+      "rate_kphonons_s": 15.495177081894056
+    },
+    "large": {
+      "cross_section_m2": 9.913105250452901e-17,
+      "mass_kg": 3.3825977608655748e-18,
+      "scattered_uW": 31.195315949692123,
+      "events_per_s": 167091471690607.25,
+      "per_event_y_impulse_second_moment_SI": 1.5512750025694288e-55,
+      "power_into_y_W": 3.831446147322115e-24,
+      "rate_kphonons_s": 38.24325991644374
+    },
+    "low": {
+      "cross_section_m2": 7.274197019710679e-17,
+      "mass_kg": 2.897597299677068e-18,
+      "scattered_uW": 9.97393492409511,
+      "events_per_s": 53423387911858.76,
+      "per_event_y_impulse_second_moment_SI": 1.5512750025694288e-55,
+      "power_into_y_W": 1.4300532070048603e-24,
+      "rate_kphonons_s": 21.474848322164185
+    },
+    "high": {
+      "cross_section_m2": 7.274197019710679e-17,
+      "mass_kg": 2.897597299677068e-18,
+      "scattered_uW": 26.161140784511762,
+      "events_per_s": 140126919113072.16,
+      "per_event_y_impulse_second_moment_SI": 1.5512750025694288e-55,
+      "power_into_y_W": 3.750959231488158e-24,
+      "rate_kphonons_s": 35.648053125944585
+    }
+  },
+  "fixed_sphere_power_holdout": {
+    "optical_energy_ratio": 2.622950819672131,
+    "transfer_factor_phonon": 1.6599909154726018,
+    "predicted_high_from_low_kphonons_s": 32.203823760168476,
+    "held_out_minus_predicted_kphonons_s": 5.796176239831524,
+    "predicted_low_width_only": 0.1659990915472602,
+    "held_out_residual_interval_at_reported_width_multiple": [
+      4.864178056737003,
+      6.728174422926049
+    ],
+    "measured_energy_ratio": 3.095040262604504,
+    "necessary_transfer_gain_ratio": 1.1799841001179672,
+    "gain_ratio_width_box": [
+      1.1495022337293128,
+      1.2111010053897182
+    ],
+    "per_setting_symmetric_relative_gain_tolerance_to_fit": 0.0825621159843448,
+    "high_minus_predicted_W": 6.09885221426164e-25,
+    "required_constant_background_W": -3.757878637070304e-25,
+    "max_constant_background_W_in_two_width_box": -3.153629228991402e-25,
+    "if_trap_frequency_alone_implies_intensity_high_kphonons_s": 30.653930348258704
+  },
+  "finite_displacement_optical_check": {
+    "separation_nm": 53.2,
+    "conditional_single_scatter_visibility": 0.9803649041015434,
+    "inferred_second_moment_in_hbark_squared": 0.3978902314724865,
+    "exact_second_moment": 0.4,
+    "absolute_truncation_bound": 0.002114915228804862
+  },
+  "different_sphere_size_holdout": {
+    "optical_energy_ratio": 2.5078827098205414,
+    "transfer_factor_phonon": 2.468075047759898,
+    "predicted_high_from_low_kphonons_s": 51.58276849818186,
+    "held_out_minus_predicted_kphonons_s": -22.182768498181865,
+    "predicted_low_width_only": 0.4936150095519796,
+    "held_out_residual_interval_at_reported_width_multiple": [
+      -23.769998517285828,
+      -20.59553847907791
+    ],
+    "measured_energy_ratio": 1.4293872511189998,
+    "necessary_transfer_gain_ratio": 0.5699577757451358,
+    "gain_ratio_width_box": [
+      0.547840989391128,
+      0.5929376562007636
+    ],
+    "per_setting_symmetric_relative_gain_tolerance_to_fit": 0.2739196116601014,
+    "high_minus_predicted_W": -2.2224068524752673e-24
+  },
+  "separate_SLD_apparatus": {
+    "nominal_K_s_from_x": [
+      0.08,
+      0.1448,
+      0.43200000000000005
+    ],
+    "from_x_width_box_K_s": [
+      [
+        0.06,
+        0.1
+      ],
+      [
+        0.1086,
+        0.18100000000000002
+      ],
+      [
+        0.324,
+        0.54
+      ]
+    ],
+    "published_shared_yz_width_box_K_s": [
+      0.31,
+      0.5900000000000001
+    ],
+    "nominal_shape_overlap_at_two_widths": [
+      false,
+      true
+    ]
+  }
+}

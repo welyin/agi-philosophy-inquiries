@@ -1,0 +1,89 @@
+{
+  "gap_parameter": 0.1767647306980556,
+  "L0": 1.632993161855452,
+  "g": 0.1,
+  "hbar": 1.0,
+  "empty_at_L0_ZP_energy_forceout_stiffness": [
+    0.9713400911956672,
+    0.3412005021506173,
+    0.4919008998656949
+  ],
+  "empty_total_calibration_length_and_stiffness": [
+    1.632993161855452,
+    1.0
+  ],
+  "passive_linear_spring": {
+    "k": 0.5080991001343051,
+    "rest_length": 0.9614696302049763
+  },
+  "empty_offcenter_response": [
+    {
+      "amplitude": 0.01,
+      "minus_plus_hold_forces": [
+        -0.010048361820466478,
+        0.009952437374802448
+      ],
+      "even_part": -4.7962222832015344e-05,
+      "third_derivative_estimate": -0.9592444566403069
+    },
+    {
+      "amplitude": 0.02,
+      "minus_plus_hold_forces": [
+        -0.020195083171915373,
+        0.01981131147921883
+      ],
+      "even_part": -0.000191885846348272,
+      "third_derivative_estimate": -0.95942923174136
+    }
+  ],
+  "sectors": {
+    "vacuum": {
+      "minimum_length": 1.632993161855452,
+      "tangent_stiffness": 1.0,
+      "hold_force_at_initial_L0": 0.0,
+      "released_mechanical_work_or_dissipation": 0.0,
+      "line_energies": {
+        "photon_line": 0.06123724356957946,
+        "mode3_minus_mode1": 0.061237243569579464,
+        "mode3_plus_mode1": 0.43538037136297425
+      },
+      "comparison_exactly_quadratic_vacuum_curve_length": 1.632993161855452
+    },
+    "one_in_mode1": {
+      "minimum_length": 1.6450788747278162,
+      "tangent_stiffness": 1.009721351334237,
+      "hold_force_at_initial_L0": -0.012275498135715166,
+      "released_mechanical_work_or_dissipation": 7.40327109494121e-05,
+      "line_energies": {
+        "photon_line": 0.06078735891404924,
+        "mode3_minus_mode1": 0.06048594011046052,
+        "mode3_plus_mode1": 0.43433549820837536
+      },
+      "comparison_exactly_quadratic_vacuum_curve_length": 1.6450109582452868
+    },
+    "photon_and_mode1": {
+      "minimum_length": 1.6807369697201895,
+      "tangent_stiffness": 1.018406205841875,
+      "hold_force_at_initial_L0": -0.04977549813571517,
+      "released_mechanical_work_or_dissipation": 0.001178879904206953,
+      "line_energies": {
+        "photon_line": 0.059497709517657656,
+        "mode3_minus_mode1": 0.05834575888277707,
+        "mode3_plus_mode1": 0.4313645115298991
+      },
+      "comparison_exactly_quadratic_vacuum_curve_length": 1.679746749004695
+    },
+    "one_in_mode3": {
+      "minimum_length": 1.7027043573417,
+      "tangent_stiffness": 1.0387837650981377,
+      "hold_force_at_initial_L0": -0.07500000000000002,
+      "released_mechanical_work_or_dissipation": 0.00258327017993909,
+      "line_energies": {
+        "photon_line": 0.058730101657883955,
+        "mode3_minus_mode1": 0.0570816822767731,
+        "mode3_plus_mode1": 0.4296135325097511
+      },
+      "comparison_exactly_quadratic_vacuum_curve_length": 1.700703110360533
+    }
+  }
+}

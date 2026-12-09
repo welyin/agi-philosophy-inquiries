@@ -1,0 +1,40 @@
+{
+  "study": "Westphal et al. Nature 591, 225–228 (2021), preprint v2 Table I, charge measurements and drive characterization",
+  "publication": "https://www.nature.com/articles/s41586-021-03250-7",
+  "methods": "https://arxiv.org/pdf/2009.09546",
+  "charges_thousand_e": [
+    34.7,
+    25,
+    44.4,
+    78.8,
+    38.8,
+    52.8
+  ],
+  "accuracy_thousand_e": [
+    0.7,
+    2.6,
+    9.4,
+    0.4,
+    3.9,
+    1.1
+  ],
+  "ms_kg": 0.0000921,
+  "mt_kg": 0.0000907,
+  "source_radius_m": 0.00107,
+  "test_radius_model_m": 0.00104,
+  "mean_spacing_m": 0.0042,
+  "peak_modulation_m": 0.0016,
+  "G": 6.6743e-11,
+  "epsilon0": 8.8541878188e-12,
+  "e": 1.602176634e-19,
+  "design": {
+    "applied_bias_V": 0.1,
+    "unknown_contact_example_V": 0.017,
+    "unknown_charge_independent_background_fN": [
+      2,
+      -1.2
+    ],
+    "holdout_charge_thousand_e": 52.8
+  },
+  "conditions": "Ideal separated conducting spheres in vacuum with net charge on test, voltage source on source, shield removed, fixed charge-independent offsets and path. Numerical bias scan is a design with charge settings informed by published checks, not a recovered data series."
+}

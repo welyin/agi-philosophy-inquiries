@@ -1,0 +1,80 @@
+{
+  "scope": "Synthetic finite band n=0, +/-1,+/-2,+/-3 in a prescribed closed strain cycle",
+  "strain": {
+    "amplitude": 0.03,
+    "drive_frequency": 0.8848619576,
+    "cycles": 18,
+    "time": 127.8135358364,
+    "frozen_steps_per_period": 65536
+  },
+  "mode1": {
+    "low_high": [
+      0.3985494341,
+      1.2834113917
+    ],
+    "vacuum_electric_weights": [
+      0.0041807755,
+      0.5503564632
+    ],
+    "difference_frequency_matrix_squared": 0.0092036673,
+    "beta": 2.0,
+    "thermal_absorption_emission_weights_one_real_mode": [
+      0.0081774556,
+      0.0013932751
+    ],
+    "thermal_emission_to_absorption": 0.1703800217,
+    "correlated_and_anticorrelated_single_side_weights": [
+      0.0092036673,
+      0.0046018336
+    ]
+  },
+  "whole_seven_real_sectors_mean_drive_work": {
+    "vacuum": 0.000382037,
+    "true_thermal": 0.0451571519,
+    "upper_loaded": -0.0586246899,
+    "lower_loaded_same_energy": 0.191149438,
+    "both_marginals_half": 0.0004990432
+  },
+  "mean_work_absolute_numerical_bounds": {
+    "vacuum": 0.0099847,
+    "true_thermal": 0.0140788639,
+    "upper_loaded": 0.0127609855,
+    "lower_loaded_same_energy": 0.0189249122,
+    "both_marginals_half": 0.0127609855
+  },
+  "thermal_TPM_mean_work_sampling": {
+    "individual_single_shot_variance_upper_bounds": {
+      "vacuum": 0.0668822517,
+      "true_thermal": 0.1651650021,
+      "upper_loaded": 0.1881417601,
+      "lower_loaded_same_energy": 0.890836657
+    },
+    "independent_shots_per_load": 2000000,
+    "absolute_statistical_width": 0.015,
+    "three_load_failure_bound": 0.0027647632
+  },
+  "TPM_variance_correlated_minus_anticorrelated_full_band": 0.0489583708,
+  "absolute_numerical_bound_on_variance_difference": 0.0049628072,
+  "independent_mesh_check_and_error_bounds": {
+    "0": {
+      "operator_G_error_bound": 0.0013789728,
+      "phase_space_propagator_error_bound": 0.0005720964,
+      "coarsened_measured_G_change": 2.3e-09
+    },
+    "1": {
+      "operator_G_error_bound": 0.0013881428,
+      "phase_space_propagator_error_bound": 0.0005370019,
+      "coarsened_measured_G_change": 2e-09
+    },
+    "2": {
+      "operator_G_error_bound": 0.0015051488,
+      "phase_space_propagator_error_bound": 0.0004860278,
+      "coarsened_measured_G_change": 1.8e-09
+    },
+    "3": {
+      "operator_G_error_bound": 0.0017543152,
+      "phase_space_propagator_error_bound": 0.0004576914,
+      "coarsened_measured_G_change": 1.3e-09
+    }
+  }
+}

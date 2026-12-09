@@ -1,0 +1,14 @@
+{
+  "physical_ports": "../3697/inputs.json",
+  "ring_spectra": "../3697/results.json",
+  "loss_and_rails": "../3695/inputs.json",
+  "addressable_port": "../3698/results.json",
+  "single_particle_basis": ["R","A","B"],
+  "allowed_controls": ["RA","AB","BR"],
+  "reserved_pulses": [["BR",0.25],["AB",0.5],["RA",0.25],["AB",0.5],["RA",0.25],["BR",0.5]],
+  "initial_mode": "one excitation in the nondegenerate upper RA eigenmode",
+  "preparation_trace_distance_per_ready_start": 0.02,
+  "extra_channel_trace_distance_per_ready_start": 0.02,
+  "read_probability_halfwidth": 0.02,
+  "count_observable": "one quantum in B and zero in R,A, all ready starts retained"
+}

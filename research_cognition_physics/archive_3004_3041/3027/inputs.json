@@ -1,0 +1,46 @@
+{
+  "round": 3027,
+  "convention": "Positive p denotes compression. Coefficients in cm^-1/GPa are magnitudes of redshifts. Each [value, half_width] is propagated as a separate interval, not a common confidence level.",
+  "r1_zero_nm": 694.24,
+  "fujishiro_1988": {
+    "url": "https://doi.org/10.1299/jsmec1988.31.136",
+    "r1_basal_nm_per_GPa": [0.1417, 0.0020],
+    "r1_axial_nm_per_GPa": [0.0779, 0.0032],
+    "r2_basal_cm_per_GPa": [2.062, 0.102],
+    "r2_axial_cm_per_GPa": [2.112, 0.094],
+    "provenance": "R1 from experimenters' abstract for two single-crystal cuts, leveraging a mechanical press and a finite-element stress correction. R2 is the later tabulation in Cook and Michaels, Table 2; treated as a check on the published data reduction once, not another independent experiment."
+  },
+  "piermarini_1975": {
+    "url": "https://doi.org/10.1063/1.321957",
+    "author_pdf": "https://physics.byu.edu/docs/publication/2242",
+    "kbar_per_angstrom": [2.740, 0.016],
+    "provenance": "25 Celsius, NaCl x-ray compression and Decker equation of state included in 95% slope estimate. Includes variation up to 195 kbar; use published wavelength-slope relation at low load. Same paper's alternative fit is not counted twice."
+  },
+  "grasset_2001": {
+    "url": "https://doi.org/10.1080/08957950108201020",
+    "r1_hydro_cm_per_GPa": [7.68, 0.15],
+    "r2_hydro_cm_per_GPa": [7.79, 0.15],
+    "provenance": "Hydrostatic pressure from pure-water melting and temperature calibration over 0–1 GPa and 250–300 K. Positive magnitudes. Parenthesized half widths are Cook and Michaels' Table 1 estimates from the paper, listed there at 95%; not raw slope standard deviations."
+  },
+  "sinclair_2004": {
+    "url": "https://doi.org/10.1016/S0266-3538(03)00257-4",
+    "r2_axial_cm_per_strain": [877, 82],
+    "axial_young_GPa": [411, 24],
+    "provenance": "Uniaxial single-crystal sapphire fibre calibration, including tension and compression up to stress magnitude 0.55 GPa. Two reported inputs reproduced explicitly in Cook and Michaels §3.2.3. The embedded-fibre application uses other stress conditions."
+  },
+  "he_clarke_1995": {
+    "url": "https://doi.org/10.1111/j.1151-2916.1995.tb08493.x",
+    "r2_a_m_c_reported_cm_per_GPa": [2.65, 2.80, 2.16],
+    "provenance": "He and Clarke results as specified in Cook and Michaels Table 2. Use reported point coefficients, not the table's second set of redigitized slopes. No coefficient error claimed for these three printed centres."
+  },
+  "numerical_provenance": {
+    "cook_michaels_2017": "https://doi.org/10.6028/jres.122.043",
+    "direct_pdf": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=923887",
+    "items": "page 12, wavelength conversion and Table 1; page 13, Table 2 including independently refitted entries and presence of basal anisotropy; page 15, §3.2.3, fibre strain response and mechanical modulus. Page numbers are printed page numbers."
+  },
+  "conjugate_example": {
+    "planck_J_s": 6.62607015e-34,
+    "light_m_per_s": 299792458,
+    "gauge_length_m": 0.001
+  }
+}

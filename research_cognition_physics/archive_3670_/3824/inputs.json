@@ -1,0 +1,35 @@
+{
+  "network": "../3692/inputs.json",
+  "ring": "../3706/inputs.json",
+  "impedance": "../3705/inputs.json",
+  "modes": "../3761/check.py",
+  "weak_link": "../3758/inputs.json",
+  "old_six_link": "../3706/results.json",
+  "trials": "../3771/inputs.json",
+  "known_standards": [
+    -1,
+    1
+  ],
+  "candidate_charges": [
+    -1,
+    0,
+    1
+  ],
+  "p_support_half_width": 0.125,
+  "checkpoint_site": 3,
+  "ideal_impulse_spacing_ns": 1.25,
+  "registered_displacement_delay_ps": [
+    0,
+    1,
+    5,
+    10,
+    25,
+    50
+  ],
+  "instrument_overlap_if_qualified": 0.9,
+  "positive_chance_budget": 0.8,
+  "complex_overlap_requirement": 0.75,
+  "dynamics": "Two independent neutral dipoles at the origin, one mobile reference with calibrated charge r and one actual loaded carrier m; other members clamped. One control selects which charged lane is activated on the same 6 successive physical oriented links. A branch-blind sensor at site 3 must be set on either occupied lane, endpoint occupation and sensor read jointly. Internal qutrit can be rotated at midpoint in candidate lane; no classical control leaks to stationary qutrit. Do not infer absolute flat connection.",
+  "timing": "The timing stress test is conditional on six deterministic charge impulses on the physical links. The separate finite-pulse bound does not assume these deterministic transfers.",
+  "source": "All work and support states remain part of the interferometer or have independent visibility certification; charge flux at the periodic cut has no other current."
+}

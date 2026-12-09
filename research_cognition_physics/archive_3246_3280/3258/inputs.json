@@ -1,0 +1,29 @@
+{
+  "round": 3258,
+  "alpha_inverse_Rb": [137.035999206, 1.1e-8],
+  "alpha_source": "https://doi.org/10.1038/s41586-020-2964-7",
+  "alpha_inverse_Cs_alternative": 137.035999046,
+  "alpha_Cs_source": "https://doi.org/10.1126/science.aap7706",
+  "HFS_frequencies_GHz": {
+    "Ishida_Zeeman": {"value": 203.3942, "stat_low_high": [0.0016, 0.0016], "systematic": 0.0013, "pPs_width_systematic_ppm_below": 0.1, "source": "https://arxiv.org/pdf/1310.6923"},
+    "Miyazaki_direct": {"value": 203.39, "stat_low_high": [0.14, 0.15], "systematic": 0.11, "source": "https://doi.org/10.1093/ptep/ptu181"},
+    "Cassidy_optical": {"value": 198.4, "stat_low_high": [4.2, 4.2], "systematic": 0, "width_note": "4.2 GHz is the quoted combined uncertainty; no decomposition assumed", "source": "https://doi.org/10.1103/PhysRevLett.109.073401"}
+  },
+  "holdout_rates_per_ns": {
+    "Michigan_field_mixing": [7.9909, 0.0017],
+    "Miyazaki_direct": {"value": 11.2, "stat_low_high": [2.3, 1.9], "systematic": 1.3},
+    "michigan_source": "https://doi.org/10.1103/PhysRevLett.72.1632",
+    "direct_source": "https://arxiv.org/pdf/1403.0312"
+  },
+  "QED": {
+    "B_2gamma": [5.1243, 0.0033], "B_4gamma": [0.274290, 0.000008], "four_gamma_relative_1loop": [14.5, 0.6],
+    "D_HFS_single_virtual_gamma": [84.8, 0.5],
+    "uncomputed_constants_chosen_as_baseline": {"additional_D_HFS": 0, "D_2gamma": 0},
+    "published_hfs_truncation_estimate_GHz": 0.00022,
+    "sources": ["https://arxiv.org/pdf/hep-ph/0305251", "https://doi.org/10.1103/PhysRevLett.112.120407"],
+    "scope": "Specified perturbative benchmark, including the identified one-photon constant and order-three binding logarithms; the series remainder is not set to zero in uncertainty claims."
+  },
+  "independent_direct_linewidth_operating_frequencies_GHz": [201.83, 202.64, 203.00, 203.25, 203.51, 204.56, 205.31],
+  "oPs_rate_per_ns_for_line_shape": 0.0070401,
+  "history": ["../../archive_3093_3142/3099/proof.md", "../../archive_3093_3142/3101/proof.md"]
+}

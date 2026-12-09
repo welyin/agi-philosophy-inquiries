@@ -1,0 +1,66 @@
+{
+  "magnetic_test": {
+    "pitch": 0.4,
+    "translation_time": 1.7,
+    "width_rms": 0.15811388300841897,
+    "samples": [
+      {
+        "rippled": false,
+        "phase_slope_at_zero": 1.0,
+        "point_force_plus_y": -0.2,
+        "finite_packet_force_plus_y": -0.19751556009854945,
+        "point_transition_force_squared": 0.054400000000000004,
+        "closed_two_transfer_counts": {
+          "0.4": {
+            "loop_phase": 0.4,
+            "probability_A": 0.3052908288456748
+          },
+          "0.1": {
+            "loop_phase": 0.1,
+            "probability_A": 0.45008329167658573
+          }
+        }
+      },
+      {
+        "rippled": true,
+        "phase_slope_at_zero": 0.0,
+        "point_force_plus_y": -0.0,
+        "finite_packet_force_plus_y": -0.1878069770383615,
+        "point_transition_force_squared": 0.0144,
+        "closed_two_transfer_counts": {
+          "0.4": {
+            "loop_phase": 0.4,
+            "probability_A": 0.3052908288456748
+          },
+          "0.1": {
+            "loop_phase": 0.03633802276324187,
+            "probability_A": 0.48183498690532073
+          }
+        }
+      }
+    ]
+  },
+  "zero_field_release": {
+    "gamma": 0.018973665961010275,
+    "time": 82.78823554830085,
+    "upper_probability": 0.92,
+    "thermal_occupation": 0.08,
+    "pure_loss_efficiency": 0.77,
+    "gaussian_ceiling": 0.477889412376738,
+    "counts": {
+      "P0": 0.08000853698195093,
+      "P1": 0.8738293198539939,
+      "P_multiple": 0.046162143164055126,
+      "detected_exactly_one": 0.6889048980978605,
+      "detected_given_upper_and_ground": 0.769102499236343,
+      "detected_from_multiple": 0.016056321810285157,
+      "diagonal_correlated_preparation_lower_bound": 0.6460460993585282,
+      "cutoff_probability_error_estimate": 7.409662907873131e-49
+    },
+    "cutoffs_tested": [
+      30,
+      48
+    ],
+    "min_detected_advantage_if_diagonal_correlated": 0.1681566869817902
+  }
+}

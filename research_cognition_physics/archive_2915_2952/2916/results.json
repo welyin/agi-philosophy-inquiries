@@ -1,0 +1,100 @@
+{
+  "T": 31.41592653589793,
+  "unit_dose": 3.141592653589794e-07,
+  "omega_times_size": 0.2,
+  "menus": {
+    "electric_standing": {
+      "weights_in_single_beam_units": [
+        4.0,
+        0.0
+      ],
+      "phases": [
+        2.5132741228718282e-06,
+        2.5132741228718282e-06
+      ],
+      "signed_port_probabilities": [
+        0.5000011938052084,
+        0.5000011938052084
+      ]
+    },
+    "magnetic_standing": {
+      "weights_in_single_beam_units": [
+        0.0,
+        4.0
+      ],
+      "phases": [
+        6.283185307179571e-07,
+        1.8849555921538712e-06
+      ],
+      "signed_port_probabilities": [
+        0.5000002984513021,
+        0.5000008953539062
+      ]
+    },
+    "one_wave": {
+      "weights_in_single_beam_units": [
+        1.0,
+        1.0
+      ],
+      "phases": [
+        7.853981633974463e-07,
+        1.0995574287564247e-06
+      ],
+      "signed_port_probabilities": [
+        0.5000003730641276,
+        0.5000005222897786
+      ]
+    },
+    "unequal_arms": {
+      "weights_in_single_beam_units": [
+        1.75,
+        0.7499999999999999
+      ],
+      "phases": [
+        1.217367153266044e-06,
+        1.4529866022852777e-06
+      ],
+      "signed_port_probabilities": [
+        0.5000005782493978,
+        0.5000006901686361
+      ]
+    },
+    "magnetic_2omega": {
+      "weights_in_single_beam_units": [
+        0.0,
+        64.0
+      ],
+      "phases": [
+        1.0053096491487308e-05,
+        3.0159289474461925e-05
+      ],
+      "signed_port_probabilities": [
+        0.5000047752208334,
+        0.5000143256624981
+      ]
+    }
+  },
+  "one_wave_calibration_matrix_rank": 1,
+  "standing_calibration_matrix_rank": 2,
+  "conditional_true_phase_model_error_in_I": 0.005,
+  "operational_read_error": 2.444471615611141e-09,
+  "independent_launches_per_menu": 15000000000000000000,
+  "holdout_error_in_I": {
+    "one_wave": {
+      "relative_error_for_true_holdout": 0.0125,
+      "relative_prediction_plus_read_error": 0.0225
+    },
+    "unequal_arms": {
+      "relative_error_for_true_holdout": 0.014374999999999999,
+      "relative_prediction_plus_read_error": 0.024375
+    }
+  },
+  "dispersion": {
+    "nondispersive_mu": 0.5,
+    "shifted_mu": 0.45999999999999996,
+    "dispersive_mu_at_2omega": 0.62,
+    "second_frequency_phase_difference": 2.4127431579569617e-06
+  },
+  "old_free_phase": 0,
+  "old_guide_port_error": 0.002
+}

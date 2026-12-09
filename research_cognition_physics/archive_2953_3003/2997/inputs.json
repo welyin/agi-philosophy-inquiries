@@ -1,0 +1,58 @@
+{
+  "original_single_hop": "../2992/inputs.json",
+  "one_ring_extension": "../2995/proof.md",
+  "bonds": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      0
+    ]
+  ],
+  "single_hopping": 1,
+  "loop_eigenphases_in_pi": [
+    0.5,
+    -0.5,
+    0
+  ],
+  "theta_in_pi": [
+    0,
+    0.25,
+    0.5
+  ],
+  "return_times": [
+    1,
+    2,
+    3
+  ],
+  "error_contract": {
+    "absolute_hop_error": 0.00002,
+    "operator_norm_registration_error_per_bond": 0.00003,
+    "loaded_residual_norm": 0.00005,
+    "readout_energy_halfwidth": 0.002,
+    "coherent_path_readout_halfwidth": 0.005,
+    "clock_halfwidth": 0.0002
+  },
+  "three_particle_costs": [
+    8,
+    12
+  ]
+}

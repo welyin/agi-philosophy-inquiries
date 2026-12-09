@@ -1,0 +1,43 @@
+{
+  "round": 3828,
+  "date": "2026-12-08",
+  "status": "ACCEPTED_CONDITIONAL_SCOPE",
+  "new_axioms": 0,
+  "scope": "两条50 km光纤的四时间箱同发态及真实符合，两种读数的独立留出；有损接收、信任前提与411 m空间轨的可见范围。",
+  "python_checks": [
+    {
+      "interpreter": "D:/workspace/agi-soca/.venv/Scripts/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "check.py --check --source-dir <published Ikuta and Takesue XLS pair>",
+        "independent_check.py --check --source-xls <published 2704-row counts>"
+      ]
+    },
+    {
+      "interpreter": "C:/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "check.py --check --source-dir <published Ikuta and Takesue XLS pair>",
+        "independent_check.py --check --source-xls <published 2704-row counts>"
+      ]
+    }
+  ],
+  "sha256": {
+    "archive_3670_/3706/proof.md": "32f9f99b83d2bab75505c8d6ade2d20278b33b4c7b27f99602d5a74f1649adc7",
+    "archive_3670_/3826/proof.md": "184c18fc2f697cff4e434f0fa207334bc7d62c59172b950105d1be72dadb4722",
+    "archive_3670_/3828/check.py": "517e94874c9b9daf676634164cf7f77f7128b7913679fb0e226729c774a02ab9",
+    "archive_3670_/3828/independent_check.py": "075bdae45a1d1a3db29d4a3721097f6fb43c06220e774d7351c7ecc478dd50be",
+    "archive_3670_/3828/independent_inputs.json": "d0d96baadf88ad697c2c929f6f135038debe92150200556405926d0d0199c77d",
+    "archive_3670_/3828/independent_protocol.md": "c82ea066b2436b1977e03bf17571305b31256bbc08e6a63cc03d44986bf40f4a",
+    "archive_3670_/3828/independent_results.json": "bad4161c717d0029aa80b07381513d15566f55b2984dff38029c7b06a4438a1c",
+    "archive_3670_/3828/independent_review.md": "99b6563561b987284a3f9b41c112bb27c8469c0c50ff9a0b31503dc24d8d9948",
+    "archive_3670_/3828/inputs.json": "a6176f5a3f7e425bf069731f5d464c79713c8c3227a19d31efd3feb0dee0b137",
+    "archive_3670_/3828/proof.md": "1fb3dda21cae78c8951552fb61a7847fa081ad12f5cfc6fe0a574361841b6863",
+    "archive_3670_/3828/protocol.md": "c8231c5e3fc732746988b93bde20fb99cd8139b64e3cf3027e4c90a0ff5f12b2",
+    "archive_3670_/3828/results.json": "9f7b4801f63384294ebdb1bb93556bc4ef0486ceb885669e7c161fa46c748ab3",
+    "archive_3670_/research_note_3826.md": "8b60eea3c532bc6641d7e4b7c8155eea1bce94b28d297248d769dbd8b14dfd60",
+    "archive_3670_/research_note_3828.md": "42fdadcfb65a1acee87b1c18007458d4cbdec9e6db9f6f0ebd401e4559f838a0"
+  }
+}

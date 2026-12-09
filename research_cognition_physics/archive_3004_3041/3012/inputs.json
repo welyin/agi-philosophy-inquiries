@@ -1,0 +1,42 @@
+{
+  "round": 3012,
+  "NH4I": {
+    "primary": "https://doi.org/10.1038/s41467-022-29997-9",
+    "published_full_text": "https://apo.ansto.gov.au/server/api/core/bitstreams/0e9891c6-b4ed-4168-998f-dbadbd6f5a28/content",
+    "high_minus_low_specific_volume_m3_per_kg": 0.0000587,
+    "heating_transition_entropy_J_per_kg_K": 71,
+    "heating_and_cooling_pressure_slopes_K_per_MPa": [0.79, 0.81],
+    "previous_NMR_slope_quoted_in_paper": 0.43,
+    "published_scope": "Final 2022 paper, beta to alpha. X-ray diffraction volume and the heating DSC entropy compared by authors. The pressure shift is derived from the DSC peak positions, not from the integrated entropy."
+  },
+  "Fe_PC4HH_2": {
+    "primary": "https://doi.org/10.1038/s41467-026-77679-7",
+    "open_published_text": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13669322/fullTextXML",
+    "paper_data_availability": "Main findings in text and supplementary information, full raw dataset available from corresponding author upon request.",
+    "ambient_volume_expansion_fraction": 0.027,
+    "ambient_transition_entropy_J_per_kg_K": 87,
+    "authors_volume_over_entropy_at_ambient_K_per_MPa": 0.22,
+    "loaded_lattice_over_entropy_at_high_pressure_K_per_MPa": 0.70,
+    "ambient_heating_and_cooling_DSC_K": [297, 280],
+    "oil_Raman": {
+      "laser_heated_local_temperature_K": 320,
+      "pressure_MPa": [110, 270],
+      "typical_DAC_pressure_error_MPa": 50,
+      "measured_assignment": ["HS", "LS-1"],
+      "third_phase_starts_MPa": 410
+    },
+    "nitrogen_DSC": {
+      "slope_low_high_K_per_MPa": [5.56, 0.957],
+      "low_window_above_ambient_below_MPa": 5,
+      "high_window_above_MPa": 20,
+      "saturated_transition_entropy_J_per_kg_K": 125,
+      "temperature_ramp_K_per_min": 0.5
+    },
+    "air_synchrotron": {
+      "initial_spin": "HS prior to isothermal compression",
+      "conversion_window_MPa_by_temperature_K": {"300": [5.83, 8.79], "310": [11.76, 15.74]},
+      "still_high_spin_at_T_K_and_P_MPa": [320, 20],
+      "temperature_and_pressure_instrument_resolution": [0.01, 0.01]
+    }
+  }
+}

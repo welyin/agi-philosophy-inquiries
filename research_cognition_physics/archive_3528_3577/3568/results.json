@@ -1,0 +1,233 @@
+{
+  "inputs": {
+    "bond_equilibrium_length": 1,
+    "overlap_prefactor": 1.6487212707001282,
+    "gaussian_width": 0.7071067811865476,
+    "p_detuning": 1,
+    "mass_A": 100,
+    "mass_B": 100,
+    "spinless_particles_per_cell": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "bulk_meshes": [
+      32,
+      64,
+      128
+    ],
+    "finite_torus_sizes": [
+      4,
+      6,
+      8
+    ],
+    "log_dilation_or_area_preserving_shear": 0.02
+  },
+  "bulk": [
+    {
+      "mesh": 32,
+      "energy_per_cell": -1.2576471627689387,
+      "bulk_log_curvature": 3.205390843906546,
+      "clamped_shear": 1.673514543624126,
+      "relative_shift_curvature": 1.6735145436241265,
+      "shear_shift_cross": 1.5318763002824196,
+      "radial_channel": 1.602695421953273,
+      "angular_channel": 0.07081912167085325,
+      "relaxed_shear": 0.271288905187121,
+      "internal_shift_per_shear": -0.9153647968693608,
+      "compression_modulus": 0.30843887776456763,
+      "shear_modulus": 0.026104787072990528,
+      "sound_T": 0.018414970309069228,
+      "sound_L": 0.06592305883654886,
+      "loads": [
+        {
+          "shear": -0.02,
+          "relaxed_B_x": 0.018838814362664772,
+          "clamped_work": 0.0003390911638390115,
+          "relaxed_work": 5.047419393156005e-05,
+          "external_shear_force": -0.004884317938991245
+        },
+        {
+          "shear": 0.02,
+          "relaxed_B_x": -0.017751967750519612,
+          "clamped_work": 0.0003303468685347255,
+          "relaxed_work": 5.894390375926761e-05,
+          "external_shear_force": 0.006147830811098486
+        }
+      ]
+    },
+    {
+      "mesh": 64,
+      "energy_per_cell": -1.2576471627738632,
+      "bulk_log_curvature": 3.2053908440833485,
+      "clamped_shear": 1.673514544139375,
+      "relative_shift_curvature": 1.6735145441393753,
+      "shear_shift_cross": 1.5318762999439732,
+      "radial_channel": 1.6026954220416743,
+      "angular_channel": 0.07081912209770092,
+      "relaxed_shear": 0.2712889067536972,
+      "internal_shift_per_shear": -0.9153647963852976,
+      "compression_modulus": 0.30843887778158047,
+      "shear_modulus": 0.026104787223734393,
+      "sound_T": 0.018414970362238478,
+      "sound_L": 0.06592305885307741,
+      "loads": [
+        {
+          "shear": -0.02,
+          "relaxed_B_x": 0.0188388143517056,
+          "clamped_work": 0.0003390911639320482,
+          "relaxed_work": 5.0474194217109414e-05,
+          "external_shear_force": -0.004884317972297936
+        },
+        {
+          "shear": 0.02,
+          "relaxed_B_x": -0.017751967735456134,
+          "clamped_work": 0.0003303468686457478,
+          "relaxed_work": 5.894390408123229e-05,
+          "external_shear_force": 0.006147830844405177
+        }
+      ]
+    },
+    {
+      "mesh": 128,
+      "energy_per_cell": -1.2576471627738632,
+      "bulk_log_curvature": 3.2053908440833485,
+      "clamped_shear": 1.673514544139375,
+      "relative_shift_curvature": 1.6735145441393753,
+      "shear_shift_cross": 1.5318762999439737,
+      "radial_channel": 1.6026954220416743,
+      "angular_channel": 0.07081912209770069,
+      "relaxed_shear": 0.2712889067536963,
+      "internal_shift_per_shear": -0.9153647963852978,
+      "compression_modulus": 0.30843887778158047,
+      "shear_modulus": 0.02610478722373431,
+      "sound_T": 0.018414970362238447,
+      "sound_L": 0.0659230588530774,
+      "loads": [
+        {
+          "shear": -0.02,
+          "relaxed_B_x": 0.01883881435861301,
+          "clamped_work": 0.00033909116393182615,
+          "relaxed_work": 5.047419421688737e-05,
+          "external_shear_force": -0.004884317938991245
+        },
+        {
+          "shear": 0.02,
+          "relaxed_B_x": -0.01775196773545617,
+          "clamped_work": 0.0003303468686457478,
+          "relaxed_work": 5.894390408123229e-05,
+          "external_shear_force": 0.006147830833302947
+        }
+      ]
+    }
+  ],
+  "periodic_samples": [
+    {
+      "side": 4,
+      "cells": 16,
+      "hessian_dimension": 64,
+      "smallest_eigenvalues": [
+        -0.012980744572354859,
+        -0.01298074457235463,
+        -0.012980744572352917,
+        -0.006516909808742648,
+        -0.006516909808742478,
+        -0.006516909808740899,
+        -0.0065169098087405715,
+        -0.006516909808739983,
+        -0.006516909808739599
+      ],
+      "negative": 9,
+      "zero": 2,
+      "largest": 3.2059357686859267,
+      "nonuniform_probe_curvature": 1.8352493488918082,
+      "nonuniform_energy_difference_curvature": 1.8352489590256482,
+      "stripe_curvature": -0.012980744572354345,
+      "stripe_polarization": [
+        0.6111275045003393,
+        0.3528346292324549,
+        0.6136148411203787,
+        0.3542706936996002
+      ],
+      "stripe_amplitude": 0.05,
+      "stripe_energy_change_per_cell": -1.1424250497826804e-05,
+      "same_stripe_curvature": -0.012967576607563269,
+      "same_stripe_energy_change_per_cell": -1.1413626946454869e-05,
+      "same_stripe_holding_force_per_cell": -0.00026619386694903824
+    },
+    {
+      "side": 6,
+      "cells": 36,
+      "hessian_dimension": 144,
+      "smallest_eigenvalues": [
+        -2.510809225333038e-16,
+        -1.6004854127319966e-16,
+        0.011943992836451468,
+        0.011943992836451707,
+        0.011943992836453872,
+        0.011943992836454101,
+        0.011943992836454819,
+        0.011943992836455567,
+        0.036373630126245254
+      ],
+      "negative": 0,
+      "zero": 2,
+      "largest": 3.318336769870143,
+      "nonuniform_probe_curvature": 1.8524382576447775,
+      "nonuniform_energy_difference_curvature": 1.8524380536177887,
+      "stripe_curvature": 0.048871833335429445,
+      "stripe_polarization": [
+        0.6171001065981143,
+        0.3562829126613681,
+        0.6076079808861928,
+        0.35080263132640804
+      ],
+      "stripe_amplitude": 0.05,
+      "stripe_energy_change_per_cell": 6.48091167473947e-05,
+      "same_stripe_curvature": 0.04906196121499725,
+      "same_stripe_energy_change_per_cell": 6.505582733653783e-05,
+      "same_stripe_holding_force_per_cell": 0.00275047550759824
+    },
+    {
+      "side": 8,
+      "cells": 64,
+      "hessian_dimension": 256,
+      "smallest_eigenvalues": [
+        -1.0321604966923128e-16,
+        6.190794433336523e-16,
+        0.008450039958377484,
+        0.008450039958377984,
+        0.00845003995837829,
+        0.008450039958379148,
+        0.008450039958381006,
+        0.008450039958382354,
+        0.029218921698427762
+      ],
+      "negative": 0,
+      "zero": 2,
+      "largest": 3.3406567217117096,
+      "nonuniform_probe_curvature": 1.7482036981935516,
+      "nonuniform_energy_difference_curvature": 1.7482035659099893,
+      "stripe_curvature": 0.05953077180088002,
+      "stripe_polarization": [
+        0.6181403274515487,
+        0.3568834844511158,
+        0.6065496975335918,
+        0.3501916311479051
+      ],
+      "stripe_amplitude": 0.05,
+      "stripe_energy_change_per_cell": 7.787614425680545e-05,
+      "same_stripe_curvature": 0.05981381476554146,
+      "same_stripe_energy_change_per_cell": 7.823681030494356e-05,
+      "same_stripe_holding_force_per_cell": 0.0032675358885292383
+    }
+  ],
+  "two_axis_trapezoid_absolute_bound": 1.6833789101420985e-12,
+  "per_cell_at_zero_strain": [
+    0,
+    -1.2576471627738632,
+    -0.25764716277386324,
+    2
+  ]
+}

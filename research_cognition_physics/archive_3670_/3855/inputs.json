@@ -1,0 +1,30 @@
+{
+  "context": {
+    "two_bond_readout": "../research_note_3853.md",
+    "previous_device_parameters": "../3720/inputs.json",
+    "previous_chain": "../research_note_3848.md",
+    "fidelity_formula": "https://arxiv.org/abs/1507.01941"
+  },
+  "design": {
+    "mode_frequency_Hz": 110000,
+    "thermal_occupation": 0.5,
+    "energy_decay_rate_divided_by_2pi_Hz": 460,
+    "receiver_efficiency": 0.16,
+    "gap_in_mode_periods": 1,
+    "maximum_decision_error": 0.01,
+    "minimum_pair_visibility": 0.95,
+    "optimistic_box": {
+      "thermal_occupation": 0.39,
+      "energy_decay_rate_divided_by_2pi_Hz": 400,
+      "receiver_efficiency": 0.18
+    },
+    "alternative_linewidth_Hz": 10,
+    "plan_systematic_budget": {
+      "visibility_absolute": 0.005,
+      "error_absolute": 0.002
+    },
+    "operating_point_design_error": 0.006,
+    "h_Js": 6.62607015e-34
+  },
+  "scope": "Unbuilt chain/meter combination. Separate rubidium experiment suggests stress-test scales only. Mode energy ringdown and vacuum readout loss must be calibrated on the proposed device. Equal priors and fixed phase. No local gravitational observable."
+}

@@ -1,0 +1,30 @@
+{
+  "gold": "../3840/inputs.json",
+  "thermal": "../3840/results.json",
+  "force": "../3842/results.json",
+  "lengths_um": [
+    34,
+    66
+  ],
+  "design": {
+    "source_mass_error_kg": 1e-7,
+    "target_mass_error_kg": 2e-8,
+    "conditional_vertical_spacing_error_m": 0.000010,
+    "energy_keV": 200,
+    "mass_attenuation_m2_kg": 0.09214,
+    "coefficient_relative_bound": 0.002,
+    "rho_upper_kg_m3": 20500,
+    "radius_envelope_over_nominal": 1.05,
+    "annular_width_um": 5,
+    "center_offset_bound_um": 1,
+    "flat_fraction": 0.0003,
+    "residual_background_each_pixel_over_open": 0.000005,
+    "open_photon_expectation_per_annulus": 1000000000,
+    "family_failure_probability": 0.01,
+    "blind_ball_fraction_radius": 0.1,
+    "blind_displacement_over_R": 0.75,
+    "blind_density_fraction": 0.01
+  },
+  "source": "https://physics.nist.gov/PhysRefData/XrayMassCoef/ElemTab/z79.html",
+  "scope": "synthetic concentric annular exposure with beam correction and known total mass; counts pooled within each physical ring, separate specimen measurements, actual Aalto imaging absent; no intensity converted to heat without specifying an absorption model"
+}

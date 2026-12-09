@@ -1,0 +1,15 @@
+{
+  "alpha_at_rest": 0.55,
+  "beta_at_rest": 0.4,
+  "symmetric_dimer_energy_at_rest": 2.4,
+  "reference_cell_length": 1.0,
+  "reference_member_separation": 0.25,
+  "principal_stretches": [1.08, 0.96, 1.02],
+  "oblique_lab_wavevector_direction": [1, 2, -1],
+  "momentum_steps_lab": [0.01, 0.001],
+  "length_step_for_virtual_work": 0.00001,
+  "example_fractional_readout_bound": 0.05,
+  "centered_arm_phase": "Ux=iX, Uy=iZ, Uz=XZ; orthogonal gates",
+  "source": "Affine map of the park sites and both actual members about each bond center. Member of family j is offset along cyclic j+1; dipoles perpendicular to both axes.",
+  "controls": ["multiply all stretches by det(f)^(-1/3)", "reverse transverse-member cycle with aligned dipole references", "keep all member separations at d det(f)^(1/3) by a separate fixture"]
+}

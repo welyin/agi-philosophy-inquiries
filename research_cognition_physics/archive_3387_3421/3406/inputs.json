@@ -1,0 +1,50 @@
+{
+  "Bushev": {
+    "source": "https://doi.org/10.1103/PhysRevLett.92.223602",
+    "author_pdf": "https://arxiv.org/pdf/quant-ph/0311023",
+    "typical_parameters_from_text_following_Fig1": {
+      "wavelength_nm": 493,
+      "Gamma_green_over_2pi_Hz": 15400000,
+      "Pe": 0.07,
+      "epsilon": 0.015
+    },
+    "Fig1_approximate_setup": {
+      "mass_number": 138,
+      "mirror_distance_m": 0.25,
+      "mode_Hz": 1020000,
+      "mode_to_optical_axis_deg": 54,
+      "lock_position_nm": 10,
+      "servo_integration_s": 1
+    },
+    "observations_from_text": {
+      "successive_peak_to_peak_Hz": 310,
+      "other_settings_range_Hz": [50, 350],
+      "frequency_higher_on": "positive fluorescence slope against increasing ion-mirror separation",
+      "line_width_about_Hz": 500,
+      "centre_inaccuracy_less_than_Hz": 10,
+      "typical_alternating_spectra_per_setting": 60,
+      "Fig4_Pe_roughly_point_one_counts_per_0p1s": 10000
+    },
+    "authors_calculations_not_extra_measurements": {
+      "expected_peak_to_peak_about_Hz": 350,
+      "Fig5_acceleration_about_standard_gravity": 100
+    }
+  },
+  "Wilson_prior_optical_experiment": {
+    "source": "https://doi.org/10.1103/PhysRevLett.91.213602",
+    "author_pdf": "https://arxiv.org/pdf/quant-ph/0306159",
+    "epsilon_from_Fig3_fitted_curve": 0.016,
+    "typical_epsilon_from_text": 0.02,
+    "optimal_epsilon_from_text": 0.032,
+    "readout": "correlation phase of green and red fluorescence under red-laser detuning; separate preparation and alignment"
+  },
+  "calculation_conventions": {
+    "h_J_s": 6.62607015e-34,
+    "u_kg": 1.66053906660e-27,
+    "c_m_per_s": 299792458,
+    "standard_gravity_m_per_s2": 9.80665,
+    "mass_convention": "138 u; isotope mass defect and single-electron subtraction neglected",
+    "projection_models": "one-dimensional published equation; alternatively, rank-one optical-axis energy Hessian projected on an isolated mode",
+    "reported_310_inversion": "1.02 MHz approximates the arithmetic mean of the two fitted centres; no individual centres transcribed"
+  }
+}

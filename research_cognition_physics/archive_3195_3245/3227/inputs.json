@@ -1,0 +1,29 @@
+{
+  "round": 3227,
+  "frequency_units": "MHz, cycles per microsecond; chi quoted by authors has been doubled to give the shift per phonon",
+  "double_cavity": {
+    "modes": [2053, 2339],
+    "couplings": [9.5, 10.5],
+    "coupling_width": 0.1,
+    "anharmonicity_positive": 126,
+    "fixed_operating_points": [
+      {"qubit": 2260, "mode": 1, "shift": -1.436, "width": 0.014, "experiment": "2022 single-mode Ramsey"},
+      {"qubit": 2262, "mode": 1, "shift": -1.48, "width": 0.05, "experiment": "2024 single-mode Ramsey"}
+    ],
+    "joint_ramsey": {"shifts": [-1.034, -1.598], "widths": [0.012, 0.010], "trial_bare_bias_bracket": [2230, 2295]},
+    "sources": [
+      "https://arxiv.org/pdf/2110.07561",
+      "https://doi.org/10.1038/s41586-022-04500-y",
+      "https://doi.org/10.1038/s41467-024-48306-0"
+    ]
+  },
+  "five_cavity": {
+    "modes": [2405, 2257, 2153, 2065, 2002],
+    "couplings": [15.7, 15.2, 14.0, 14.2, 13.0],
+    "anharmonicity_positive": 138,
+    "qubit": 2317,
+    "mode": 0,
+    "measured_number_spacing_magnitude_approx": 3.0,
+    "sources": ["https://arxiv.org/pdf/1902.04681", "https://doi.org/10.1038/s41586-019-1386-x"]
+  }
+}

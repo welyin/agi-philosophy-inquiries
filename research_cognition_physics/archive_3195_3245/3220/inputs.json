@@ -1,0 +1,14 @@
+{
+  "round": 3220,
+  "material_input": "../3217/inputs.json",
+  "material_implementation": "../3217/check.py",
+  "probe_sites_in_fixed_order": [3, 24],
+  "probe_profile": "unit Euclidean differential site projection (e3-e24)/sqrt(2), K=1, no direct drive on edges",
+  "uniform_site_profile": "all 64 site coordinates times 1/8",
+  "uniform_edge_profile": "all 128 edge coordinates times 1/sqrt(128)",
+  "calibration": "one_step",
+  "holdouts": ["intact_two_dimers", "original"],
+  "pair_selector": "two eigenmodes with greatest sum of their two overlaps on the dressed endpoints, low to high initial state; never fitted to the differential probe",
+  "units": "Jzz=hbar=site spring stiffness=edge spring stiffness=1",
+  "evidence": "conditional material and mechanical response, no measured spectrum"
+}

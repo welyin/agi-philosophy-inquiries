@@ -1,0 +1,35 @@
+{
+  "base_config": "../3899/inputs.json",
+  "mechanical_readouts": "../3897/independent_inputs.json",
+  "external_electrode_theory": "https://doi.org/10.1088/1367-2630/ac1c82",
+  "calibration_Hz": 41,
+  "holdout_Hz": 117,
+  "charge_states_in_e": [
+    1,
+    2,
+    3
+  ],
+  "pole_frequency_factors": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1.02,
+      0.97,
+      1.08
+    ],
+    [
+      0.975,
+      1.05,
+      1.1
+    ]
+  ],
+  "hidden_fraction_receiving_bead": 0.55,
+  "illustrative_parallel_capacitance_F": 1e-12,
+  "illustrative_leakage_S": 1e-10,
+  "assumed_error_delta_admittance_S": 1e-18,
+  "thermal_countermodel": false,
+  "scope": "三组为同一被动替身的电荷与静态阱设置，三路平均复电流为新增物理读口。误差样例与并联支路数值为指定输入，实际微球实验未报告这些电流。"
+}

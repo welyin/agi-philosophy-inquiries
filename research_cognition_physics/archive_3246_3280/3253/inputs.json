@@ -1,0 +1,35 @@
+{
+  "round": 3253,
+  "common_unit": "Fractional ratio changes are in 1e-18. Slopes also carry /yr. The signed annual cosine peaks at perihelion. Widths are published standard uncertainties; coefficients K and orbit are treated as fixed.",
+  "solar_cosine_semirange_over_c2": 1.65e-10,
+  "ptb": {
+    "alpha_drift_1e_minus18_per_year": [0.18, 0.25],
+    "alpha_solar_coefficient": [-2.4e-9, 3.0e-9],
+    "E3_Cs_drift": [-31, 34],
+    "E3_Cs_cosine": [-7, 72],
+    "alpha_source": "https://arxiv.org/pdf/2301.03433",
+    "Cs_source": "https://arxiv.org/pdf/2010.06620"
+  },
+  "electronic_K": {"Yb_E3": -5.95, "Sr": 0.06, "Al": 0.008, "Hg": -3.19},
+  "sr": {
+    "ratio_drift": [-1000, 1800],
+    "published_annual_y": [-1900, 3000],
+    "published_annual_u": 3.3e-10,
+    "source": "https://arxiv.org/pdf/0801.1874",
+    "observable": "Blatt et al. raw Sr/Cs slope and the Sr-only y/u combination in Eqs. (7)-(9). Annual fit called amplitude; their reported coefficient divides y by peak-to-peak u. Also calculate literal cosine-amplitude comparison."
+  },
+  "al_hg": {
+    "ratio_drift": [-53, 79],
+    "source": "https://tf.nist.gov/general/pdf/2280.pdf",
+    "observable": "Rosenband et al. Fig. 3A endpoint slope, not the inferred alpha drift. First endpoint lacking first-order Doppler check."
+  },
+  "dy": {
+    "response_Hz_per_fractional_alpha": 2e15,
+    "temperature_162_mHz_per_K": [-34, 4],
+    "temperature_164_mHz_per_K": [29, 4],
+    "interaction_region_temperature_stability_K": 2,
+    "source": "https://arxiv.org/pdf/1304.6940",
+    "observable": "Leefer et al. measured near-room-temperature derivatives. Microscopic identification with blackbody Stark shift was preliminary. Ordered 162,164."
+  },
+  "reuse": ["../../archive_3004_3041/3004/inputs.json", "../../archive_1966_2000/1992/inputs.json"]
+}

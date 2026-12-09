@@ -1,0 +1,52 @@
+{
+  "balance": {
+    "reference": "https://doi.org/10.1103/PhysRevLett.83.3585",
+    "article_pdf": "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevLett.83.3585/fulltext",
+    "location": "Baessler et al. (1999), Table I, Eqs. (3),(6) and paragraph preceding Eq. (6); Earth minus Moon and core surrogate minus mantle surrogate",
+    "core_surrogate_solar_acceleration_minus_mantle_surrogate_cm_s2": [3e-14, 5.6e-13],
+    "quadrature_cm_s2_statistical": [-7e-14, 5.4e-13],
+    "solar_acceleration_cm_s2": 0.593,
+    "earth_and_moon_FeNi_group_fractions": [0.382, 0.101],
+    "published_diluted_compositional_delta_stat_sys": [1e-14, 2.7e-13, 1.7e-13],
+    "core_surrogate_Fe_Si": [0.72, 0.004],
+    "mantle_surrogate_Fe_Si_for_witness": [0.0, 0.39],
+    "mantle_surrogate_note": "Fe unlisted. Zero is a witness completion, not a chemical assay. Reported Si,Mg,O sum to 99%; allow unlisted Fe up to 2.5% in sensitivity."
+  },
+  "lunar": {
+    "article": "https://arxiv.org/pdf/1203.2150",
+    "location": "Williams, Turyshev, Boggs, Eqs. (5),(6); section 4 preferred result and Table 3 numerical S",
+    "earth_minus_moon_delta_and_width": [-8e-14, 1.3e-13],
+    "earth_minus_moon_fractional_gravitational_binding": -4.45e-10,
+    "reference_moon_binding_for_quadratic_witness": -2e-11,
+    "range_response_mm_per_delta": -2.992e13,
+    "moon_Fe_Si": [0.10, 0.21],
+    "moon_composition_source": "Baessler 1999 Table I",
+    "earth_Fe_Si": [0.320, 0.161],
+    "earth_composition_source": "McDonough (2003) Compositional Model for the Earth's Core, Table 5, bulk Earth, mass fractions",
+    "earth_composition_pdf": "https://www.mso.anu.edu.au/PSI/PSI_Meetings/Entries/2007/6/13_The_bulk_composition_of_the_Earth_%281%29_files/Treatise%20on%20Geochemistry%202003%20McDonough.pdf#page=10"
+  },
+  "triple": {
+    "external_target": "PSR J0337+1715, pulsar minus inner white dwarf toward outer white dwarf",
+    "reference": "https://doi.org/10.1051/0004-6361/202038104",
+    "asymmetric_data_labels": "Voisin et al. 2020, 8 years of Nancay timing, signed difference with quoted symmetric 95% interval; Table 2. This interval is not their alternative upper bound on absolute Delta.",
+    "signed_delta_and_95_percent_halfwidth": [5e-7, 1.8e-6],
+    "inner_white_dwarf_fractional_binding_estimate": -1.8e-5,
+    "pulsar_fractional_binding_working_value": -0.1,
+    "pulsar_binding_reference": "https://arxiv.org/pdf/1807.02059#page=21",
+    "pulsar_binding_note": "Order-of-magnitude choice from the authors' strong-field comparison, not a separately measured exact binding fraction or scalar charge. Negative for bound energy.",
+    "sensitivity_grid_pulsar_binding": [-0.08, -0.10, -0.15]
+  },
+  "test_conditions": {
+    "linear_candidate_eta": 0.0002,
+    "curved_witness_eta": 0.001,
+    "fraction_intervals_Fe_then_Si": {
+      "core_surrogate": [[0.715,0.725],[0.0035,0.0045]],
+      "mantle_surrogate": [[0.0,0.025],[0.385,0.395]],
+      "earth": [[0.3195,0.3205],[0.1605,0.1615]],
+      "moon": [[0.095,0.105],[0.205,0.215]]
+    },
+    "interval_note": "Corners stress reporting precision and unlisted Fe. These are not geophysical confidence intervals.",
+    "material_terms_in_triple": "Assume the difference is zero or independently corrected for the linear cross-system trial; for joint blind example also show maximum Fe/Si mixture effect on the radio result.",
+    "range_model": "First-order acceleration contrasts, one shared effective external normalization across sources for transfer. Solar system compositions represented by the stated two-surrogate convention except in the explicit blind-direction test."
+  }
+}

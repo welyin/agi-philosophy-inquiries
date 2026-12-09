@@ -1,0 +1,20 @@
+{
+  "main": "inputs.json",
+  "band": "../3674/inputs.json",
+  "weak_vertices": "../3683/inputs.json",
+  "packet": {
+    "initial_lattice_chord_radius_over_m": 0.10,
+    "max_fraction_wrong_pairs": 0.02,
+    "uniform_read_window_in_hbar_over_m": 100,
+    "monotone_kick_duration_in_hbar_over_m": 0.01,
+    "geometry_points_k_chord_over_m": [[0,0,0],[0,0,-0.1],[0.06,-0.08,0],[0,0,0.1]]
+  },
+  "example_weak_pulse": {
+    "dimensionless_drive_area_bound": 1e-11,
+    "number_of_convolved_equal_time_rectangles": 10,
+    "individual_rectangle_width_in_hbar_over_m": 20,
+    "number_independent_pre_kick_waits": 32,
+    "each_wait_uniform_width_in_hbar_over_m": 50,
+    "scope": "Finite periodic cubic box with the original three free mass branches, filled negative sea, spatially uniform independently controlled transverse current vertex, and fixed polarization. Weak witness, not a 25% preparation certificate."
+  }
+}

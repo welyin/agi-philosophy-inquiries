@@ -1,0 +1,28 @@
+{
+  "round": 3911,
+  "earlier_measurements": {
+    "article": "https://doi.org/10.1126/science.abl7152",
+    "data_doi": "https://doi.org/10.7910/DVN/O9IS7Y",
+    "file": "https://dataverse.harvard.edu/api/access/datafile/5257879",
+    "relative_input": "../../archive_2034_2066/2064/inputs.json",
+    "inputs_sha256_LF": "00770ebd1f7f1fca2c4f4c96e9c155f273af9020ddb1f4ab3604ca2bdee65e20",
+    "relative_program": "../../archive_2034_2066/2064/check.py",
+    "program_sha256_LF": "f72ac28c8c775872ae02d00bb7724e0b4de00beaea227be243cfa0eace96ead2",
+    "training": "Use only the largest positive Rx of the 2022 Fig2.tab, both listed wide-channel runs. One common additive phase for all heights and all input probabilities.",
+    "internal_controls": "Withhold the three runs at the other positive Rx, and retain failure check at nearest negative Rx."
+  },
+  "prediction_geometry": {
+    "prescribed_height_m": 0.04,
+    "axial_registration_scenarios_m": [0.005, 0.01],
+    "nominal_max_grid_spacing_m": 0.0002,
+    "registration_provenance": "Nominal 4 cm from setup description; +/-5 and +/-10 mm are sensitivity scenarios for the DIFFERENCE in positioning, not guaranteed experimental registration. Old source-off and new source-off covariance unknown."
+  },
+  "subsequent_comparison": {
+    "article": "https://doi.org/10.1103/PhysRevD.108.084038",
+    "authors_full_text": "https://arxiv.org/pdf/2209.02214",
+    "relative_input": "../3910/inputs.json",
+    "inputs_sha256_LF": "bb530bd8af79480860b80ddc0e6fe1456814b9b1769fa19cf849977de5695ec5",
+    "published_central_value_half_digit_rad": 0.005,
+    "independence": "Sec. IV is called new experimental data. No per-shot IDs, matched source-off lists, serials or relative coordinate calibration between publications established. Date 2023 is date of journal publication. Printed central-value rounding is not statistical uncertainty."
+  }
+}

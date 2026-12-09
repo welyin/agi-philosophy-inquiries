@@ -1,0 +1,50 @@
+{
+  "source": {
+    "authors": "Yu. Krupko et al.",
+    "journal": "Physical Review B 98, 094516 (2018)",
+    "doi": "https://doi.org/10.1103/PhysRevB.98.094516",
+    "numerical_transcription": "https://arxiv.org/pdf/1807.01499v2",
+    "table_III": "Appendix B, PDF p. 10, capacitively terminated chain, fitted measured resonance frequencies",
+    "table_IV": "Appendix D, PDF p. 12, inline chain, low-power measured slopes, rows probed modes, columns pumped modes",
+    "erratum": "https://link.aps.org/pdf/10.1103/PhysRevB.108.219904",
+    "erratum_scope": "Replaces sqrt(C) by sqrt(C_J) in Eq. 12, corrects hbar factor and self-term sign in the short-range Eq. 14. Authors report subsequent results unaffected."
+  },
+  "chain": {
+    "squids": 500,
+    "length_um": 800,
+    "temperature_mK": 10,
+    "applied_flux": 0,
+    "estimated_EJ_over_h_GHz_from_junction_resistance": 104,
+    "estimated_EC_over_h_GHz_from_junction_area_and_specific_capacitance": 0.598,
+    "estimated_junction_C_fF": 32.4,
+    "reported_cutoff_approx_GHz": 22,
+    "inline_mode3_fit_GHz": 6.717,
+    "inline_mode4_probe_frequency_GHz": 8.41,
+    "inline_directly_resolved_count": 15,
+    "inline_two_tone_resolved_count": 43,
+    "cap_resonances_GHz": [2.89, 4.91, 6.77, 8.42, 9.88, 11.18, 12.30, 13.28]
+  },
+  "slopes": {
+    "quantity": "Magnitude of resonance frequency decrease per power applied on top of the cryostat",
+    "unit": "MHz/uW",
+    "modes": [2, 3, 4, 5, 6, 7, 8],
+    "X_probe_row_pump_column": [
+      [32.69, 101.43, 93.96, 72.54, 74.27, 41.45, 31.30],
+      [92.28, 68.76, 154.36, 124.35, 105.35, 56.99, 43.48],
+      [83.21, 155.31, 90.04, 129.53, 122.63, 74.27, 48.70],
+      [111.95, 166.40, 208.05, 98.00, 170.98, 93.26, 53.91],
+      [89.26, 144.22, 172.82, 146.80, 71.51, 69.08, 33.04],
+      [114.98, 182.25, 229.87, 195.16, 157.17, 32.09, 53.91],
+      [96.82, 144.22, 164.43, 100.17, 70.81, 55.27, 29.66]
+    ],
+    "fit_relative_spread_diagonal": 0.06,
+    "fit_relative_spread_offdiagonal": 0.14
+  },
+  "protocol": {
+    "reference_mode": 2,
+    "gain_calibration": "Reference row and column only, excluding the diagonal",
+    "forward_readout": "i and j both above reference, i<j, fit X[i,j] only",
+    "heldout": "X[j,i] on those same 15 pairs; retrospective partition of a published table",
+    "sensitivity": "Perturb each reported central value independently within its fit-spread box as sensitivity analysis, without probabilistic interpretation."
+  }
+}

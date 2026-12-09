@@ -1,0 +1,151 @@
+{
+  "calibration_trials": 93694275,
+  "calibration_joint_l1_bound": 0.0019000000000000002,
+  "matched_low_mean": 2.7755575615628914e-17,
+  "regional_visibility": 0.2293241392847122,
+  "high_gap": 3.2,
+  "nominal_predictions": {
+    "matched": {
+      "p": 0.3333333333333333,
+      "high_distribution": [
+        0.07449246582691894,
+        0.8510150683461621,
+        0.07449246582691893
+      ],
+      "mean_heat": -4.4408920985006264e-17,
+      "covariance_linked": 0.10118637906731229,
+      "covariance_disconnected": 0,
+      "law_l1_error": 0.0038200000000000005,
+      "mean_heat_error": 0.012224000000000002,
+      "linked_covariance_error": 0.003123258278616323
+    },
+    "positive_temperature_hot": {
+      "p": 0.45,
+      "high_distribution": [
+        0.10056482886634059,
+        0.8249427053067405,
+        0.07449246582691893
+      ],
+      "mean_heat": -0.08343156172614932,
+      "covariance_linked": 0.11696990149800603,
+      "covariance_disconnected": 0,
+      "law_l1_error": 0.005815000000000002,
+      "mean_heat_error": 0.018608000000000006,
+      "linked_covariance_error": 0.004587263583809926
+    },
+    "inverted_low": {
+      "p": 0.75,
+      "high_distribution": [
+        0.16760804811056765,
+        0.7578994860625134,
+        0.07449246582691893
+      ],
+      "mean_heat": -0.2979698633076759,
+      "covariance_linked": 0.15297492606720423,
+      "covariance_disconnected": 0,
+      "law_l1_error": 0.010945,
+      "mean_heat_error": 0.035024,
+      "linked_covariance_error": 0.008351848654307761
+    },
+    "cold_low": {
+      "p": 0.1,
+      "high_distribution": [
+        0.022347739748075694,
+        0.9031597944250055,
+        0.07449246582691893
+      ],
+      "mean_heat": 0.16686312345229837,
+      "covariance_linked": 0.06662629924090233,
+      "covariance_disconnected": 0,
+      "law_l1_error": 0.00781,
+      "mean_heat_error": 0.024992,
+      "linked_covariance_error": 0.006051268889003528
+    }
+  },
+  "partial_contact": {
+    "calibration": [
+      [
+        0.020857890431537303,
+        0.09926666752648686,
+        0.0
+      ],
+      [
+        0.03128683564730596,
+        0.6763193223578023,
+        0.052144726078843254
+      ],
+      [
+        0.0,
+        0.1201245579580242,
+        0.0
+      ]
+    ],
+    "hot_distribution": [
+      0.06309511855540036,
+      0.8847601553657565,
+      0.052144726078843254
+    ],
+    "hot_heat": -0.03504125592498273,
+    "hot_covariance": 0.07965053187769124
+  },
+  "hidden_control": {
+    "shared_calibration": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.024830821942306316,
+        0.9503383561153876,
+        0.02483082194230631
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "hot_holdouts": {
+      "constant": {
+        "hot_distribution": [
+          0.02483082194230632,
+          0.9503383561153875,
+          0.024830821942306312
+        ],
+        "linked_covariance": 0.035538640317991546,
+        "mean_heat": -2.2204460492503132e-17,
+        "residual_by_trit": [
+          9.017372513453795e-19,
+          -3.2064761805841726e-17,
+          -5.4386564530196005e-19
+        ],
+        "prediction_with_private_initial_bit": [
+          0.02483082194230631,
+          0.9503383561153873,
+          0.024830821942306302
+        ]
+      },
+      "controlled_by_low_input": {
+        "hot_distribution": [
+          0.03352160962211353,
+          0.932956780755773,
+          0.03352160962211352
+        ],
+        "linked_covariance": 0.04754958800571391,
+        "mean_heat": -2.2204460492503132e-17,
+        "residual_by_trit": [
+          0.01655388129487088,
+          -0.03310776258974174,
+          0.016553881294870874
+        ],
+        "prediction_with_private_initial_bit": [
+          0.033521609622113535,
+          0.932956780755773,
+          0.03352160962211353
+        ]
+      }
+    },
+    "covariance_separation": 0.012010947687722366
+  }
+}

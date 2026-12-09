@@ -1,0 +1,39 @@
+{
+  "source": {
+    "doi": "10.1103/PhysRevResearch.4.043168",
+    "full_text": "https://arxiv.org/pdf/2103.15219",
+    "electrical_calibration": "Section III, Table I and Appendix B. Rates are Gamma/(2 pi), refitted at the lever-arm extremes.",
+    "mechanical_holdout": "Appendix D, experimental frequency dip depth and gate-energy full width at half depth. Same driven scan.",
+    "other_peaks": "Table III fitted values, listed separately from direct data. Individual error bars and covariance not tabulated."
+  },
+  "static": {
+    "left_rate_GHz": 1.0,
+    "right_rate_GHz": 40.0,
+    "left_rate_half_range_GHz": 0.1,
+    "right_rate_half_range_GHz": 5.0,
+    "total_rate_interval_GHz": [36, 46],
+    "lever_arm_meV_per_mV": 0.054,
+    "lever_arm_interval_meV_per_mV": [0.049, 0.061],
+    "bias_mV": 0.2,
+    "series_kohm": 100.0,
+    "zero_point_pm": 0.68
+  },
+  "mechanical": {
+    "bare_MHz": 294.5,
+    "depth_cal_MHz": 9.1,
+    "held_width_meV": 0.21,
+    "gate_drive_dBm": -79,
+    "other_peak_bare_MHz": [294.6,294.0,293.5,292.5,292.4,291.4,290.3,289.8,289.5],
+    "other_peak_fitted_g_GHz": [0.8,0.8,0.9,0.7,0.8,0.8,0.8,0.8,0.8,1.0]
+  },
+  "design": {
+    "released_from_zero_velocity_z_over_zpm": [10.0, 20.0, 30.0],
+    "scan_meV": [-0.45, 0.55],
+    "coarse_grid": 501,
+    "fine_grid": 1001,
+    "quadrature_orders": [18, 28],
+    "h_meV_per_GHz": 0.004135667696923859,
+    "e_C": 1.602176634e-19,
+    "h_J_s": 6.62607015e-34
+  }
+}

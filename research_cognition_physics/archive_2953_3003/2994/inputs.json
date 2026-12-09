@@ -1,0 +1,85 @@
+{
+  "source_publication": "https://doi.org/10.1103/PhysRevLett.116.243601",
+  "source_text_with_supplement": "https://arxiv.org/pdf/1603.03420",
+  "source_accepted": "https://link.aps.org/accepted/10.1103/PhysRevLett.116.243601",
+  "transcription": "Jain et al., text around Fig. 4 and its caption; y mode, kHz heating means 1000 phonons/s. No graph measurements.",
+  "silica": {
+    "material": "fused silica (SiO2)",
+    "scattered_power_provenance": "Model estimate sigma times inferred focal intensity. Mechanical heating rates are fits to experimental ring-up trajectories.",
+    "lambda_nm": 1064,
+    "refractive_index": 1.45,
+    "density_kg_per_m3": 2200,
+    "numerical_aperture": 0.9
+  },
+  "SI": {
+    "c_m_per_s": 299792458,
+    "h_J_s": 6.62607015e-34,
+    "kB_J_per_K": 1.380649e-23
+  },
+  "repeats_per_case": 500,
+  "reference": {
+    "radius_nm": 49.8,
+    "power_mW": 70,
+    "trap_kHz": 150,
+    "paper_scattered_uW": 3.53,
+    "paper_predicted_kphonons_s": 13
+  },
+  "observations": [
+    {
+      "id": "small",
+      "radius_nm": 52.7,
+      "power_mW": 70,
+      "trap_kHz": 148.8,
+      "observed_kphonons_s": 20.9,
+      "reported_width_kphonons_s": 0.2,
+      "paper_predicted_kphonons_s": 15.5,
+      "pressure_mbar": 3e-8
+    },
+    {
+      "id": "large",
+      "radius_nm": 71.6,
+      "power_mW": 70,
+      "trap_kHz": 151.2,
+      "observed_kphonons_s": 29.4,
+      "reported_width_kphonons_s": 0.3,
+      "paper_predicted_kphonons_s": 38.2,
+      "pressure_mbar": 3e-8
+    },
+    {
+      "id": "low",
+      "radius_nm": 68,
+      "power_mW": 30.5,
+      "trap_kHz": 100.5,
+      "observed_kphonons_s": 19.4,
+      "reported_width_kphonons_s": 0.1,
+      "paper_predicted_kphonons_s": 21.5,
+      "pressure_mbar": 7e-9
+    },
+    {
+      "id": "high",
+      "radius_nm": 68,
+      "power_mW": 80,
+      "trap_kHz": 158.8,
+      "observed_kphonons_s": 38,
+      "reported_width_kphonons_s": 0.3,
+      "paper_predicted_kphonons_s": 35.8,
+      "pressure_mbar": 7e-9
+    }
+  ],
+  "external_direction": {
+    "source": "https://doi.org/10.1103/PhysRevA.107.013521",
+    "published_full_text": "https://discovery.ucl.ac.uk/id/eprint/10165054/1/PhysRevA.107.013521.pdf",
+    "material": "different laboratory, superluminescent diode; nominal 55 nm, NA .77. Their fitted y and z share one intercept.",
+    "model_shape_x_y_z": [
+      1,
+      1.81,
+      5.4
+    ],
+    "x_measured_K_s": 0.08,
+    "x_width_K_s": 0.01,
+    "yz_joint_measured_K_s": 0.45,
+    "yz_joint_width_K_s": 0.07
+  },
+  "sensitivity_multiples": 2,
+  "test_separation_in_wavelengths": 0.05
+}

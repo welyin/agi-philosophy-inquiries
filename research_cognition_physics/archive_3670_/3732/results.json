@@ -1,0 +1,144 @@
+{
+  "measured_flux_fit": {
+    "branch_W_m2": {
+      "pp": 26.45981893637928,
+      "pep": 0.34264149494724,
+      "hep": 0.000447346942332408,
+      "Be7": 6.455650311376199,
+      "B8": 0.05602510479890808,
+      "N13": 0.375537385596528,
+      "O15": 0.384580070518824,
+      "F17": 0.0084030159011715
+    },
+    "sum_W_m2": 34.08310366646048,
+    "sum_outer_box_W_m2": [
+      32.153096615875405,
+      36.29876965925482
+    ],
+    "mass_loss_as_1e14_fraction_per_year": 0.16926083323576643,
+    "mass_loss_kg_s": 106649400.3119929
+  },
+  "monopole": {
+    "unit": "1e-14/yr",
+    "predicted_window": [
+      -13.581264099715913,
+      -8.878676183764586
+    ],
+    "ephemeris_published_three_width_window": [
+      -11.6,
+      -8.799999999999999
+    ],
+    "common_overlap": [
+      -11.6,
+      -8.878676183764586
+    ]
+  },
+  "B16_models": {
+    "GS98": {
+      "flux_W_m2": 33.034194768388325,
+      "sum_marginal_widths_W_m2": 0.6540620201970457,
+      "neutrino_drift_magnitude": 0.16405182422609663,
+      "holdouts": {
+        "r_CZ": {
+          "prediction": 0.7116,
+          "observed": 0.713,
+          "interval_gap_one_width": 0.0,
+          "scale_of_both_widths_at_first_contact": 0.24137931034482016
+        },
+        "Y_s": {
+          "prediction": 0.2426,
+          "observed": 0.2485,
+          "interval_gap_one_width": 0.0,
+          "scale_of_both_widths_at_first_contact": 0.6276595744680838
+        },
+        "CNO_event_rate_per_100t_day": {
+          "prediction": 4.92,
+          "observed": 6.7,
+          "interval_gap_one_width": 0.20000000000000018,
+          "scale_of_both_widths_at_first_contact": 1.1265822784810127
+        },
+        "B8_NC_million": {
+          "prediction": 5.46,
+          "observed": 5.25,
+          "interval_gap_one_width": 0.0,
+          "scale_of_both_widths_at_first_contact": 0.22697795071335922
+        }
+      }
+    },
+    "AGSS09met": {
+      "flux_W_m2": 32.49711156232255,
+      "sum_marginal_widths_W_m2": 0.5599239996782239,
+      "neutrino_drift_magnitude": 0.16138460377970615,
+      "holdouts": {
+        "r_CZ": {
+          "prediction": 0.7223,
+          "observed": 0.713,
+          "interval_gap_one_width": 0.003000000000000086,
+          "scale_of_both_widths_at_first_contact": 1.4761904761904898
+        },
+        "Y_s": {
+          "prediction": 0.2317,
+          "observed": 0.2485,
+          "interval_gap_one_width": 0.007400000000000011,
+          "scale_of_both_widths_at_first_contact": 1.7872340425531925
+        },
+        "CNO_event_rate_per_100t_day": {
+          "prediction": 3.52,
+          "observed": 6.7,
+          "interval_gap_one_width": 1.86,
+          "scale_of_both_widths_at_first_contact": 2.409090909090909
+        },
+        "B8_NC_million": {
+          "prediction": 4.5,
+          "observed": 5.25,
+          "interval_gap_one_width": 0.0,
+          "scale_of_both_widths_at_first_contact": 0.9036144578313252
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "neutrino_drift_difference": 0.002667220446390478,
+    "wind_for_equal_orbital_rate": {
+      "GS98": 4.797332779553609,
+      "AGSS09met": 4.8
+    },
+    "ephemeris_printed_half_width_over_difference": 524.8909972531912,
+    "wind_width_over_difference": 1349.7197072224917,
+    "convective_boundary_separation_km": 7443.99000000003
+  },
+  "same_total_steady_pp_budget": {
+    "-1": {
+      "B8_cm2_s": 4692000.0,
+      "Be7_cm2_s": 4955910270.467836,
+      "pp_cm2_s": 61894589729.53217,
+      "offsets_cm2_s": [
+        -5410270.467836258,
+        0,
+        0,
+        5910270.467836258,
+        -500000,
+        0,
+        0,
+        0
+      ],
+      "energy_W_m2": 34.08310366646049
+    },
+    "1": {
+      "B8_cm2_s": 5692000.0,
+      "Be7_cm2_s": 4944089729.532164,
+      "pp_cm2_s": 61905410270.46784,
+      "offsets_cm2_s": [
+        5410270.467836258,
+        0,
+        0,
+        -5910270.467836258,
+        500000,
+        0,
+        0,
+        0
+      ],
+      "energy_W_m2": 34.08310366646049
+    }
+  }
+}

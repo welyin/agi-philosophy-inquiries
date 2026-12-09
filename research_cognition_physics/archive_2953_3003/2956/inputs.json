@@ -1,0 +1,83 @@
+{
+  "round": 2956,
+  "scope": "Frequency-weighted energy of the rejected pump and residual bounds; 2584 already analyzed all sideband-source phase and cross-power holds.",
+  "source": {
+    "article": "https://doi.org/10.1038/s41586-026-10720-3",
+    "authors_open_methods": "https://arxiv.org/html/2607.01118v1",
+    "earlier_hawking_experiment": "https://arxiv.org/abs/1808.09244",
+    "prior_round": "../../archive_2561_2595/2584/proof.md",
+    "observed": "UV pulse-chopping counts and IR redshift monitor, post-dichroic pump discarded, six probe settings, apparatus measured not energy closure.",
+    "article_numbers": {
+      "central_partner_nm_approx": 233,
+      "IR_out_wavelength_span_nm": [
+        1100,
+        1860
+      ],
+      "pump_related_UV_branch_blue_offset_nm_approx": [
+        0.5,
+        1
+      ],
+      "source_nominal_carrier_nm": 800,
+      "repetition_Hz": 80000000,
+      "emitter_style": "8 fs laser, 7 mm interaction fibre. Coupled average 1.2 mW at 1400 and 1450 nm, not a rejected-pump measurement."
+    }
+  },
+  "new_protocol": {
+    "uv_partner_gate_nm": [
+      232,
+      234
+    ],
+    "infrared_partner_gate_nm": [
+      1100,
+      1860
+    ],
+    "pump_UV_separation_nm": [
+      0.5,
+      1
+    ],
+    "pump_residual_windows_nm": [
+      [
+        600,
+        1000
+      ],
+      [
+        700,
+        900
+      ],
+      [
+        780,
+        820
+      ]
+    ],
+    "center_example": {
+      "uv_nm": 233,
+      "ir_nm": 1600,
+      "pump_uv_blue_offset_nm": 0.75,
+      "pair_count_per_reference": 1,
+      "additional_UV_pump_count_per_reference": 0.2
+    },
+    "bounds_example": {
+      "pair_count": [
+        0.95,
+        1.05
+      ],
+      "additional_UV_pump_count": [
+        0.18,
+        0.22
+      ],
+      "total_other_signed_pump_number_error": 0.02,
+      "other_signed_energy_error_eV": 0.1
+    },
+    "hidden_stokes": {
+      "blue_nm": 780,
+      "red_nm": 820,
+      "count_per_pulse": 80
+    },
+    "fundamentals": {
+      "h_J_s": 6.62607015e-34,
+      "c_m_s": 299792458,
+      "eV_J": 1.602176634e-19
+    },
+    "meaning": "All photon yields and tolerances under new_protocol are independent illustrative gates/requirements. Subtract every other input/output in the pulse/control-volume ledger, including all differences in the rejected broadband pump outside the chosen window. Peak position alone never establishes these bounds."
+  }
+}

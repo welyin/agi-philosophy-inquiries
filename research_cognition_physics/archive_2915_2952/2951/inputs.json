@@ -1,0 +1,18 @@
+{
+  "material": "../2947/inputs.json",
+  "generator": "../2947/check.py",
+  "theta_deg": 45,
+  "strain_halfwidth": 0.0025,
+  "force_test_strain": 0.002,
+  "frame_inertia_total": 8000000000.0,
+  "calibration_fraction_inertia": 0.00001,
+  "calibration_fraction_spring": 0.00001,
+  "curvature_residual": 0.02,
+  "curvature_residual_definition": "All retained scalar and material terms are even in s. After subtraction at s=0, the error of the matter operator versus the registered strain law has norm <=0.5*curvature_residual*s^2 throughout the interval. It is an independent component/control certificate.",
+  "mechanics": "Canonical coordinate s, conjugate momentum p_s, Hilbert space L2([-A,A],ds), reflecting Dirichlet stops for the effective model, state-independent mass, potential K_s*s^2/2 with K_s measured on the independent frame. Additional constraint, geometric, motion-induced orbital or mounting terms must be absent or within stated bounds.",
+  "free_control": "Independent tag translations and momenta (7,8) in x, zero y,z throughout. No scattering at this setting.",
+  "spectral_readout_width_per_line": 1e-8,
+  "readout_time": 2000000000.0,
+  "cutoff_standard_deviations": 5.0,
+  "extra_inertia_fraction_in_competitor": 0.002
+}

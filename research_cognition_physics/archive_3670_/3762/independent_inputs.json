@@ -1,0 +1,21 @@
+{
+  "circuit": "../3692/inputs.json",
+  "frozen_four_dipoles": "../3760/coherent_results.json",
+  "source": "https://arxiv.org/pdf/2005.04260",
+  "controls": "two continuously variable, calibrated differential offset gates whose induced link-charge vectors are the same two parallel +x unit vectors as in round 3760; zero-source winding fixed, no matter pairs simultaneously loaded",
+  "compact_auxiliary_charging_Hz": 5000000000,
+  "temperatures_kelvin": [
+    0.12,
+    0.55
+  ],
+  "periodic_offsets_per_scan": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "independent_point_bias_uncertainty": 0.00005,
+  "readout_error_each_Hz": 1000000,
+  "calibration": "Units calibrated from electrometry and individual gate response. Hold out genuine two-pair reversible work. Extra island is a separately registered alternative, not assumed part of the base noncompact loop.",
+  "calibration_domain": "same offset vector per unit gate or genuine source in field Hamiltonian after Gauss transformation, state-independent source return; direct cross-feed must be separately bounded; no thermometry or work privilege inferred"
+}

@@ -1,0 +1,14 @@
+{
+  "units": "BFSS SYM matrix units; [X]=E, [v]=E^2, [g_YM^2]=E^3. For the optional D0 dictionary use 2*pi*alpha'=1 in numerical units.",
+  "g_YM_squared": 1e-7,
+  "scattering": [
+    {"name": "calibration", "N1": 1, "N2": 1, "b": 0.4, "speed": 0.0128},
+    {"name": "changed_speed_and_b", "N1": 1, "N2": 1, "b": 0.5, "speed": 0.04},
+    {"name": "two_by_three", "N1": 2, "N2": 3, "b": 0.5, "speed": 0.04},
+    {"name": "scaled_geometry", "N1": 2, "N2": 3, "b": 0.6, "speed": 0.0576},
+    {"name": "soft_mode_loss_test", "N1": 1, "N2": 1, "b": 0.4, "speed": 0.048}
+  ],
+  "determinant": {"Euclidean_offsets": [0, 2, -2, 1, -1], "log_Z_coefficients": [-6, -1, -1, 4, 4]},
+  "source_phase_ratio_angles": [60, 90, 120],
+  "references": ["https://arxiv.org/pdf/hep-th/9608024#page=19", "https://arxiv.org/pdf/hep-th/9705091#page=9", "https://arxiv.org/pdf/hep-th/9610043#page=14"]
+}

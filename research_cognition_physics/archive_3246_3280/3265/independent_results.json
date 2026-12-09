@@ -1,0 +1,67 @@
+{
+  "units": "same reduced vertex conventions as 3264-3265",
+  "magnetic_calibration": {
+    "k": 0.392699081699,
+    "grating_wavenumber": 0.785398163397,
+    "scalar_relative_quadrature": 0.7,
+    "signed_amplitude": 0.843218629778,
+    "slope_in_mu": 0.533363582174,
+    "reduced_spin_plus_minus_probabilities": [
+      1.88024878021,
+      0.0993608881433
+    ],
+    "mu_reconstructed": 0.35,
+    "mu_box_from_amplitude_error_0.005": [
+      0.340625531688,
+      0.359374468312
+    ]
+  },
+  "optical_calibration": {
+    "q": 1.0471975512,
+    "ports": {
+      "parallel": 3.61467458137,
+      "signed_crossed": 1.98383863793,
+      "B_over_D": 0.548829111244,
+      "contact_slope": -1.3355203103,
+      "minimum_virtual_gap": 0.267022884143
+    },
+    "lambda_injected": 0.8,
+    "lambda_box_from_G_and_optical_ratio_errors_0.005": [
+      0.767803375243,
+      0.832559784081
+    ]
+  },
+  "unsigned_magnetic_ambiguity": {
+    "also_fits_signed_optical_ratio_at_q": 1.0471975512,
+    "alternative_mu": -2.81189053006,
+    "alternative_lambda": 6.58164457165,
+    "alternative_optical_parallel_at_q": 19.5024462484
+  },
+  "holdout": {
+    "q": 0.785398163397,
+    "ports": {
+      "parallel": 3.57183980158,
+      "signed_crossed": 2.29448888474,
+      "B_over_D": 0.642382920903,
+      "contact_slope": -0.836553279144,
+      "minimum_virtual_gap": 0.240642404913
+    },
+    "alternative_ports": {
+      "parallel": 14.1808118499,
+      "signed_crossed": 7.96313537441,
+      "B_over_D": 0.561542982071,
+      "contact_slope": -0.836553279144,
+      "minimum_virtual_gap": 0.240642404913
+    },
+    "conservative_signed_crossed_prediction_box": [
+      2.23515293806,
+      2.35389716217
+    ],
+    "conservative_B_over_D_prediction_box": [
+      0.622987620669,
+      0.661920456902
+    ],
+    "signed_static_bragg": 0.994970090393,
+    "alternative_signed_static_bragg": -1.0114358935
+  }
+}

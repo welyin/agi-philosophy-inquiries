@@ -1,0 +1,56 @@
+{
+  "round": 3063,
+  "curvature": "(Ls)_j=2 s_j-s_{j-1}-s_{j+1}; unit lattice spacing and one unit of moved energy",
+  "reference_rounds": [
+    3061,
+    3062
+  ],
+  "field_half_windows_M": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "rings": [
+    8,
+    16,
+    64
+  ],
+  "controlled_example": {
+    "source_initial": [
+      0,
+      2,
+      0
+    ],
+    "source_final": [
+      1,
+      0,
+      1
+    ],
+    "field_initial": [
+      0,
+      0,
+      0
+    ],
+    "field_final": [
+      0,
+      -1,
+      0
+    ],
+    "payload": "arbitrary degenerate internal state including an inaccessible reference",
+    "source_energy_unit": 1,
+    "field_cost_per_s_squared": 0.25,
+    "local_battery_quanta_initial": 1,
+    "local_battery_quanta_final": 0,
+    "angles_radians": [
+      0,
+      0.3,
+      0.7853981633974483,
+      1.5707963267948966
+    ]
+  },
+  "finite_window_model": "continuous expectation differences or real-valued shifts. The exact three-cell positive construction also works on a bounded integer register. The sup and L2 norm bounds do not assert a quantum trace-distance bound.",
+  "literature": "https://doi.org/10.1103/PhysRevB.106.195139",
+  "scope": "rigid isolated one-step source change; fixed background; raw local height operator and its curvature are part of the model; allow compensating material only in registered cases"
+}

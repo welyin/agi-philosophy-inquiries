@@ -1,0 +1,57 @@
+{
+  "unit_check_only": {
+    "run_I_nominal_pC": 18.310024557,
+    "run_I_C_at_approx_10V_pF": 1.8310024556999998
+  },
+  "pre2019": {
+    "sphere_h_1e34_Js": 6.626070058833098,
+    "recoil_h_over_e2_ohm": 25812.807438073243,
+    "mechanical_j2k_offset_ppm": 0.018839689,
+    "hall_k_offset_ppm": 0.028742583,
+    "inferred_j_offset_ppm": -0.004951447,
+    "inferred_j_uncertainty": {
+      "rss_ppm": 0.016827060893231074,
+      "covariance_range_ppm": [
+        0.0,
+        0.028598007377699314
+      ]
+    }
+  },
+  "holdout": {
+    "ECCS_conditional_prediction_ppm": -0.004528139,
+    "prediction_uncertainty": {
+      "rss_ppm": 0.016827060893231074,
+      "covariance_range_ppm": [
+        0.0,
+        0.028598007377699314
+      ]
+    },
+    "ECCS_observed_ppm": -0.1,
+    "observed_minus_predicted_ppm": -0.09547186075042902,
+    "effective_pump_times_d_minus_one_ppm": -0.095471861,
+    "transfer_uncertainty": {
+      "rss_ppm": 0.9201539649745197,
+      "covariance_range_ppm": [
+        0.8914020846223099,
+        0.9485980993777084
+      ]
+    },
+    "triangle_times_d_minus_one_ppm": -0.071680727,
+    "triangle_uncertainty": {
+      "rss_ppm": 0.9201802546742319,
+      "covariance_range_ppm": [
+        0.9017920769431986,
+        0.9382081070568196
+      ]
+    }
+  },
+  "passive_example": {
+    "sine_C_high_over_low_minus_one_ppm": -0.099989891,
+    "ac_over_settled_dc_minus_one_ppm": -0.09999989,
+    "ramp_plateau_voltage_relative_bias_bound_ppm": 5.066058168905204e-06,
+    "compensating_pump_factor_minus_one_ppm": 0.099989901,
+    "corner_loss_tangent_ppm": 0.04999999750000012,
+    "max_half_width_ppm_per_model_for_disjoint_corner_bands": 0.02499999875000006,
+    "relaxation_time_s": 0.15915494309189535
+  }
+}

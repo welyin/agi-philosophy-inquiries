@@ -1,0 +1,39 @@
+{
+  "round": 3033,
+  "study_2024": {
+    "paper": "https://doi.org/10.1038/s41567-024-02589-8",
+    "authors_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11473371/",
+    "source_archive": "https://phaidra.univie.ac.at/o:2068446",
+    "wavelength_um": 1.064,
+    "distance_um": [18.408, 0.005],
+    "phase_over_pi": [0.50, 0.08],
+    "relative_angle_and_distance_comment": "Distance from far-field interferometric calibration. Optical phase is set after optimisation via the two spectra; its uncertainty is from scan step. Common x,y labels and two heterodyne position channels.",
+    "bare_frequency_kHz": 27.5,
+    "gas_width_kHz": [0.46, 0.02],
+    "gas_width_definition": "gamma/(2pi) as energy-decay linewidth; envelope decay is gamma/2",
+    "fig2_normalized": [
+      {"name": "weak", "g_over_gamma": [-0.01, 0.03], "delta_over_gamma": [1.18, 0.05], "observed": "thermal, no preferred relative phase apart from residual noise"},
+      {"name": "middle", "g_over_gamma": [0.32, 0.05], "delta_over_gamma": [1.19, 0.05], "observed": "correlated linear motion"},
+      {"name": "high", "g_over_gamma": [1.04, 0.08], "delta_over_gamma": [1.37, 0.06], "observed": "nonzero limit cycle, a stable path in the two measured positions"}
+    ],
+    "fig3_fixed_g_over_gamma": [0.58, 0.05],
+    "ed6_rows": [
+      {"name": "i", "delta_kHz":4.78, "g_kHz":0.00, "channel1_rice_displacement":0},
+      {"name": "ii", "delta_kHz":0.40, "g_kHz":0.28, "channel1_rice_displacement":1.7},
+      {"name": "iii", "delta_kHz":0.35, "g_kHz":0.49, "channel1_rice_displacement":2.7},
+      {"name": "iv", "delta_kHz":-0.22, "g_kHz":0.49, "delta_half_kHz":0.15, "g_half_kHz":0.03, "rice_centres":[0,3.1], "fitted_mixture_weights":[0.56,0.44]}
+    ],
+    "calibration_provenance": "Fig 2 and accompanying main text give dimensionless controls/widths and observed types. Fig 3a supplies a coupling from an eigenfrequency fit for a separate fixed-polarization scan. Methods M13–14, Extended Data Fig 6 and its prose give the 4 detunings, couplings, displaced Rice amplitudes and the fitted mixture. No fabrication of per-row uncertainties from another run. Centre-to-centre amplitude transfer assumes common channel gain and equal mode amplitudes. The published repository served a human-verification page; only tabulated or written numbers used.",
+    "electrostatic_background_reported_Hz": [-0.077,0.030]
+  },
+  "study_2022": {
+    "paper": "https://doi.org/10.1126/science.abp9941",
+    "numerical_source": "https://arxiv.org/pdf/2203.04198",
+    "final_supplement": "https://www.klaus-hornberger.de/pdf/science1_supp.pdf",
+    "distance_um_approx": 3.15,
+    "reference_frequency_kHz_approx": 50,
+    "optical_phase_over_pi": [0,1],
+    "signed_breathing_minus_com_kHz_approx": [8,-8],
+    "units_and_scope": "Values from the experimenters' preprint Fig 2 caption and adjacent text, not digitized points. Fit of normalized coupling scale given as ±(0.09±0.01); printed ±8 kHz is only approximate. Distinct experiment and apparatus settings from 2024. Do not combine with the different 51/63-kHz example or the high-charge control."
+  }
+}

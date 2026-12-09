@@ -1,0 +1,14 @@
+{
+  "apparatus": "https://doi.org/10.1126/science.abl6277",
+  "source": "https://doi.org/10.7910/DVN/XWUHTS",
+  "prior": "../3847/inputs.json",
+  "model": "open matched 36-site chain, exact all-monomer preparation, constraint enforced, m=0, exchange kappa/2, angular evolution time theta=kappa*t/(2*hbar)",
+  "theta": 0.1,
+  "max_active_dimers": 4,
+  "taylor_degree": 26,
+  "control_budget": {
+    "residual_mass_over_kappa": 0.0005,
+    "pulse_angle_error_for_dimer_radian": 0.0005
+  },
+  "phase_pulse": "exp(i*pi*D) produced by a uniform short matter energy pulse with integral pi*hbar/2 or turning exchange off during the pulse; residual exchange, detector channels and resources registered separately"
+}

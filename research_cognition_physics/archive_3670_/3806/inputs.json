@@ -1,0 +1,29 @@
+{
+  "profiles": "../3804/independent_profiles.json",
+  "parameters": "../3804/independent_inputs.json",
+  "compensation": "../3804/independent_results.json",
+  "grid_nm": 2.5,
+  "outer_wall_nm": 350,
+  "gas_temperatures_meV": [
+    0,
+    1.42,
+    3
+  ],
+  "kick_nm_inverse": [
+    0.04,
+    0.1
+  ],
+  "far_hop_distance_nm": 20,
+  "far_hop_meV": 0.55,
+  "force_pulse_readout_energy_halfwidth_meV": 0.01,
+  "relative_k_calibration_halfwidth": 0.001,
+  "reference": "cold empty left; calibration absolute work mean of opposite 0.04 nm^-1 kicks; other windows are holdouts",
+  "prep": "thermal batch confined to one side; fixed electrostatic source, no bath during kick, inclusive supplied energy measured on separately prepared trials",
+  "flat_pulse_durations_ps": [
+    0.02,
+    0.1,
+    0.5,
+    1.0,
+    2.0
+  ]
+}

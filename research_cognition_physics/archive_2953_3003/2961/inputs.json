@@ -1,0 +1,60 @@
+{
+  "round": 2961,
+  "vacuum_c_m_s": 299792458,
+  "planck_J_s": 6.62607015e-34,
+  "boltzmann_J_K": 1.380649e-23,
+  "fixtures_mm": {
+    "A": [
+      20,
+      9
+    ],
+    "B": [
+      25,
+      9
+    ],
+    "C": [
+      9,
+      25
+    ]
+  },
+  "bulk_force_plate_length_m": 0.2,
+  "ports_GHz": [
+    [
+      10.5,
+      11.5
+    ],
+    [
+      12.5,
+      13.5
+    ]
+  ],
+  "cold_K": 0.35,
+  "hot_K": [
+    1.2,
+    0.7
+  ],
+  "tone_GHz": 13,
+  "tone_power_W": 0.001,
+  "threshold_probe_GHz": [
+    11,
+    13
+  ],
+  "pickup_spacing_m": 0.04,
+  "calibration": {
+    "half_dimension_mm": 0.005,
+    "plate_length_half_m": 0.0002,
+    "temperature_half_K": 0.002,
+    "frequency_edge_half_GHz": 0.001,
+    "tone_power_fraction": 0.005,
+    "per_propagating_mode_fraction": 0.02,
+    "net_heat_residual_W": 2e-16,
+    "thermal_plate_residual_N": 1e-23,
+    "tone_plate_residual_N": 5e-13
+  },
+  "new_physics": "Vacuum Maxwell rectangular PEC walls, simply connected, uniform bulk with matched modal ports. Prescribed switch of one reservoir passband at fixed geometry; same guide and support in each reference subtraction.",
+  "sources": [
+    "https://doi.org/10.6028/NIST.TN.2109",
+    "https://doi.org/10.1038/nature05276"
+  ],
+  "scope": "Two supplied temperature spectra / two matched windows, no claims of measurements or absolute equilibrium wall force; conditional error certificates per mode on actual power and local field, including reflections, leakage, thermal expansion and end spillover."
+}

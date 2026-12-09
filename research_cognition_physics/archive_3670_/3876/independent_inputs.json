@@ -1,0 +1,36 @@
+{
+  "sources": {
+    "February": "https://logbook.virgo-gw.eu/virgo/?r=44794",
+    "February_comment": "https://logbook.virgo-gw.eu/virgo/?r=44806",
+    "May": "https://logbook.virgo-gw.eu/virgo/?r=45918",
+    "O3_control": "https://doi.org/10.1088/1361-6382/acd92d"
+  },
+  "february": {
+    "shutter_edges_gps": [1233601273, 1233601874, 1233601998, 1233603138],
+    "new_state": ["open", "closed", "open", "closed"],
+    "low_band_Hz": [20, 40],
+    "high_bands_Hz": [[1600,1700],[2600,2800]],
+    "low_reported_dB_approx": 0.3,
+    "high_reported_dB_approx": -2.5
+  },
+  "may": {
+    "nominal_squeeze_plateau_s": 600,
+    "rows_shot_scan_sqz_asqz_end_gps": [
+      [1.9,1242206578,1242206818,1242208221,null,null],
+      [2.8,1242209895,1242210136,1242211334,1242211990,1242212583],
+      [4.4,1242213670,1242213730,1242214691,1242215435,1242216035],
+      [6.3,1242216765,1242216825,1242217846,1242218571,1242219172]
+    ],
+    "reported_scan_extrema_dB": [[-2.42,4.23],[-2.79,5.18],[-2.96,6.68],[-3.25,8.46]]
+  },
+  "design": {
+    "candidate_frequency_Hz": 35,
+    "duration_per_sign_s": 8,
+    "guard_each_end_s": 5,
+    "target_gain_change": 0.10,
+    "z_threshold": 5,
+    "proportional_source_noise_ASD_sqrt_s": 0.25,
+    "illustrative_cal_line_off_bandpower_fraction": 0.10,
+    "note": "calibration design only: no tagged arm force or phase-resolved strain was published in these two logbook tables; February low-band power proxy at the candidate line is an explicit assumption; May tabulated extrema do not specify that low-frequency noise"
+  }
+}

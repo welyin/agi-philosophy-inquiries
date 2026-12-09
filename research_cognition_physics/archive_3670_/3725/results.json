@@ -1,0 +1,104 @@
+{
+  "calibration": {
+    "decay_constant_per_s": 4.426192105863564e-19,
+    "half_life_yr": 49623939043.52415,
+    "half_life_box_yr": [
+      49528201540.54629,
+      49687969932.612564
+    ]
+  },
+  "electron_half_life_holdouts": {
+    "liquid": {
+      "value_yr": 49670000000,
+      "quoted_error_yr": 320000000,
+      "relative_difference_from_ingrowth": 0.0009282003275768543,
+      "difference_in_own_error_units": 0.1439404889870405
+    },
+    "crystal": {
+      "value_yr": 50800000000,
+      "quoted_error_yr": 1300000000,
+      "relative_difference_from_ingrowth": 0.023699468021761712,
+      "difference_in_own_error_units": 0.9046622742121946
+    }
+  },
+  "crystal": {
+    "intrinsic_Bq": 145.13483915126625,
+    "predicted_decays_live": 11671569.602737641,
+    "intrinsic_count_box": [
+      11649419.113050217,
+      11701263.368525915
+    ],
+    "prediction_minus_extrapolated_count_in_own_error_units": 0.9364469059918654,
+    "unfolded_window_fraction_inferred_with_independent_rate": 0.8346777966962518,
+    "window_fraction_printed_error_box": [
+      0.8244408912244915,
+      0.8444197864750302
+    ],
+    "inferred_unfolded_complement_below_10_or_above_282": 1929569.602737641,
+    "shape_tests": {
+      "Xi_calculation": {
+        "spectrum_area": 0.9999746916239125,
+        "mean_electron_kinetic_keV": 115.18712152461707,
+        "fraction_in_unfolded_window": 0.967094803370703,
+        "window_prediction": 11287514.309987033,
+        "window_minus_measured": 1545514.3099870328,
+        "difference_divided_by_unfolded_count_uncertainty_only": 16.26857168407403,
+        "interval_varying_only_ingrowth_and_crystal_inventory": [
+          11266092.686518209,
+          11316230.99657338
+        ]
+      },
+      "2007_shape_in_2022_evaluation": {
+        "spectrum_area": 1.0000148701448413,
+        "mean_electron_kinetic_keV": 56.47175323995934,
+        "fraction_in_unfolded_window": 0.8545825399182707,
+        "window_prediction": 9974319.595940415,
+        "window_minus_measured": 232319.59594041482,
+        "difference_divided_by_unfolded_count_uncertainty_only": 2.445469430951735,
+        "interval_varying_only_ingrowth_and_crystal_inventory": [
+          9955390.174202902,
+          9999695.369727496
+        ]
+      }
+    },
+    "minimum_mass_to_move_across_window_for_either_spectrum_or_any_convex_mix": 0.010162753443240469
+  },
+  "cold": {
+    "initial_activity_Bq": 1.7704768423454256e-15,
+    "mean_time_to_first_with_no_losses_yr": 17898052.691867124,
+    "max_mean_decay_power_W_in_printed_box": 8.022707675866408e-29,
+    "upper_power_relative_to_3721_one_photon_peak": 6.35200711590391e-05,
+    "expected_electron_emitted_power_W_with_shape": 1.601887142439687e-29,
+    "available_energy_minus_mean_electron_keV": 225.80324676004062,
+    "windows": [
+      {
+        "duration_s": 0.001,
+        "P_any_decay": 1.7704768423454255e-18,
+        "expected_total_release_upper_J": 8.022707675866409e-32,
+        "expected_electron_kinetic_emission_J_with_shape": 1.6018871424396868e-32,
+        "material_trap_absorbed_heat_lower_J": 0.0
+      },
+      {
+        "duration_s": 0.002,
+        "P_any_decay": 3.540953684690851e-18,
+        "expected_total_release_upper_J": 1.6045415351732819e-31,
+        "expected_electron_kinetic_emission_J_with_shape": 3.2037742848793737e-32,
+        "material_trap_absorbed_heat_lower_J": 0.0
+      },
+      {
+        "duration_s": 0.005,
+        "P_any_decay": 8.852384211727128e-18,
+        "expected_total_release_upper_J": 4.011353837933204e-31,
+        "expected_electron_kinetic_emission_J_with_shape": 8.009435712198436e-32,
+        "material_trap_absorbed_heat_lower_J": 0.0
+      },
+      {
+        "duration_s": 0.009,
+        "P_any_decay": 1.593429158110883e-17,
+        "expected_total_release_upper_J": 7.2204369082797665e-31,
+        "expected_electron_kinetic_emission_J_with_shape": 1.4416984281957182e-31,
+        "material_trap_absorbed_heat_lower_J": 0.0
+      }
+    ]
+  }
+}

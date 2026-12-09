@@ -1,0 +1,69 @@
+{
+  "source": {
+    "paper": "https://doi.org/10.1103/PhysRevA.107.013521",
+    "public_pdf": "https://discovery.ucl.ac.uk/id/eprint/10165054/1/PhysRevA.107.013521.pdf",
+    "locations": "section IV, size-specific independent 70 nm SLD fits; Fig.4 caption labels the laser power; Eq (1)-(2) and appendices for illumination"
+  },
+  "old": "../../archive_2953_3003/2994/proof.md",
+  "q_order": [
+    "polarization x",
+    "transverse y",
+    "propagation z"
+  ],
+  "sample_radius_nm": [
+    70,
+    20
+  ],
+  "position_temperature_intercepts_K_per_s": [
+    [
+      0.12,
+      0.02
+    ],
+    [
+      0.74,
+      0.07
+    ],
+    [
+      1.03,
+      0.25
+    ]
+  ],
+  "focused_direction_eigenvalues": [
+    1,
+    1.81,
+    5.4
+  ],
+  "nominal_large_sphere_theory_K_per_s": [
+    [
+      0.12,
+      0.1
+    ],
+    [
+      0.31,
+      0.26
+    ],
+    [
+      0.9,
+      0.78
+    ]
+  ],
+  "point_laser_power_mW_not_assigned_to_SLD": 105,
+  "SLD_70nm_focus_power_mW": null,
+  "laser_pooled_intercept_K_per_s": [
+    0.02,
+    0.01
+  ],
+  "small_sphere_pooled_yz_for_reuse_only": [
+    0.45,
+    0.07
+  ],
+  "box_multipliers": [
+    0,
+    1,
+    2
+  ],
+  "kB_J_K": 1.380649e-23,
+  "NA": 0.77,
+  "proposed_IID_dipole_domain": "independent elastic far-field single-electric-dipole scattering, no correlations between events, common timing weights across axes, no trap transfer gains varying independently",
+  "decision": "train x; hold out y+z; include unknown rotations and nonnegative common isotropic heating"
+}

@@ -1,0 +1,136 @@
+{
+  "apparatus": "Chicago 133Cs shaken lattice, Yao, Zhang & Chin 2022. Each plotted point summarizes different destructive imaging runs.",
+  "article": "https://doi.org/10.1038/s41586-021-04250-3",
+  "workbook": {
+    "name": "41586_2021_4250_MOESM4_ESM.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-021-04250-3/MediaObjects/41586_2021_4250_MOESM4_ESM.xlsx",
+    "sha256": "f3f7954c3890cd861003e29cce2782c5a3fa38daa8c093fb5c30a8cb52699835",
+    "ranges": {
+      "Fig4c": "A2:I8",
+      "Fig4d": "A2:C4"
+    },
+    "units": [
+      "ms, um and um as alternating columns for magenta/red/blue/black",
+      "a0/s, mm/s^2, mm/s^2"
+    ],
+    "meaning": "Individual position errors as distributed. No joint covariance for different times or controls provided. Null is absent."
+  },
+  "controls": {
+    "initial_a0": 15,
+    "final_a0": {
+      "magenta": 15,
+      "red": 30,
+      "blue": 45,
+      "black": 0
+    },
+    "ramp_ms": 66,
+    "hold_ms": 132,
+    "training": [
+      "magenta",
+      "blue"
+    ],
+    "holdout": [
+      "red",
+      "black"
+    ],
+    "exception": "The authors exclude the ramp to zero from their fit because the wall moves out of the cloud. Entries returned by the source before disappearance are reported as an extrapolation stress test."
+  },
+  "rows": {
+    "Fig4c": [
+      [
+        0,
+        0,
+        0.128516826705537,
+        0,
+        0.160194867941008,
+        0,
+        0.141563481040569,
+        0,
+        0.154993500484464
+      ],
+      [
+        33,
+        -0.794849147546159,
+        0.129276964994769,
+        -0.0464796404810075,
+        0.10347987590163,
+        0.186806337530082,
+        0.126145526693792,
+        -3.72921255524299,
+        0.114485191725737
+      ],
+      [
+        66,
+        -0.92365075224335,
+        0.165738336751499,
+        -0.345079255374245,
+        0.0931541626328187,
+        0.888411236684412,
+        0.103731344934723,
+        -7.30701338148446,
+        0.177486892365801
+      ],
+      [
+        99,
+        -2.43060893507442,
+        0.17309122962337,
+        -0.516196861853507,
+        0.0990939068482898,
+        1.82794981441306,
+        0.0820041309766018,
+        -5.83762493006381,
+        0.183744436962777
+      ],
+      [
+        132,
+        -1.42576457619327,
+        0.233508264828048,
+        -1.84965905045021,
+        0.106943151624496,
+        0.690239565849006,
+        0.107250310893571,
+        -6.73101596435046,
+        0.113758510507613
+      ],
+      [
+        165,
+        -4.19107517264599,
+        0.118022566349418,
+        -1.17918147161726,
+        0.0948579412698344,
+        3.16539424319838,
+        0.133261214116091,
+        -7.11222601221311,
+        0.127191814107169
+      ],
+      [
+        198,
+        -3.354523482777,
+        0.154872409936331,
+        -0.387425940183218,
+        0.128191455510447,
+        5.46615681298138,
+        0.124602585567273,
+        null,
+        null
+      ]
+    ],
+    "Fig4d": [
+      [
+        0,
+        -0.03,
+        0.2
+      ],
+      [
+        227.272727272727,
+        0.23,
+        0.2
+      ],
+      [
+        454.545454545455,
+        0.68,
+        0.2
+      ]
+    ]
+  }
+}

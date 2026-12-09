@@ -1,0 +1,12 @@
+{
+  "spatial_axis_hoppings": [1,1,1],
+  "internal_open_path_hopping": 1,
+  "internal_sites": 4,
+  "J_time_units": "hbar=1, unit spatial spacing; one continuously acting Hermitian Hamiltonian",
+  "filling": "all negative one-particle states filled, add one charge from a counted reservoir",
+  "packet": {"periodic_side": 256, "momentum_center_indices":[12,7,-4], "x_index_offsets":[-3,-2,-1,0,1,2,3], "x_index_weights":[1,6,15,20,15,6,1], "times":[0,4,10,24,40]},
+  "moving_local_clock": {"sides":[4096,4,4],"target_velocity":0.6,"even_x_receiver_sites":[0,2,4,10,24]},
+  "static_disorder_check": {"sites":[4,4,4], "seed":53811, "edge_amplitude_range":[0.7,1.2], "edge_phase_range":[-1.1,1.1]},
+  "diagonal_competing_hopping_over_J": 0.15,
+  "sources": ["https://doi.org/10.1103/PhysRevD.16.3031","https://doi.org/10.1126/science.aac7605","../../archive_3329_3386/3379/proof.md","../3405/proof.md"]
+}

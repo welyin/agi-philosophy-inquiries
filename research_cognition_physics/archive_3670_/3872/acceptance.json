@@ -1,0 +1,37 @@
+{
+  "round": 3872,
+  "date": "2026-12-08",
+  "status": "ACCEPTED_CONDITIONAL_SCOPE",
+  "new_axioms": 0,
+  "scope": "同一悬浮二氧化硅颗粒两机械方向的跨轴预报、独立校准光源及相同热边际可给相反转换功的条件。",
+  "python_checks": [
+    {
+      "interpreter": "D:/workspace/agi-soca/.venv/Scripts/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "check.py --check --source-dir <ETH published particle CSV files>"
+      ]
+    },
+    {
+      "interpreter": "C:/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "check.py --check --source-dir <ETH published particle CSV files>"
+      ]
+    }
+  ],
+  "sha256": {
+    "archive_3670_/3872/check.py": "944608ff6728fb7d46e995e99af86ac0b32aa57de100c8ab073d121c2b1a5a14",
+    "archive_3670_/3872/independent_check.py": "7fe83790b60125af6efcb7b55bb95f5395ae7ada17ce66a3d8e972c6c4c82830",
+    "archive_3670_/3872/independent_inputs.json": "d1ee1659ff2fee3acf1dd8faecf4b69dbe0bc7f3c3a65a943cfc63d65360cc6b",
+    "archive_3670_/3872/independent_results.json": "267d36239956ce3f5c786090eac2e3e7fbebdaef1e1acc3f8caaf1daa82be177",
+    "archive_3670_/3872/independent_review.md": "e8cad3a8c2a218fe476d9b89183d2aa38c1c30fcaea41aedfcb0bf0e51554456",
+    "archive_3670_/3872/inputs.json": "070d139b399f979bf2682b5550202008e7bccac0035e1b53bc4d7bbe3421bb56",
+    "archive_3670_/3872/proof.md": "e72316957b51c87154901e076a4fa04e60600999f25b2f980cc52baf157998c8",
+    "archive_3670_/3872/protocol.md": "8dae4b87613f3846843c51a59fa80dc85306ee1907b7d52ed6f1924cdaba683e",
+    "archive_3670_/3872/results.json": "7be8557f0e2fdd074a03ef8db926c3fcece6e9a95dbf3c46c4766aa237708938",
+    "archive_3670_/research_note_3872.md": "2e65b238131d3a456b4bc0d16ab253610928aa7d2a7aa23492f9cddafa90bf51"
+  }
+}

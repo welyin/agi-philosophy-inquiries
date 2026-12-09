@@ -1,0 +1,106 @@
+{
+  "original": {
+    "active_one_direction_weight": 0.21516654721476,
+    "pole": 2.2575700899932545,
+    "zero_frequency_lost_inertia": 0.03740081092564063
+  },
+  "positive_hidden_tether": {
+    "mass_in_s_coordinate": 0.055,
+    "natural_frequency": 8.0,
+    "locked_force_spectral_weight": 14.08,
+    "commutator_sum_rule_contribution": 225.28
+  },
+  "branch_response": [
+    {
+      "omega": 0,
+      "original_blocked_minus_full": -0.03740081092564063,
+      "with_hidden_locked_mass": 0.017599189074359367,
+      "new_residual": 0.055
+    },
+    {
+      "omega": 0.4515140179986509,
+      "original_blocked_minus_full": -0.03895917804754233,
+      "with_hidden_locked_mass": 0.01621657821024069,
+      "new_residual": 0.05517575625778302
+    },
+    {
+      "omega": 0.8,
+      "original_blocked_minus_full": -0.042771810568953975,
+      "with_hidden_locked_mass": 0.012783744986601585,
+      "new_residual": 0.05555555555555556
+    },
+    {
+      "omega": 1.1287850449966272,
+      "original_blocked_minus_full": -0.04986774790085418,
+      "with_hidden_locked_mass": 0.00624947201123633,
+      "new_residual": 0.05611721991209051
+    },
+    {
+      "omega": 1.5,
+      "original_blocked_minus_full": -0.0669627982767029,
+      "with_hidden_locked_mass": -0.009958749693706949,
+      "new_residual": 0.05700404858299595
+    },
+    {
+      "omega": 1.85,
+      "original_blocked_minus_full": -0.11386132038184066,
+      "with_hidden_locked_mass": -0.05575393727755276,
+      "new_residual": 0.058107383104287896
+    }
+  ],
+  "sign_reversal_frequency": 1.3130937461318823,
+  "two_window_residual": {
+    "frequencies": [
+      0.8,
+      1.5,
+      1.85
+    ],
+    "threshold": 6.0,
+    "first_two_readouts": [
+      0.05555555555555556,
+      0.05700404858299595
+    ],
+    "intercept_bounds_exact_windows": [
+      0.054979757085020245,
+      0.055015744489428704
+    ],
+    "intercept_bounds_frequency_half_0p0005_readout_half_0p00001": [
+      0.05496024069637346,
+      0.05503464522273292
+    ],
+    "pure_contact_matched_at_first_window": 0.05555555555555556,
+    "separation_at_second_window_from_pure_contact": 0.0014484930274403923,
+    "alternative_pole": 6.0,
+    "alternative_mass": 0.02982456140350867,
+    "alternative_contact": 0.025191183085920037,
+    "alternative_total_at_rest": 0.05501574448942871,
+    "original_and_alternative_at_third_window": [
+      0.058107383104287896,
+      0.0581490285475519
+    ],
+    "separation_at_third_window_after_two_exact_fits": 4.164544326400177e-05,
+    "third_window_competing_prediction_with_all_freq_half_1e_5_and_two_training_responses_half_1e_6": [
+      0.05814634883779191,
+      0.058151708536232624
+    ],
+    "third_window_gap_after_target_and_training_widths": 3.793024210376611e-05,
+    "max_tail_sumrule_allowing_at_most_original_lost_inertia": 48.47145095963026
+  },
+  "independent_real_air_track": {
+    "paper": "https://doi.org/10.1088/1367-2630/10/4/043020",
+    "outer_and_inner_g": [
+      101.1,
+      46.47
+    ],
+    "each_inner_spring_N_per_m": 37.0,
+    "pole_Hz": 6.35111030077237,
+    "predicted_cancellation_Hz": 7.673139892835429,
+    "empirical_nearest_scan_Hz": 7.57,
+    "reported_minus_predicted_Hz": -0.10313989283542835,
+    "required_abs_inner_to_outer_ratio_for_zero": 2.1755971594577144,
+    "reported_abs_ratio": 2.03,
+    "model_signed_ratio_at_reported_frequency": -2.377174315158854,
+    "minimum_residual_mass_magnitude_from_central_ratio_g": 6.765900000000002,
+    "minimum_fraction_total_rest_mass_at_central_ratio": 0.04584874974588333
+  }
+}

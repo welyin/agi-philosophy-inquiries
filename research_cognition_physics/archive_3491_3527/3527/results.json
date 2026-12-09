@@ -1,0 +1,90 @@
+{
+  "scale": {
+    "field_unit_T": 5.182795645,
+    "oscillator_rms_nm": 15.93734004,
+    "matched_disk_radius_nm": 34.12960014,
+    "common_I_kg_m2": 1.388263558e-47,
+    "parabolic_chi_Kg_m2_s2": 2.405821762e-73,
+    "parabolic_B2_meV_per_T2": 0.09307045529,
+    "parabolic_B4_meV_per_T4": -0.0008662109647
+  },
+  "disk": {
+    "chi_over_parabolic": 0.4817532182,
+    "upper_error_chi_ratio": 0.001024592478,
+    "first_radial_gap_meV": 13.45849626,
+    "first_radial_strength_over_parabolic": 0.6384839931,
+    "first_radial_share_of_truncated_chi": 0.9847564886,
+    "first_excitation_radial_parabolic_meV": 10
+  },
+  "finite_field": [
+    {
+      "b_T": 0.5,
+      "parabolic_shift_at_b_meV": 0.02321372611,
+      "disk_shift_at_b_meV": 0.02324155773,
+      "parabolic_difference_meV": -0.001269804105,
+      "disk_difference_meV": -0.0006229296125,
+      "disk_truncation_bound_meV": 3.998870322e-06,
+      "coarse_fine_difference_meV": 3.441691376e-14,
+      "disjoint_per_field_budget_microeV": 0.02008986318
+    },
+    {
+      "b_T": 1,
+      "parabolic_shift_at_b_meV": 0.0922200024,
+      "disk_shift_at_b_meV": 0.0926547661,
+      "parabolic_difference_meV": -0.01902535295,
+      "disk_difference_meV": -0.009821463651,
+      "disk_truncation_bound_meV": 6.398244722e-05,
+      "coarse_fine_difference_meV": 4.651834473e-13,
+      "disjoint_per_field_budget_microeV": 0.2856220891
+    },
+    {
+      "b_T": 2,
+      "parabolic_shift_at_b_meV": 0.3593673331,
+      "disk_shift_at_b_meV": 0.3657083326,
+      "parabolic_difference_meV": -0.2430309951,
+      "disk_difference_meV": -0.1478273593,
+      "disk_truncation_bound_meV": 0.001023750552,
+      "coarse_fine_difference_meV": 4.539479903e-12,
+      "disjoint_per_field_budget_microeV": 2.943121412
+    }
+  ],
+  "finite_arc_exchange": {
+    "radial_chi": 0.4906060927,
+    "mean_r2": 0.9961865941,
+    "mean_r6": 3.546634859,
+    "rows": [
+      {
+        "arcs": 8,
+        "actual_sites": 96,
+        "actual_bonds": 184,
+        "largest_azimuthal_hopping_meV": 509.040113,
+        "apparent_chi": 1.219853655,
+        "finite_field_extrapolation": 1.219846847,
+        "at_1T_stencil_meV": -0.02349272118
+      },
+      {
+        "arcs": 16,
+        "actual_sites": 192,
+        "actual_bonds": 368,
+        "largest_azimuthal_hopping_meV": 2036.160452,
+        "apparent_chi": 0.6729179834,
+        "finite_field_extrapolation": 0.6729170156,
+        "at_1T_stencil_meV": -0.01342955837
+      },
+      {
+        "arcs": 32,
+        "actual_sites": 384,
+        "actual_bonds": 736,
+        "largest_azimuthal_hopping_meV": 8144.641808,
+        "apparent_chi": 0.5361840653,
+        "finite_field_extrapolation": 0.536183806,
+        "at_1T_stencil_meV": -0.01085876281
+      }
+    ]
+  },
+  "published_window_check": {
+    "predicted_3meV_cross_T": 2.764157677,
+    "predicted_angular_gap_at_4T_meV": 2.457032633,
+    "published_text_visibility_T": 4
+  }
+}

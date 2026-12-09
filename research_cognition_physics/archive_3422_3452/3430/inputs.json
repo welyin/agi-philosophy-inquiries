@@ -1,0 +1,33 @@
+{
+  "material": "../../archive_3387_3421/3417/results.json",
+  "solar_calibration": "../3425/inputs.json",
+  "shell": {
+    "source_radius": 40,
+    "receivers": [
+      8,
+      12,
+      16,
+      24
+    ],
+    "length_scale_in_lattice_sites": 8192,
+    "potential_length": 1,
+    "flight_inner": 8,
+    "flight_outer": 16
+  },
+  "quadrature_panels": [
+    128,
+    256
+  ],
+  "finite_quantum_release": {"sites_per_radius": 24, "left_edge": -18, "right_edge": 55, "core_radius": 4, "packet_sigma_sites": 22, "read_radii": [16,8], "read_times": [200,240]},
+  "reference_models": [
+    "clock_only",
+    "retained_clock_coordinate_fall",
+    "unit_coordinate_fall",
+    "unit_local_fall"
+  ],
+  "sources": [
+    "https://arxiv.org/abs/gr-qc/0001069",
+    "https://www.nature.com/articles/nature01997",
+    "https://doi.org/10.1017/S0074180900104954"
+  ]
+}

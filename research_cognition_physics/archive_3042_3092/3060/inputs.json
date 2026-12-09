@@ -1,0 +1,31 @@
+{
+  "round": 3060,
+  "model": "Static optimistic implementation: isotropic linear homogeneous unbounded host; spherical thin transmitting liner with negligible incremental radial stiffness; one extra l=0 scalar wave quantum relative to a pressure-insensitive storage level. Identical local stress transferred to optically probed non-perturbing test material.",
+  "material_input": "../../archive_3004_3041/3027/inputs.json",
+  "constants": {
+    "h_J_s": 6.62607015e-34,
+    "c_m_per_s": 299792458
+  },
+  "design": {
+    "radius_m": 0.000001,
+    "scalar_wave_speed_m_per_s": 299792458,
+    "host_shear_Pa": 30000000000,
+    "relative_stations": [
+      2,
+      4
+    ],
+    "static_cavity_GPa": 0.1,
+    "probe_orientations_cos_sq": [
+      1,
+      0,
+      0.3333333333333333
+    ]
+  },
+  "empirical_context": {
+    "source": "https://doi.org/10.1080/08120090701689332",
+    "author_archive": "https://dspace-test.anu.edu.au/items/2d56bc76-c299-4612-9eda-7d6438900707/full",
+    "quantity": "Seven natural inclusions with reported Raman remnant pressure and adjacent diamond birefringence. Published fit R squared 0.93. Applies to reported samples. No independent observation of a single-quantum source or gravitational clock shift.",
+    "r_squared": 0.93
+  },
+  "classical_elasticity": "https://arxiv.org/abs/1802.04062"
+}

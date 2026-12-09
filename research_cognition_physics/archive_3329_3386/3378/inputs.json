@@ -1,0 +1,15 @@
+{
+  "parent_inputs": "../3377/inputs.json",
+  "high_orbital_gap": 20.0,
+  "mark_and_bank_quantum_energies": [1.2, 1.2],
+  "extra_marker_detuning_test": 0.3,
+  "internal_clock_angular_frequency": 1.0,
+  "periodic_cells_each_direction": 7,
+  "times": [0.10, 0.20, 0.40, 0.80],
+  "intermediate_meter_time": 0.40,
+  "local_initial": "A at origin, low even orbital, spin +z, marker-empty/bank-full",
+  "readout": "all runs; final A at +x or B globally, including separately calibrated high orbitals; compare runs with and without an intermediate unread pointer",
+  "shear": 0.16,
+  "fourier_momenta": [0.12, 0.35],
+  "source_of_exchange": "3377 direct four-state reference links, with a new differential two-rail coupler and a single neutral excitation shared by a carried marker and a bank; the clock is carried and independent"
+}

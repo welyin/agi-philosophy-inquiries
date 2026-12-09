@@ -1,0 +1,14 @@
+{
+  "thermal_device": "../3692/inputs.json",
+  "transfer_device": "../3695/inputs.json",
+  "total_number_modulus": 8,
+  "higher_resolution_read": "each of the three occupation residues modulo 8 with separate tagged couplings",
+  "full_classification_error_probability_upper": 0.001,
+  "measurement_scope": "QND on occupied input eigenstates; the readout error changes classical reported labels only; the registered upper bound is for the full classification, not for each separately",
+  "thermal_arms": "three independent Gibbs modes at each registered temperature, isolated before read, remaining 427 oscillators excluded from the dispersive detector",
+  "transport_arm": "original incoming single excitation shared by R,A already supplied, B initially thermal; no read or cooling before the A,B exchange, do not postselect arrival",
+  "excitation_source_arm": "each allowed residue tuple is a permutation of (1,0,0); conditional routing before preparing a specified equal-weight Bell excitation; log first, do not search for an external unknown input",
+  "matched_trials_per_temperature": 10000,
+  "thermalization_and_erase": "deposit entropy of a degenerate classical flag into the same registered bath, cyclically and without exploiting side information; quote reversible minimum in joules per attempt, not consumed operating power",
+  "freeze": "rates include failures and pointer coarsening; additional phase probes, selective ports, routing, loss and garbage collection are charged separately"
+}

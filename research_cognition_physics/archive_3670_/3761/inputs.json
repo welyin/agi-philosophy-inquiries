@@ -1,0 +1,24 @@
+{
+  "device": "../3692/inputs.json",
+  "impedance_range": "../3757/results.json",
+  "adjacent_reference": "../3760/coherent_results.json",
+  "z_nominal": 0.36,
+  "source_axis": 0,
+  "source_site": [0, 0, 0],
+  "probes": [
+    ["parallel_row_1", 0, [0, 1, 0]],
+    ["parallel_row_2", 0, [0, 2, 0]],
+    ["parallel_row_3", 0, [0, 3, 0]],
+    ["collinear_1", 0, [1, 0, 0]],
+    ["collinear_2", 0, [2, 0, 0]],
+    ["cross_at_origin", 1, [0, 0, 0]],
+    ["cross_at_source_tip", 1, [1, 0, 0]],
+    ["parallel_diagonal_011", 0, [0, 1, 1]]
+  ],
+  "registered_hold_ps": [5, 10, 15, 20, 30],
+  "delayed_hold_ps": 20,
+  "delay_second_window_ps": 5,
+  "endpoint_timestamp_halfwidth_ps": 0.1,
+  "conditional_phase_readout_halfwidth_rad": 0.001,
+  "empirical": false
+}

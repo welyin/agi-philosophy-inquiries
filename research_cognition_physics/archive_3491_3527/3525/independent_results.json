@@ -1,0 +1,68 @@
+{
+  "inputs": {
+    "I_kg_m2": 1.25e+38,
+    "I_visible_fraction": 0.8,
+    "mean_nu_Hz": 44.054,
+    "example_absolute_lag_Hz": 1e-06,
+    "radial_slopes_c_s": [
+      0.6,
+      1.1
+    ],
+    "common_torque_scale_Hz_per_s": 3.415e-15,
+    "relaxation_time_days": 30
+  },
+  "fixed_total_J_and_energy_comparison": [
+    {
+      "lag_sign": 1,
+      "visible_offset_Hz": -1.9999999999999994e-07,
+      "visible_jump_on_relock_Hz": 1.9999999999999994e-07,
+      "heat_on_relock_J": 3.947841760435742e+26,
+      "nonhomologous_force_J": 6.704069175919939e+42,
+      "homologous_force_J": 9.577241630194705e+42
+    },
+    {
+      "lag_sign": -1,
+      "visible_offset_Hz": 1.9999999999999994e-07,
+      "visible_jump_on_relock_Hz": -1.9999999999999994e-07,
+      "heat_on_relock_J": 3.947841760435742e+26,
+      "nonhomologous_force_J": 6.70406910635265e+42,
+      "homologous_force_J": 9.577241630194705e+42
+    }
+  ],
+  "nonhomologous_force_difference_J": 6.95672883656945e+34,
+  "fraction_of_locked_nonhomologous_force": 1.0376875133764408e-08,
+  "relative_release_jump_absolute": 4.539882871021925e-09,
+  "torque_Nm": 2.682134728002286e+24,
+  "dynamical_windows": [
+    {
+      "days": 15.0,
+      "instantaneous_I_inferred_over_I": 0.868332438332133,
+      "window_I_inferred_over_I": 0.8356071107056148,
+      "possible_visible_relock_Hz": 8.707161725087188e-10,
+      "lag_energy_J": 7.482607543793401e+21,
+      "accumulated_internal_heat_J": 2.814986937012017e+21,
+      "less_emitted_than_locked_J": 1.029759448080542e+22,
+      "locked_emission_J": 9.621677735154974e+32
+    },
+    {
+      "days": 60.0,
+      "instantaneous_I_inferred_over_I": 0.967273443634614,
+      "window_I_inferred_over_I": 0.9024593998317527,
+      "possible_visible_relock_Hz": 1.9134338450200345e-09,
+      "lag_energy_J": 3.61348826341413e+22,
+      "accumulated_internal_heat_J": 7.361025907490361e+22,
+      "less_emitted_than_locked_J": 1.0974514170904494e+23,
+      "locked_emission_J": 3.848671093482011e+33
+    },
+    {
+      "days": 180.0,
+      "instantaneous_I_inferred_over_I": 0.9993806957312843,
+      "window_I_inferred_over_I": 0.9600951935220301,
+      "possible_visible_relock_Hz": 2.2074347197332107e-09,
+      "lag_energy_J": 4.8092292911662335e+22,
+      "accumulated_internal_heat_J": 4.354633119040641e+23,
+      "less_emitted_than_locked_J": 4.835556048157265e+23,
+      "locked_emission_J": 1.1546013275806197e+34
+    }
+  ]
+}

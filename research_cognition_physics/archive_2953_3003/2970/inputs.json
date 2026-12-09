@@ -1,0 +1,36 @@
+{
+  "bond_reference": "../../archive_2915_2952/2947/inputs.json",
+  "reference_spacing": 1,
+  "cold_training_T": [
+    0.01,
+    0.005
+  ],
+  "same_current_hot_temperature": 0.06,
+  "warm_holdout_T": [
+    0.12,
+    0.04
+  ],
+  "lengths": [
+    1,
+    12,
+    24,
+    48
+  ],
+  "quadrature_panels_per_half_band": 1024,
+  "gauss_nodes_per_panel": 8,
+  "complex_disk_radius": 0.025,
+  "fourier_coefficient_numerical_rounding_allowance": 1e-13,
+  "calibrated_relative_temperature_and_hopping_halfwidth": 3e-7,
+  "block_covariance_entry_operator_estimation_error": 1e-7,
+  "entropy_readout_model": "Gauge-invariant Gaussian state and separate repeat copies for block covariance. A uniform per-entry modulus bound 1e-7 and the specified covariance symmetry are prerequisites. Spatial reduced entropy includes ordinary mixedness.",
+  "finite_sites_per_reservoir": 512,
+  "finite_read_center_time": 1200,
+  "finite_calorimeter_window": 4,
+  "direct_heat_current_halfwidth": 2e-7,
+  "force_halfwidth": 0.00015,
+  "scope": "Spinless uniform chain, half filled, equal chemical potentials zero, unit transmission, independent incoming positive- and negative-velocity thermal fermions. Local isothermal leads are a new lattice material, not the optical delivery cage. Ideal thermodynamic-limit stationary Gaussian preparation; finite steady readouts require certification before reservoir depletion / reflection.",
+  "physics_sources": [
+    "https://doi.org/10.1103/PhysRevA.89.032321",
+    "https://arxiv.org/abs/hep-th/0405152"
+  ]
+}

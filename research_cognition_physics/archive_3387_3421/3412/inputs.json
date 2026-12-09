@@ -1,0 +1,24 @@
+{
+  "round": 3412,
+  "hop": 0.72,
+  "magnetic_hop": 0.37,
+  "electric_strength": 1.1,
+  "relative_edge_phase": 0.43,
+  "inverse_temperature": 1.7,
+  "electric_cutoffs": [
+    1,
+    2,
+    3
+  ],
+  "source_strengths": [
+    0.2,
+    0.6
+  ],
+  "model": "Two spatial sites with opposite staggered sign and four original open-chain internal labels (all inner hops=1), 4 fermions, background 2/site, two parallel oriented U(1) quantum links. Each edge raising operator shifts integer electric flux with zero at terminal level. Fix E1+E2=n0-2. Dynamic ring magnetic source and electric Hamiltonian are registered independent inputs. Ring trace averages all internal occupations at fixed total number.",
+  "reads": "The static oracle measures oriented site occupation difference for two positive mass labels, and link ring/electric observables with separate diagonal mass scans. The held-out source coherently mixes those two original internal labels with opposite signs on the two sites. Mass-scan control is calibrated separately. Three cutoffs are three finite models.",
+  "priors": [
+    "../3408/proof.md",
+    "../3408/independent_review.md",
+    "../3391/proof.md"
+  ]
+}

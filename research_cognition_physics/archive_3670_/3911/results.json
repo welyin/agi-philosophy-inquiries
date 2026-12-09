@@ -1,0 +1,112 @@
+{
+  "round": 3911,
+  "prior_only": {
+    "2022_high_anchor": {
+      "height_m": 0.089483193,
+      "runs": 2,
+      "mean_rad": -0.17397720333065655,
+      "box_rad": 0.010946970609801137,
+      "sd_if_independent_rad": 0.007785264538806228
+    },
+    "2022_controls": [
+      {
+        "height_m": 0.043118634,
+        "runs": 3,
+        "mean_rad": -0.23831905835965383,
+        "box_rad": 0.010350480672292528,
+        "sd_if_independent_rad": 0.0059965200258463545,
+        "estimate_rad": -0.23727270545111978,
+        "measured_minus_estimate_rad": -0.001046352908534054
+      },
+      {
+        "height_m": -0.002758772,
+        "runs": 1,
+        "mean_rad": -0.269646,
+        "box_rad": 0.008567191,
+        "sd_if_independent_rad": 0.008567191,
+        "estimate_rad": -0.21980735826469494,
+        "measured_minus_estimate_rad": -0.049838641735305056
+      }
+    ],
+    "nominal_target_m": 0.04,
+    "calibrated_additive_zero_rad": 0.030002304315076556,
+    "raw_plate_prediction_rad": -0.2688369031983039,
+    "fixed_prediction_rad": -0.23883459888322733,
+    "gain_only_model_prediction_rad": -0.2292950557158271,
+    "position_sensitivity": [
+      {
+        "half_width_m": 0.005,
+        "interpolation_error_bound_rad": 2.3819433642514977e-05,
+        "max_quadrature_change_rad": 8.326672684688674e-16,
+        "nominal_phase_range_rad": [
+          -0.24052947610688333,
+          -0.2361181656636425
+        ],
+        "including_anchor_one_marginal_box_rad": [
+          -0.25147644671668445,
+          -0.22517119505384137
+        ]
+      },
+      {
+        "half_width_m": 0.01,
+        "interpolation_error_bound_rad": 2.3819433642514977e-05,
+        "max_quadrature_change_rad": 9.43689570931383e-16,
+        "nominal_phase_range_rad": [
+          -0.24114910485876803,
+          -0.23244281753011006
+        ],
+        "including_anchor_one_marginal_box_rad": [
+          -0.25209607546856916,
+          -0.22149584692030894
+        ]
+      }
+    ]
+  },
+  "cross_check": {
+    "p_upper": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "printed_values_rad": [
+      -0.23,
+      -0.24,
+      -0.27
+    ],
+    "observed_minus_frozen_prediction_rad": [
+      0.008834598883227324,
+      -0.0011654011167726575,
+      -0.031165401116772684
+    ],
+    "residual_to_no_additive_transfer_rad": [
+      0.03883690319830388,
+      0.028836903198303898,
+      -0.0011630968016961285
+    ],
+    "minimum_distance_after_rounding_and_largest_axial_and_anchor_box_rad": [
+      0.0,
+      0.0,
+      0.012903924531430855
+    ],
+    "possible_shared_control": {
+      "old_low_height_rad": -0.23831905835965383,
+      "old_rounded_rad": -0.24,
+      "printed_new_center_rad": -0.24
+    },
+    "later_interaction_test_only": {
+      "low_height_probability_contrasts_rad": [
+        0.009999999999999981,
+        0.0,
+        -0.030000000000000027
+      ],
+      "conditional_high_height_additive_predictions_rad": [
+        -0.16397720333065657,
+        -0.17397720333065655,
+        -0.20397720333065658
+      ],
+      "minimum_common_prediction_error_across_endpoints_after_rounding_rad": 0.015000000000000003,
+      "interaction_lever_m": 0.01237079825,
+      "interaction_rad_per_m_for_a_30_mrad_high_cell_shift": 2.4250658198229043
+    }
+  }
+}

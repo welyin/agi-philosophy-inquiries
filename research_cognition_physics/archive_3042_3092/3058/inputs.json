@@ -1,0 +1,57 @@
+{
+  "round": 3058,
+  "source": "NASA GSFC/NSSDC, Jovian Satellite Fact Sheet, Orbital parameters. Semi-major axes and orbital periods, rounded, from the same table.",
+  "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html",
+  "literature": "https://arxiv.org/abs/gr-qc/9712010",
+  "c_m_per_s": 299792458,
+  "day_s": 86400,
+  "calibration": "Io",
+  "holdout": [
+    "Europa",
+    "Ganymede",
+    "Callisto"
+  ],
+  "moons": [
+    [
+      "Io",
+      421800,
+      1.769138,
+      0.004
+    ],
+    [
+      "Europa",
+      671100,
+      3.551181,
+      0.009
+    ],
+    [
+      "Ganymede",
+      1070400,
+      7.154553,
+      0.001
+    ],
+    [
+      "Callisto",
+      1882700,
+      16.689017,
+      0.007
+    ]
+  ],
+  "columns": [
+    "moon",
+    "semimajor_axis_km",
+    "orbital_period_days",
+    "eccentricity"
+  ],
+  "clock_radii_over_R": [
+    1,
+    2,
+    4
+  ],
+  "synthetic_mach_at_R": [
+    0.001,
+    0.1,
+    0.5
+  ],
+  "resource_scope": "Stationary finite exterior annulus, supplied inner and outer mass reservoirs; source-free and body-force-free inside the annulus. Test probes only. A regular quiescent asymptotic bath is an extra premise only of the far-tail theorem."
+}

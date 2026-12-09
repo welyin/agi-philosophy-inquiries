@@ -1,0 +1,19 @@
+{
+  "round": 3678,
+  "box_inputs": "../3677/inputs.json",
+  "box_results": "../3677/results.json",
+  "box_code": "../3677/check.py",
+  "coupling_inputs": "../3676/inputs.json",
+  "light_mass_inputs": "../3674/inputs.json",
+  "incoming_electron_momentum_MeV": [0.5, 1.0],
+  "incoming_photon_energy_MeV": [1.5, 2.0],
+  "electron_rest_frame_photon_energy_MeV": [2.55, 2.70],
+  "targets": [0.90, 0.99],
+  "fitted_cross_section": "Haug 1981 eq.(3), 4.6 < photon energy/m_e < 6, normalisation alpha cubed / mass squared",
+  "weighted_matching_fraction": 0.5,
+  "max_H_times_duration": 0.01,
+  "periodic_side_m": 1.0,
+  "hbar_c_MeV_m": 1.973269804e-13,
+  "holdout": "changes in total quanta and the two previously fixed photon energy bins when a single physical two-to-three reaction is enabled on the original electron copy",
+  "sources": ["https://doi.org/10.1515/zna-1981-0422","https://doi.org/10.1051/0004-6361:20034455","https://doi.org/10.1007/JHEP01(2021)144","https://doi.org/10.1103/PhysRevA.15.1068"]
+}

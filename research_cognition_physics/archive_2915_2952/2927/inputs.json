@@ -1,0 +1,76 @@
+{
+  "material": {
+    "source": {
+      "atom": "174Yb",
+      "Z": 70,
+      "N": 104,
+      "transition": "408 nm 1S0 m=0 to 3D1 m'=0"
+    },
+    "target": {
+      "atom": "133Cs",
+      "Z": 55,
+      "N": 78,
+      "transition": "6S1/2 to 7S1/2. Nuclear-spin-independent combination of F=3 -> F'=4 and F=4 -> F'=3."
+    }
+  },
+  "weak_shape": {
+    "q_p": 0.071,
+    "q_n": -0.989
+  },
+  "calibration": {
+    "magnitude_yb_mV_per_cm": 23.89,
+    "s_stat": 0.11,
+    "s_sys": 0.06,
+    "stark_beta_yb_ea0_per_V_per_cm": 2.24e-8,
+    "stark_beta_yb_width": 1.2e-9
+  },
+  "electronic": {
+    "yb_z_at_reference_weak_charge_ea0": 1.1e-9,
+    "yb_z_width_ea0": 1.4e-10,
+    "yb_reference_abs_Q": 97.71,
+    "cs_ea0_at_minusQ_over_N_equal_one": 8.977e-12,
+    "cs_ea0_width": 4e-14,
+    "stark_beta_cs_au": 27.139,
+    "stark_beta_cs_width_au": 0.042
+  },
+  "unit": {
+    "atomic_electric_field_V_per_m": 514220675112
+  },
+  "holdout": {
+    "wood_abs_SI_mV_per_cm": 1.5935,
+    "wood_abs_SI_width": 0.0056,
+    "yb176_existing_mV_per_cm": 24.12,
+    "yb176_stat": 0.1,
+    "yb176_sys": 0.06
+  },
+  "sensitivity": {
+    "cs_beta_2024_au": 27.043,
+    "cs_beta_2024_width_au": 0.036,
+    "yb_beta_direct_2006_ea0_per_V_per_cm": 2.24e-8,
+    "upper_width": 7e-10,
+    "lower_width": 1.2e-9,
+    "yb_reduced_coefficients_table_III": {
+      "this_work": 1.95,
+      "das_1997": 1.33
+    },
+    "cross_atom_2017_contact_per_minusQ_over_N_ea0": {
+      "Yb": 1.1e-9,
+      "Cs": 8.9e-12
+    },
+    "previous_2009_yb_abs_ratio_for_comparison_only": 39
+  },
+  "references": {
+    "yb_pv": "https://arxiv.org/pdf/1903.06326",
+    "yb_early_pv_comparison": "https://arxiv.org/pdf/1804.05747#page=9",
+    "yb_beta_1999": "https://doi.org/10.1103/PhysRevA.59.3513",
+    "yb_beta_2006": "https://arxiv.org/pdf/physics/0512111#page=14",
+    "yb_2011_calculation": "https://arxiv.org/pdf/1102.5145#page=5",
+    "cs_2012_calculation": "https://arxiv.org/pdf/1207.5864",
+    "cs_beta_2019": "https://doi.org/10.1103/PhysRevLett.123.073002",
+    "cs_beta_2024": "https://doi.org/10.1103/PhysRevLett.132.233201",
+    "cs_weak_holdout": "https://doi.org/10.1126/science.275.5307.1759",
+    "single_paper_common_formalism": "https://arxiv.org/pdf/1709.10009#page=2",
+    "field_unit": "https://physics.nist.gov/cgi-bin/cuu/Value?auefld"
+  },
+  "method": "Positive magnitudes throughout. Main pair uses Yb theory eq 30 already z-projected and Cs SI amplitude. 2017 common-paper normalization is -Q/N for both species. For deterministic boxes independently allow each quoted halfwidth times the same k, adding the separate Yb stat and sys widths before multiplying by k; no joint Gaussian assumption."
+}

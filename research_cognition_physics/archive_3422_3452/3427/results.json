@@ -1,0 +1,171 @@
+{
+  "write_operation": [
+    {
+      "source": 0,
+      "duration": 1.9634954084936207,
+      "latched_new_diagonal_probability": 2.586058456403008e-32
+    },
+    {
+      "source": 1,
+      "duration": 1.9634954084936207,
+      "latched_new_diagonal_probability": 0.9999999999999996
+    }
+  ],
+  "states": [
+    {
+      "source": 0,
+      "inventory": {
+        "nodes": 144,
+        "physical_lines": 432,
+        "triangles": 288,
+        "total_degree_defect": 0
+      },
+      "degrees": {
+        "A": 6,
+        "B": 6,
+        "C": 6,
+        "D": 6
+      },
+      "return_ports": {
+        "AB": {
+          "oneway_steps": 1,
+          "first_ordinary_oneway_amplitude": 0.1666666666666667,
+          "roundtrip_steps": 2,
+          "first_tagged_echo_coefficient": 0.02777777777777779
+        },
+        "CD": {
+          "oneway_steps": 2,
+          "first_ordinary_oneway_amplitude": 0.11111111111111115,
+          "roundtrip_steps": 4,
+          "first_tagged_echo_coefficient": 0.012345679012345678
+        }
+      },
+      "neighbor_loops": {
+        "A": {
+          "neighbor_cycle_length": 6,
+          "interferometer_settings": 64,
+          "first_cycle_amplitude": 0.001371742112482851,
+          "next_two_signed_bins": [
+            4.7704895589362195e-18,
+            -0.0054869684499314056
+          ],
+          "degree_defect_units": 0
+        },
+        "C": {
+          "neighbor_cycle_length": 6,
+          "interferometer_settings": 64,
+          "first_cycle_amplitude": 0.00137174211248285,
+          "next_two_signed_bins": [
+            -4.336808689942018e-19,
+            -0.005486968449931407
+          ],
+          "degree_defect_units": 0
+        }
+      },
+      "clock_tests": [
+        {
+          "common_rate": 1.0,
+          "reference_return_period": 2.0,
+          "echo_times": {
+            "AB": 2.0,
+            "CD": 4.0
+          },
+          "cycle_times": {
+            "A": 6.0,
+            "C": 6.0
+          }
+        },
+        {
+          "common_rate": 0.8,
+          "reference_return_period": 2.5,
+          "echo_times": {
+            "AB": 2.5,
+            "CD": 5.0
+          },
+          "cycle_times": {
+            "A": 7.5,
+            "C": 7.5
+          }
+        }
+      ]
+    },
+    {
+      "source": 1,
+      "inventory": {
+        "nodes": 144,
+        "physical_lines": 432,
+        "triangles": 288,
+        "total_degree_defect": 0
+      },
+      "degrees": {
+        "A": 5,
+        "B": 5,
+        "C": 7,
+        "D": 7
+      },
+      "return_ports": {
+        "AB": {
+          "oneway_steps": 2,
+          "first_ordinary_oneway_amplitude": 0.11428571428571428,
+          "roundtrip_steps": 4,
+          "first_tagged_echo_coefficient": 0.013061224489795908
+        },
+        "CD": {
+          "oneway_steps": 1,
+          "first_ordinary_oneway_amplitude": 0.14285714285714285,
+          "roundtrip_steps": 2,
+          "first_tagged_echo_coefficient": 0.02040816326530609
+        }
+      },
+      "neighbor_loops": {
+        "A": {
+          "neighbor_cycle_length": 5,
+          "interferometer_settings": 32,
+          "first_cycle_amplitude": 0.003023431594860168,
+          "next_two_signed_bins": [
+            -4.336808689942018e-19,
+            -0.010237161127993645
+          ],
+          "degree_defect_units": 1
+        },
+        "C": {
+          "neighbor_cycle_length": 7,
+          "interferometer_settings": 128,
+          "first_cycle_amplitude": 0.0005643738977072297,
+          "next_two_signed_bins": [
+            2.8189256484623115e-18,
+            -0.0025984234963826766
+          ],
+          "degree_defect_units": -1
+        }
+      },
+      "clock_tests": [
+        {
+          "common_rate": 1.0,
+          "reference_return_period": 2.0,
+          "echo_times": {
+            "AB": 4.0,
+            "CD": 2.0
+          },
+          "cycle_times": {
+            "A": 5.0,
+            "C": 7.0
+          }
+        },
+        {
+          "common_rate": 0.8,
+          "reference_return_period": 2.5,
+          "echo_times": {
+            "AB": 5.0,
+            "CD": 2.5
+          },
+          "cycle_times": {
+            "A": 6.25,
+            "C": 8.75
+          }
+        }
+      ]
+    }
+  ],
+  "other_arrival_bins_at_peak_absolute_bound": 4.467262873404154e-10
+}

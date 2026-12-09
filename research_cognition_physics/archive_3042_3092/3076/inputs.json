@@ -1,0 +1,76 @@
+{
+  "round": 3076,
+  "scope": "Cesium dipole radiation transfer; actual source is a slotted hollow cylinder. The sphere describes a new test.",
+  "constants": {
+    "h": 6.62607015e-34,
+    "c_m_s": 299792458,
+    "eps0_F_m": 8.8541878128e-12,
+    "sigma_W_m2_K4": 5.670374419e-8,
+    "G_m3_kg_s2": 6.6743e-11,
+    "m_cs_kg": 2.20694657e-25,
+    "nu_cs_Hz": 9192631770
+  },
+  "ground": {
+    "alpha_SI": 6.611e-39,
+    "alpha_standard_unc_SI": 9e-42,
+    "doi": "https://doi.org/10.1103/PhysRevLett.91.153001"
+  },
+  "dc_clock_comparator": {
+    "k_Hz_per_kVcm_squared": -2.312,
+    "reported_conservative_unc": 0.017,
+    "source": "https://arxiv.org/abs/1402.5776",
+    "uncertainty_convention": "Use the combined conservative uncertainty quoted in Eq. 42."
+  },
+  "clock": {
+    "beta": -1.719e-14,
+    "beta_standard_unc": 1.6e-16,
+    "eta": 0.013,
+    "eta_standard_unc": 0.001,
+    "reference_T_K": 300,
+    "NIST_F1_F2_IT_K": [
+      317.35,
+      81,
+      89.4
+    ],
+    "campaign_weighted_y": -2.174e-14,
+    "campaign_standard_unc_y": 2e-16,
+    "doi": "https://doi.org/10.1103/PhysRevLett.112.050801",
+    "tables": "https://tf.nist.gov/general/pdf/2700.pdf"
+  },
+  "cylinder": {
+    "height_m": 0.0254,
+    "diameter_m": 0.0254,
+    "bore_m": 0.01,
+    "side_slit_m": 0.005,
+    "bottom_emissivity": 0.35,
+    "bottom_emissivity_unc": 0.05,
+    "approx_initial_temperature_K": 460,
+    "room_temperature_K": 296,
+    "caption_fringe_examples_K": [
+      326,
+      437
+    ],
+    "cycles": 63,
+    "trajectory_pulse_spacing_s": 0.065,
+    "paper_model_gravity_nm_s2": 66,
+    "paper_residual_mean_standard_error_nm_s2": 29,
+    "authors_preprint_fitted_exponent": 4.021,
+    "authors_preprint_fitted_exponent_unc": 0.035,
+    "doi": "https://doi.org/10.1038/s41567-017-0004-9",
+    "preprint": "https://eprints.gla.ac.uk/153013/7/153013.pdf"
+  },
+  "sphere_design": {
+    "radius_m": 0.01,
+    "mass_kg": 0.08,
+    "distances_m": [
+      0.02,
+      0.04,
+      0.08
+    ],
+    "Th_K": 437,
+    "T0_K": 296,
+    "nominal_emissivity": 0.35,
+    "emissivity_example_unc": 0.05,
+    "assumptions": "Uniform opaque diffuse-grey surface in isotropic background; three-axis scalar clock average, point probes and no apparatus blockage. Nominal material parameters must be measured for the sphere."
+  }
+}

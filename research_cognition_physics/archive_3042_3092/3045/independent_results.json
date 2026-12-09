@@ -1,0 +1,114 @@
+{
+  "kundig_table_rpm": [
+    3000,
+    11000,
+    21000,
+    25000,
+    31000,
+    35000
+  ],
+  "table_um_s": [
+    -1.5,
+    20.8,
+    71.8,
+    101.4,
+    151.5,
+    195.0
+  ],
+  "table_width_um_s": [
+    1.8,
+    1.5,
+    1.2,
+    1.5,
+    2.3,
+    2.3
+  ],
+  "fit_rows_rpm": [
+    11000,
+    25000
+  ],
+  "holdouts": {
+    "31000": {
+      "once_in_rpm": {
+        "prediction_um_s": 135.94285714285715,
+        "observed_um_s": 151.5,
+        "residual_um_s": 15.55714285714285,
+        "one_box_residual_halfwidth_um_s": 5.085714285714285
+      },
+      "quadratic_in_rpm": {
+        "prediction_um_s": 155.13333333333335,
+        "observed_um_s": 151.5,
+        "residual_um_s": -3.633333333333354,
+        "one_box_residual_halfwidth_um_s": 5.8
+      }
+    },
+    "35000": {
+      "once_in_rpm": {
+        "prediction_um_s": 158.97142857142856,
+        "observed_um_s": 195.0,
+        "residual_um_s": 36.02857142857144,
+        "one_box_residual_halfwidth_um_s": 5.942857142857142
+      },
+      "quadratic_in_rpm": {
+        "prediction_um_s": 197.352380952381,
+        "observed_um_s": 195.0,
+        "residual_um_s": -2.3523809523809973,
+        "one_box_residual_halfwidth_um_s": 7.371428571428572
+      }
+    }
+  },
+  "reverse_source_champeney": {
+    "expected_drop_percent": 19,
+    "observed": 20,
+    "printed_width": 1,
+    "included_in_aggregate": false
+  },
+  "historical_point_source_tests": {
+    "original_1963_and_2009": {
+      "first_k": 1.0065,
+      "second_radius_m": 0.305,
+      "second_k": 1.36,
+      "speed_coefficient": 1.515241093757373,
+      "acceleration_length_m": -0.02367426679799935,
+      "prediction_at_01611m": 1.2213333743532842,
+      "predicted_halfwidth": 0.040778883573722544,
+      "observed_k": 1.38,
+      "residual": 0.15866662564671574,
+      "one_box_residual_halfwidth": 0.08077888357372254
+    },
+    "updated_2009_as_reported_2015": {
+      "first_k": 1.0065,
+      "second_radius_m": 0.301,
+      "second_k": 1.32,
+      "speed_coefficient": 1.4603234021064782,
+      "acceleration_length_m": -0.021118672017024966,
+      "prediction_at_01611m": 1.1981424956257214,
+      "predicted_halfwidth": 0.040953691501308905,
+      "observed_k": 1.38,
+      "residual": 0.1818575043742785,
+      "one_box_residual_halfwidth": 0.0809536915013089
+    },
+    "also_reanalyse_1963_not_new_data": {
+      "first_k": 1.192,
+      "second_radius_m": 0.301,
+      "second_k": 1.32,
+      "speed_coefficient": 1.3772931274948301,
+      "acceleration_length_m": -0.008622615687971921,
+      "prediction_at_01611m": 1.2702463777993376,
+      "predicted_halfwidth": 0.04134239167475158,
+      "observed_k": 1.38,
+      "residual": 0.10975362220066232,
+      "one_box_residual_halfwidth": 0.08134239167475157
+    }
+  },
+  "new_equal_speed_squared_difference_geometry": {
+    "normalized_dr": [
+      1.0,
+      0.41421356237309515,
+      0.31783724519578205
+    ],
+    "third_weight_on_second": 1.1645246645991767
+  },
+  "example_fixed_L_delta_I_kg_m2": 2.220226986262995e-34,
+  "example_fixed_L_delta_f_Hz": -1.1101134931314973e-27
+}

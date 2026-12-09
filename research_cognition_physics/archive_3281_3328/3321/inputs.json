@@ -1,0 +1,39 @@
+{
+  "mass_scheme": "Two degenerate RGI sea masses, z=M/Lambda_MSbar(Nf=2). theta=0.",
+  "sources": {
+    "length_and_force": "Athenodorou et al., arXiv:1809.03383v2, Tables 3 and 5, https://doi.org/10.1016/j.nuclphysb.2019.114612",
+    "ratios": "Knechtli et al., arXiv:1706.04982v2, Table 2; separate continuum extrapolations at each mass, https://doi.org/10.1016/j.physletb.2017.10.025"
+  },
+  "Sf_g_squared_massless_L1": 4.484,
+  "Lambda2_L1_mass_tuning": [0.649, 0.045],
+  "length0_over_length0_chiral": {
+    "0.59": [0.9048, 0.0043],
+    "1.28": [0.8458, 0.0074],
+    "2.5": [0.7880, 0.0073],
+    "4.87": [0.7287, 0.0127],
+    "5.7781": [0.7151, 0.0102]
+  },
+  "continuum_ratios": {
+    "sqrt_tc_over_sqrt_t0": {
+      "0.59": [0.7643, 0.0006], "1.28": [0.7751, 0.0009],
+      "2.5": [0.7826, 0.0006], "4.87": [0.7888, 0.0005],
+      "5.7781": [0.7894, 0.0009], "inf": [0.7919, 0.0003]
+    },
+    "sqrt_t0_over_w0": {
+      "0.59": [0.9311, 0.0015], "1.28": [0.9532, 0.0018],
+      "2.5": [0.9661, 0.0013], "4.87": [0.9765, 0.0010],
+      "5.7781": [0.9774, 0.0021], "inf": [0.9803, 0.0006]
+    }
+  },
+  "force_ensemble": {
+    "beta": 5.5, "kappa": 0.1367749, "T_Nxyz": [120, 32, 32, 32],
+    "action": "twisted mass, maximal twist",
+    "r0_over_a": {"0.59": [8.77, 0.15], "1.28": [8.010, 0.062], "2.5": [7.392, 0.062]},
+    "t0_over_a_squared": {"0.59": [7.917, 0.082], "1.28": [6.871, 0.033], "2.5": [5.836, 0.027]}
+  },
+  "calibration_window": ["2.5", "4.87"],
+  "gradient_ratio_holdouts": ["5.7781", "inf", "1.28", "0.59"],
+  "force_anchor": "1.28",
+  "force_holdouts": ["2.5", "0.59"],
+  "component_error_half_width_in_reported_sigmas": 2
+}

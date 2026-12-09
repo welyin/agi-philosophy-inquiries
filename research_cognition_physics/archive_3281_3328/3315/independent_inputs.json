@@ -1,0 +1,25 @@
+{
+  "meyer": {
+    "source": "https://arxiv.org/pdf/0808.3151",
+    "locations": "Eqs. 2.2-2.10, 3.9-3.10, 4.15-4.18. Numbers are [estimate, quoted uncertainty]. All masses in 1/r0; all local amplitudes in 1/r0^3; all projected amplitudes in 1/r0^(5/2).",
+    "mass_S": [3.958, 0.047], "mass_T": [5.878, 0.077],
+    "local_S": [11.6, 1.1], "local_T": [7.1, 1.4],
+    "projected_S": [4.13, 0.40], "projected_T": [2.10, 0.41]
+  },
+  "chen": {
+    "source": "https://arxiv.org/pdf/hep-lat/0510074",
+    "locations": "Eq. 62 in GeV^3 and scale in Table XXI. Scalar before applying Meyer's trace anomaly convention. Inverting the authors' fixed GeV convention returns a dimensionless matrix element.",
+    "local_S_raw": [15.6, 3.2], "local_T_raw": [0.52, 0.19], "inv_r0_GeV": 0.410
+  },
+  "athenodorou_teper": {
+    "source": "https://arxiv.org/pdf/2007.06422",
+    "locations": "Table 17 continuum spin-identified masses in units of sqrt(string tension); Table 14 E and T2 are the separate cubic representations in the same ensembles.",
+    "mass_S": [3.405, 0.021], "mass_T": [4.894, 0.022],
+    "mass_E": [4.904, 0.020], "mass_T2": [4.884, 0.019]
+  },
+  "probes": {
+    "frequency_windows_r0": {"S": [3.7, 4.2], "T": [5.5, 6.2]},
+    "euclidean_times_over_r0": [0.5, 1.0],
+    "time_step_in_inverse_scalar_mass": 1.0
+  }
+}

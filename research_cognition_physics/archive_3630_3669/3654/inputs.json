@@ -1,0 +1,24 @@
+{
+  "source": {
+    "work": "Stair, Liu and Asta (2006), Ultra-sonic Measurement and Computation of Elastic Constants",
+    "url": "https://peer.asee.org/ultra-sonic-measurement-and-computation-of-elastic-constants.pdf#page=5",
+    "location": "Equipment and procedure; Table 1, typical results from three separately cut copper single crystals. Table has no per-mode uncertainty.",
+    "longitudinal_transducer_MHz": 50,
+    "shear_transducer_MHz": 20
+  },
+  "training_one_110_cut": {
+    "thickness_mm_as_printed": 4.8,
+    "speed_m_s": {"L": 4959, "T_slow": 1621, "T_fast": 2884},
+    "echo_us": {"L": [1.98, 1.948], "T_slow": [6.020], "T_fast": [3.384]}
+  },
+  "holdout_other_cuts": {
+    "100": {"thickness_mm": 3.91, "L_m_s": 4408, "T_m_s": 2789, "T_echo_us": 2.808},
+    "111": {"thickness_mm": 6.22, "L_m_s": 5109, "T_m_s": 2077, "T_echo_us": 5.992}
+  },
+  "protocol": {
+    "angular_acceptance_deg": [0, 2, 5],
+    "rotation_angles_deg": [0, 22.5, 45, 90],
+    "angular_weight": "uniform over solid angle of wavevectors about [001]; separately normalized positive-pole residues multiplied by 2 rho omega/k^2",
+    "example_force_pair_spacing_over_shear_wavelength": 0.05
+  }
+}

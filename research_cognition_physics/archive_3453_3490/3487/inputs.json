@@ -1,0 +1,13 @@
+{
+  "matched_material": "../../archive_3387_3421/3417/results.json",
+  "sites_per_axis": 64,
+  "clock_probe_mode_index": 1,
+  "elastic_stiffness_per_original_site": 100,
+  "finite_log_strains": [-0.01, 0.01],
+  "differentiation_step": 0.00002,
+  "holdout_index_xyz": [[1,0,0],[4,0,0],[8,0,0],[14,9,0],[9,14,0],[16,0,0],[8,8,4]],
+  "physical_length_law": "J_r(u)/J_r(0)=exp[-gamma_r(exp(sign_axis*u)-1)]; signs +x, -y, 0z. Original one-site spacing and hbar are 1.",
+  "first_device": "one decay length on both bridges, gamma_3=3 gamma_1; match the soft axial reaction",
+  "second_device": "independently adjustable bridge lengths, match coefficient of k and of k^3 in the axial strain vertex",
+  "controlled_quantities": "fixed registered mode indices, parity cell, internal hopping and theta; periodic cube and passive half-filled background"
+}

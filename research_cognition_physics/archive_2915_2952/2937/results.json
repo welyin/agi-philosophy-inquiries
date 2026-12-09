@@ -1,0 +1,151 @@
+{
+  "rf": {
+    "x": -0.03,
+    "x_box": [
+      -0.13,
+      0.07
+    ],
+    "contact": 2.13,
+    "contact_box": [
+      1.93,
+      2.33
+    ],
+    "energy_slope_at_its_own_state": -0.33900002878573704,
+    "slope_reported_width": 0.03183098861837907,
+    "release_minus_trap": 0.005085000431786056,
+    "release_minus_trap_box": [
+      -0.012979085609144066,
+      0.02410401613126755
+    ]
+  },
+  "caption_used_once_if_already_corrected": {
+    "x": -0.08,
+    "x_box": [
+      -0.18,
+      0.020000000000000004
+    ],
+    "contact": 2.15,
+    "contact_box": [
+      1.95,
+      2.35
+    ],
+    "energy_slope_at_its_own_state": -0.34218312764757497,
+    "slope_reported_width": 0.03183098861837907,
+    "release_minus_trap": 0.013687325105902998,
+    "release_minus_trap_box": [
+      -0.003740141162659542,
+      0.03366127046393586
+    ]
+  },
+  "caption_times_once_if_raw": {
+    "x": -0.08,
+    "x_box": [
+      -0.18,
+      0.020000000000000004
+    ],
+    "contact": 2.365,
+    "contact_box": [
+      2.145,
+      2.5850000000000004
+    ],
+    "energy_slope_at_its_own_state": -0.37640144041233253,
+    "slope_reported_width": 0.03501408748021698,
+    "release_minus_trap": 0.015056057616493302,
+    "release_minus_trap_box": [
+      -0.004114155278925496,
+      0.037027397510329456
+    ]
+  },
+  "expected_scaled_rf_tail_coefficient": 0.07630181427338192,
+  "estimate_abs_x_for_nominal_virial_one_energy_width": 0.0589970451378365,
+  "extrapolation": {
+    "rf_transport_assuming_registered_L": [
+      1.67,
+      2.59
+    ],
+    "trap_slope_box": [
+      -0.10305282565200223,
+      -0.0664471887408663
+    ],
+    "release_slope_box": [
+      -0.3091584769560067,
+      -0.1993415662225989
+    ]
+  },
+  "finite_centered_test": {
+    "curvature_bound": 0.0004244131815783877,
+    "off_center_bound": 0.0003183098861837907,
+    "combined_model_radius": 0.0007427230677621784,
+    "four_measurement_radius": 0.008,
+    "total_radius": 0.008742723067762179,
+    "examples": {
+      "affine_centered": {
+        "delta_v": -0.016950001439286853,
+        "delta_release": -0.05085000431786056,
+        "delta_release_minus_three_V": 0.0
+      },
+      "quadratic_saturates_curvature": {
+        "delta_v": -0.016896949791589542,
+        "delta_release": -0.051115262556347046,
+        "delta_release_minus_three_V": -0.00042441318157841745
+      },
+      "affine_saturates_center": {
+        "delta_v": -0.016950001439286846,
+        "delta_release": -0.05116831420404434,
+        "delta_release_minus_three_V": -0.0003183098861838096
+      }
+    },
+    "illustrative_dimensionless_entropy_heat_input": 0.0003,
+    "corresponding_nonisentropic_combination": -0.0003000000000000086
+  },
+  "independent_two_body_oscillator": [
+    {
+      "size": 16,
+      "step": 0.001,
+      "total_slope": -0.5641896074859432,
+      "potential_slope": -0.14104738275011464,
+      "release_slope": -0.4231422247358285,
+      "maximum_error": 3.707501128324964e-08
+    },
+    {
+      "size": 16,
+      "step": 0.0001,
+      "total_slope": -0.5641895837868449,
+      "potential_slope": -0.14104739575526715,
+      "release_slope": -0.42314218803157777,
+      "maximum_error": 3.707605333858055e-10
+    },
+    {
+      "size": 40,
+      "step": 0.001,
+      "total_slope": -0.5641896183073425,
+      "potential_slope": -0.1410473823072328,
+      "release_slope": -0.4231422360001097,
+      "maximum_error": 4.833929245773305e-08
+    },
+    {
+      "size": 40,
+      "step": 0.0001,
+      "total_slope": -0.5641895838950917,
+      "potential_slope": -0.14104739575096503,
+      "release_slope": -0.42314218814412663,
+      "maximum_error": 4.833093925071807e-10
+    },
+    {
+      "size": 80,
+      "step": 0.001,
+      "total_slope": -0.5641896241173894,
+      "potential_slope": -0.14104738215532653,
+      "release_slope": -0.42314224196206285,
+      "maximum_error": 5.4301245611121374e-08
+    },
+    {
+      "size": 80,
+      "step": 0.0001,
+      "total_slope": -0.5641895839533784,
+      "potential_slope": -0.14104739574916092,
+      "release_slope": -0.42314218820421745,
+      "maximum_error": 5.434002137150173e-10
+    }
+  ]
+}

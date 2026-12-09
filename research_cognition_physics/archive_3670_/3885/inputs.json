@@ -1,0 +1,26 @@
+{
+  "material": "TiB2 absorber, Mo/Cu transition-edge thermometer; thermal-neutron full charged-particle deposition, escaping 478 keV photon when excited branch decays",
+  "calibration": {
+    "ground_branch_MeV": 2.79,
+    "response_fwhm_keV": 5.5,
+    "response_width_error_keV": 0.1,
+    "assume_common_response_in_keV": true
+  },
+  "external_lifetime_fs": 109,
+  "external_lifetime_error_fs": 7,
+  "stopping_model_D_fs": 252,
+  "E_gamma_keV": 478,
+  "recoil_kinetic_keV": 842,
+  "Li_rest_keV": 6550000,
+  "held_out": {
+    "excited_branch_MeV": 2.31,
+    "gaussian_fit_width_keV": 10.5,
+    "gaussian_fit_width_error_keV": 0.2
+  },
+  "papers": {
+    "primary_heat_and_LSS_D": "https://www.osti.gov/servlets/purl/1769074",
+    "independent_1959_mean_life": "https://doi.org/10.1103/PhysRev.114.862",
+    "instrument_first_report": "https://www.sciencedirect.com/science/article/pii/S0168900203031231"
+  },
+  "scope": "Rounded Gaussian-fit widths as printed; no digitized spectrum, fit weights, independent stopping measurement, coincident photon, or mechanical/gravitational readout assumed. The 110 fs result fitted from the calorimeter is excluded as a calibration input."
+}

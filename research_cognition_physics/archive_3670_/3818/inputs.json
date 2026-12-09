@@ -1,0 +1,24 @@
+{
+  "original_charge": "../3705/inputs.json",
+  "network": "../3692/inputs.json",
+  "neutral_ports": "../3762/inputs.json",
+  "single_port": "../3698/inputs.json",
+  "gate": "../3817/results.json",
+  "gate_definition": "../3817/inputs.json",
+  "dipoles": "../3760/coherent_inputs.json",
+  "electron": "../3771/inputs.json",
+  "coherent_taps": "../3695/inputs.json",
+  "post_gate_windows_ns": [
+    5,
+    20,
+    50,
+    100
+  ],
+  "sample_spacing_ns": 0.02,
+  "chosen_post_window_ns": 50,
+  "port_test": "Both x-oriented gate dipoles in the 3760 geometry. Compare the three physical voltage positions from 3762, with and without the 3698 z position, then install the second x tap. Give all of those original ports arbitrary temporal filters; separately allow all three 3695 standing-wave coordinates at their resonant band. Positive implementation requires same-shot coherent pointer coupling after the gate.",
+  "allowed_integrated_phase_error_rad": 0.02,
+  "previous_holdout": "thermal Ramsey contrast of the second dipole with first qubit fixed, including all accepted events before fitting any voltage data",
+  "unknown_sample_baseline": "reject DC with sum of weights zero, apart from independently calibrated source backgrounds",
+  "band_limited_pointer_independent_gaussian_sd_rad": 0.015
+}

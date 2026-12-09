@@ -1,0 +1,27 @@
+{
+  "round": 3074,
+  "units": "Cell energy and the undeformed clock gap are one unit; phi and lattice spacing are dimensionless; t=kBT in this energy unit.",
+  "cell": {
+    "gap": 1,
+    "slope": 1,
+    "gradient_stiffness": 1,
+    "restoring_curvature": 0.3,
+    "positive_quartic": 1
+  },
+  "test": {
+    "temperatures": [
+      0.18,
+      0.65,
+      2
+    ],
+    "cube_side": 32,
+    "read_cells": [
+      2,
+      4
+    ],
+    "target_fraction": 0.1
+  },
+  "prior": "../research_note_3072.md",
+  "thermal": "../research_note_3071.md",
+  "regime": "Classical small relative deformation about zero; quasi-static conditional Gibbs preparation of independent finite-gap clock pairs per cell; no field-fluctuation renormalization, background age or independently adjustable temperature dependence of the bare material."
+}

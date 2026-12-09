@@ -1,0 +1,33 @@
+{
+  "rates": [
+    2,
+    0.5,
+    1.25
+  ],
+  "endpoint_phases_rad": [
+    0.1,
+    0.35,
+    -0.42
+  ],
+  "forward_only": {
+    "magnitude": 0.5,
+    "loop_phase_rad": 1.5707963267948966
+  },
+  "tolerances": {
+    "forward_spectral_negativity": 0.01,
+    "reverse_spectral_negativity": 0.01,
+    "normalized_composition_entry_error": 0.01
+  },
+  "experiment": {
+    "source": "https://doi.org/10.1038/nphys3930",
+    "manuscript": "https://web.physics.ucsb.edu/~martinisgroup/papers/Roushan2016.pdf",
+    "protocol": "Fig. 2: prepare Q1, measure all three single-photon site probabilities vs time at applied loop phases -pi/2,0,+pi/2.",
+    "modulation_MHz": 4,
+    "detunings_MHz": [
+      0,
+      35,
+      35
+    ]
+  },
+  "scope": "Fixed vacuum energy, common entrywise action on a whole positive energy-form family, actual reverse, controllable full-support rank-one input and independent energy readout. No state channel assumed."
+}

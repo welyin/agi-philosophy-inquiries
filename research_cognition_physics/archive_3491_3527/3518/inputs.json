@@ -1,0 +1,20 @@
+{
+  "units": "hbar=1, common bare trap frequency=1, absolute q=1; u dimensionless",
+  "mass": [2.0, 3.0],
+  "charge": [1.0, -1.0],
+  "frequencies": [1.0, 1.7],
+  "trap_shear": [0.5, -0.4],
+  "bond_shear": 0.2,
+  "kappa": 0.12,
+  "pulse_duration": 0.4,
+  "meter_width": 0.24,
+  "design_delay_grid": {"first": 0.0, "last": 9.0, "spacing": 0.1, "count_selected": 6},
+  "holdout_start": 11.37,
+  "branches": [
+    {"weight": 0.35, "mean_x": [0.8, -0.4, 0.35, 0.61], "mean_y": [-0.25, 0.55, 0.74, -0.33]},
+    {"weight": 0.65, "mean_x": [-0.36, 0.9, -0.48, 0.41], "mean_y": [0.63, -0.2, 0.39, 0.85]}
+  ],
+  "meter_absolute_error_per_signed_difference": 0.0005,
+  "stationary_test": {"angular_excitation_com": 1, "angular_excitation_relative": -1},
+  "calibration": "Unit pitch radius, bare moving mass m/2, neutral drum base inertia m/8 per axis and two neutral sliding weights m/4 per drum, |u|<=0.1; meter on common u at 0."
+}

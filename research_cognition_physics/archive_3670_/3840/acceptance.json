@@ -1,0 +1,40 @@
+{
+  "round": 3840,
+  "date": "2026-12-08",
+  "status": "ACCEPTED_CONDITIONAL_SCOPE",
+  "new_axioms": 0,
+  "scope": "同一低温金球的轴向交流数据盲方向、离轴有号读数及同模热噪声代价，含独立实际旁路及量子读口检验。",
+  "python_checks": [
+    {
+      "interpreter": "D:/workspace/agi-soca/.venv/Scripts/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "check.py --check --source-tar <Herbst et al. author source>",
+        "independent_check.py --check --source-archive <Herbst et al. author source>"
+      ]
+    },
+    {
+      "interpreter": "C:/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "check.py --check --source-tar <Herbst et al. author source>",
+        "independent_check.py --check --source-archive <Herbst et al. author source>"
+      ]
+    }
+  ],
+  "sha256": {
+    "archive_3670_/3840/check.py": "6f4f5d8cd9af92a4e25d113ff1380bd522ae09e881091e4b00cf5c2184e87a89",
+    "archive_3670_/3840/independent_check.py": "20c8d767f68da57c2e96b1bce7058a16fa38e7bf838c36fdabbfe973ff482860",
+    "archive_3670_/3840/independent_inputs.json": "112004d31c6202a1414f75d001e1cf28072f7b35eb1233843486a095b852e29f",
+    "archive_3670_/3840/independent_results.json": "d31268c9ee6b30ff45399d19af8f56f876a576a0f38613623bf568b5769b597c",
+    "archive_3670_/3840/independent_review.md": "34d994fd42b9eebeb047ed69a4f6f29edd468e2b1393b5f1d8a76f77b91e8088",
+    "archive_3670_/3840/inputs.json": "b047e76ecff4108ec64a85cf4d88ed2f3e6a0abb1d0c8b6607df63215db70581",
+    "archive_3670_/3840/proof.md": "bf6e7f98da2e333510ef148d5e53cfcfd3d94467b4ce75972aa1f205aa2c2ff4",
+    "archive_3670_/3840/protocol.md": "a9f69a40f2a61da6f885fa2f1efd8fd350527f34ba53247b6fc4de4ae1956f74",
+    "archive_3670_/3840/results.json": "32b20bed90e37304f04c6769f9682b6f762e141bc729129e7dcec3d0233fd86d",
+    "archive_3670_/research_note_3837.md": "eef05b4b66c0fb31b5f676e61cf1d2fed8f6587a0973acc1cdb581289ebe614f",
+    "archive_3670_/research_note_3840.md": "e35a51eeb70a5d8521c3564b09c79741e8646bb2d45b325c8b7e8e8a9f1c4233"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "J0": 1,
+  "masses": [0.25, 0.8],
+  "detunings": [12.0, 48.0],
+  "fine_order": 96,
+  "audit_order": 72,
+  "strained_test": {"mass": 0.8, "detuning": 12.0, "u": 0.12, "powers": [1, 2]},
+  "strain_reference": "../3495/inputs.json",
+  "routing": {"tag": 0, "coherent": 1},
+  "pulse_sigma_time": 0.6,
+  "pulse_carrier_above_detuning": 1.0,
+  "second_pulse_above_detuning": 5.0,
+  "small_periodic_box": [8, 6, 6],
+  "stripe_amplitudes": [0.02, 0.01],
+  "direct_matrix_point": [0.54, 0.77, 1.13],
+  "relay_positions": "three spin-double records for each tau and each of eight signs, all at the active-cell origin; each carries the active unit charge",
+  "electric_boundary": "temporal gauge, uniform physical vector potential integrated on displaced arms; all on-site ports share the local scalar potential; no separate dipole/gate voltage",
+  "filling": "one specimen at a time, 50 of 100 orbitals occupied in each cell on average, fixed compensating background; temperature zero"
+}

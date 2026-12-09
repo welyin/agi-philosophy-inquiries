@@ -1,0 +1,100 @@
+{
+  "status": "Synthetic sensitivity test in homogeneous, conserved shell model",
+  "primary_sources": [
+    "https://doi.org/10.1103/PhysRevD.77.023515",
+    "https://doi.org/10.1140/epjc/s10052-018-5618-2",
+    "https://doi.org/10.1086/311375",
+    "https://arxiv.org/abs/hep-ph/0506164"
+  ],
+  "ideal_electron_annihilation_windows": [
+    {
+      "temperature_over_m_e": [
+        0.15,
+        0.3
+      ],
+      "chi0_over_half_GR_decrement": 1.04364221395,
+      "refinement_abs_change": 2.35e-09
+    },
+    {
+      "temperature_over_m_e": [
+        1.0,
+        2.0
+      ],
+      "chi0_over_half_GR_decrement": 1.00883658017,
+      "refinement_abs_change": 1.8e-10
+    }
+  ],
+  "cool_to_hot_double_ratio_for_chi_zero": 1.034500765,
+  "relative_bin_halfwidth_in_u": 0.01,
+  "pointwise": [
+    {
+      "u": 0.25,
+      "w": 0.01960784314,
+      "history_eta": 0.01984453658,
+      "instantaneous_constant_w_eta": 0.05555555556
+    },
+    {
+      "u": 0.5,
+      "w": 0.06666666667,
+      "history_eta": 0.06959105904,
+      "instantaneous_constant_w_eta": 0.16666666667
+    },
+    {
+      "u": 1.0,
+      "w": 0.16666666667,
+      "history_eta": 0.18838737993,
+      "instantaneous_constant_w_eta": 0.33333333333
+    },
+    {
+      "u": 2.0,
+      "w": 0.26666666667,
+      "history_eta": 0.33859664714,
+      "instantaneous_constant_w_eta": 0.44444444444
+    },
+    {
+      "u": 4.0,
+      "w": 0.3137254902,
+      "history_eta": 0.43649469788,
+      "instantaneous_constant_w_eta": 0.48484848485
+    }
+  ],
+  "two_bins_known_contents_and_zero_integration_constant": {
+    "chi_zero_ratio": 1.40672423576,
+    "chi_one_ratio": 1.0,
+    "chi_zero_box": [
+      1.3788683103,
+      1.43514290719
+    ],
+    "chi_one_box": [
+      0.9801980198,
+      1.0202020202
+    ]
+  },
+  "five_bin_nuisance_null": {
+    "bin_centers": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "weights_L1_one": [
+      0.02882156395,
+      -0.15042231123,
+      0.31994938713,
+      -0.34957768877,
+      0.15122904892
+    ],
+    "moment_vector_C_dust_radiation_shell_asinh": [
+      0.0,
+      0.0,
+      -0.0,
+      0.0,
+      0.00395315032
+    ],
+    "coefficient_per_gamma_times_one_minus_chi": 0.00197657516,
+    "absolute_per_bin_width_in_normalized_readout": 0.0008,
+    "chi0_chi1_disjoint_margin_for_unit_shell_strength": 0.00037657516,
+    "upper_limit_on_equal_halfwidth_for_disjoint_predictions": 0.00098828758
+  }
+}

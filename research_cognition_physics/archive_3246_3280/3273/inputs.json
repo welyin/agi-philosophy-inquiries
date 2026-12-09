@@ -1,0 +1,20 @@
+{
+  "band_inputs": "../3264/inputs.json",
+  "band_results": "../3264/results.json",
+  "reference_calibration": "../3271/inputs.json",
+  "axial_log_bond_decay_per_strain": 1.0,
+  "inverse_uniform_static_susceptibility_strain_slope_per_site": 0.0,
+  "alternative_U_strain_slope_increment": 0.20,
+  "held_out_axial_q_over_pi": 0.125,
+  "quadrature_orders": [16, 28, 40],
+  "finite_strain_half_step": 0.0001,
+  "support": {
+    "reference_length": 96,
+    "reference_cross_section": 9216,
+    "effective_mass": 1000000,
+    "angular_frequency": 0.0015,
+    "release_duration": 200,
+    "added_bound_quanta": 1
+  },
+  "preparation": "Synthetic, zero-temperature half-filled insulating material, fixed cell count and transverse lengths. Hold the onsite mass fixed, vary both z-bond amplitudes by exp(-strain), impose the indicated static calibration per site and flavor, and populate an isolated comoving line. Opposite momentum preparations are averaged."
+}

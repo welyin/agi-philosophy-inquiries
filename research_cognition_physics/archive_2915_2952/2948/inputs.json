@@ -1,0 +1,94 @@
+{
+  "round": 2948,
+  "innsbruck": {
+    "source": "Altmeyer et al., Phys. Rev. Lett. 98 040401 (2007), Table I; frequencies in Hz. Parentheses in table are single-fit one standard error. Distinct radial slosh and compression launches.",
+    "doi": "https://doi.org/10.1103/PhysRevLett.98.040401",
+    "data": "https://arxiv.org/pdf/cond-mat/0609390",
+    "atom_number": 200000,
+    "atom_number_width": 50000,
+    "field_G": 834.1,
+    "axial_hz": 22.4,
+    "repetition_fraction": 0.005,
+    "calibration": "epsilon=(fy-fx)/sqrt(fx*fy). Tabulated kappa*epsilon^2 is partly target-derived; only displayed in cross-check. The prediction uses measured epsilon and gamma=2/3, not that correction.",
+    "finite_cloud_coefficient_unitary": 0.28,
+    "rows": [
+      {
+        "name": "shallow",
+        "depth_uK": 1.8,
+        "EF_nK": 500,
+        "fr": 287.5,
+        "fr_width": 0.7,
+        "epsilon": 0.073,
+        "epsilon_width": 0.005,
+        "fc": 519.4,
+        "fc_width": 0.9,
+        "damping_frac": 0.014,
+        "damping_width": 0.003,
+        "ellipticity_corr": 0.0055,
+        "anharmonic_corr": 0.0094
+      },
+      {
+        "name": "deep",
+        "depth_uK": 7.3,
+        "EF_nK": 800,
+        "fr": 596.3,
+        "fr_width": 0.9,
+        "epsilon": 0.07,
+        "epsilon_width": 0.003,
+        "fc": 1089,
+        "fc_width": 1.2,
+        "damping_frac": 0.01,
+        "damping_width": 0.002,
+        "ellipticity_corr": 0.0048,
+        "anharmonic_corr": 0.004
+      }
+    ]
+  },
+  "quadrupole": {
+    "source": "Altmeyer et al., PRA 76 033610 (2007), independent quadrupole excitation and spectral readout; text states agreement with sqrt(2), no tabulated unitarity fit + error used.",
+    "doi": "https://doi.org/10.1103/PhysRevA.76.033610",
+    "data": "https://arxiv.org/pdf/0704.3366",
+    "temperature_over_TF_upper_typical": 0.1,
+    "deformation": 0.05,
+    "ramp_ms": 100,
+    "nominal_fr_hz_at_764G": 370,
+    "typical_TOF_ms": 2
+  },
+  "duke": {
+    "source": "Kinast et al., PRL 92 150402 (2004), trap spectrometer calibration and Table I; 870 G is near, not at the present precise resonance.",
+    "data": "https://arxiv.org/pdf/cond-mat/0403540",
+    "doi": "https://doi.org/10.1103/PhysRevLett.92.150402",
+    "parametric_twice_fx_hz": 3200,
+    "twice_fx_width": 20,
+    "parametric_twice_fy_hz": 3000,
+    "twice_fy_width": 20,
+    "twice_fz_hz": 140,
+    "twice_fz_width": 5,
+    "control_field_G": 526,
+    "control_T_over_TF": 0.3,
+    "control_T_width": 0.02,
+    "control_x_breathing_hz": 3212,
+    "control_width": 30,
+    "interacting_field_G": 870,
+    "interacting_T_over_TF": 0.17,
+    "interacting_T_width": 0.06,
+    "interacting_breathing_hz": 2837,
+    "interacting_width": 5,
+    "reported_anharmonic_net_shift_hz": 24,
+    "hot_holdout_T_over_TF": 0.5,
+    "hot_holdout_freq_hz": 2775,
+    "hot_holdout_width": 8,
+    "reported_hot_anharmonic_net_shift_hz": -35
+  },
+  "model": {
+    "quadrupole_damping_data": "Riedl et al., Phys. Rev. A 78, 053609 (2008), Eqs. (6), (10), text after Eq. (10) finds a larger measured damping maximum; no plotted ordinate digitized.",
+    "quadrupole_damping_source": "https://arxiv.org/pdf/0809.1814",
+    "test_relaxation_times_in_inverse_radial_frequency": [0.2, 1, 5],
+    "effective_polytropic_index": 0.6666666666666666,
+    "independent_comparison_polytropes": [
+      1
+    ],
+    "diagnostic_half_width_of_residual_fraction": 0.005,
+    "diagnostic_interpretation": "Sensitivity budget, separately allowing an extra 0.5% on each frequency for anharmonic modeling/other effects, not an experimentally certified upper bound; damping shifts included only in bounds if independently known."
+  }
+}

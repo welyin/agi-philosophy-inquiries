@@ -1,0 +1,34 @@
+{
+  "round": 2979,
+  "units": "natural units; masses, lengths and squared momentum transfers are expressed in powers of one independently registered reference mass M",
+  "flat_calibration": {
+    "minimum_pair_threshold_M2": 4.0,
+    "u_M2": [0.4, 0.8],
+    "reduced_screening_over_u_Mminus2": [0.00021357, 0.00020750],
+    "absolute_measurement_bound_Mminus2": [0.00000002, 0.00000002],
+    "status": "synthetic rounded readings of two independent source-current amplitudes in a specified vacuum, not empirical data"
+  },
+  "holdout_fixture": {
+    "alpha_unit": 0.0072992700729927005,
+    "masses_M": [1.0, 2.4, 4.5],
+    "charges_in_e": [1.0, 1.5, 0.8],
+    "terms": 18,
+    "status": "held out of the interval construction; used to generate simulated flat calibration and independently evaluate the one-loop geometric response"
+  },
+  "geometric_readout": {
+    "orthogonal_curvature_projections_M2": [1e-8, -1e-8],
+    "omega_M": 0.025,
+    "path_length_per_M": 4000.0,
+    "conditional_combined_theory_and_background_error_in_delta_n_over_w_Mminus2": 0.000001,
+    "conditional_phase_readout_error_rad": 3e-13,
+    "alternative_added_CFF_coefficient_Mminus2": 0.000003,
+    "status": "model of a differential phase port; error budgets are acceptance requirements, not measured uncertainties or derived all-order QED bounds"
+  },
+  "sources": {
+    "flat_loop": "https://arxiv.org/pdf/2506.00243",
+    "curvature_action": "https://doi.org/10.1103/PhysRevD.22.343",
+    "archived_operator_basis_source": "https://arxiv.org/html/0905.0771v2#S2",
+    "affine_phase_comparison": "https://arxiv.org/html/1512.04952",
+    "old_adoption": "../../archive_1046_1062/_shared/qed_curvature_adoption.md"
+  }
+}

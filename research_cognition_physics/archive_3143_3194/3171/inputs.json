@@ -1,0 +1,15 @@
+{
+  "sites": 8,
+  "colors": {"charge": -2, "copies": 3, "occupation_each": 2},
+  "weak": {"charge": 3, "initial_up_down": [2,2], "final_highest_weight_up_down": [3,1]},
+  "initial_flux": 2,
+  "transfer_link_start": 7,
+  "forward_link_steps": 2,
+  "reference_triplet_gap_over_J": 0.16,
+  "energy_filter_bins": 8192,
+  "energy_filter_period_in_J": 48,
+  "spin_pulse_angle_in_pi": "1/sqrt(3)",
+  "reference_initial": "Two spin halves in their singlet, weak filled orbitals in a singlet, carrier released from symmetric K at 3169/3170 platform. Conserve full spin during transfer.",
+  "controls": "Uniform hold of matter hopping J and carrier hopping J_m at zero during gates; symmetric reference gap can be suppressed or echoed during the asymmetric pulse. Release and restore in the same four-dimensional laboratory time. Directed tickets are finite neutral two-level ancillas. Pinned or conditioned location supplied by an internal station and counted as a resource.",
+  "sources": {"original_ring":"../3167/proof.md","local_reference":"../3169/proof.md","release":"../3170/proof.md","trapped_ion_gauge_operation":"https://arxiv.org/abs/2507.19588"}
+}

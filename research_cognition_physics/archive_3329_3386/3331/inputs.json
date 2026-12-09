@@ -1,0 +1,18 @@
+{
+  "experiment": "A. M. Kaufman et al., Science 345, 306–309 (2014), two 87Rb atoms in tunnel-coupled optical tweezers",
+  "source": "https://doi.org/10.1126/science.1250057",
+  "data_source": "https://arxiv.org/pdf/1312.7182",
+  "conventions": "Pairs [central value, reported width]. baseline=(1-P_loss)^2/2 from single-particle measurements, Table S1, not an additional measurement of pair survival. Two-atom fit amplitudes denote full excursion from minimum to maximum, as in the authors' comparison. Illustrative error boxes use multiples of the printed widths, not a joint likelihood.",
+  "imaging_center_spacing_um": 1.570,
+  "calibration_3C": {
+    "baseline": [0.4660, 0.0014], "minimum": [0.28, 0.02],
+    "tunneling_J_over_2pi_Hz": 262, "wait_ms": 0.45,
+    "location": "Fig. 3C at zero axial cooling detuning; Table S1; supplement I.D–E"
+  },
+  "holdouts": [
+    {"id": "3A", "protocol": "one addressed spin, local microwave", "Rabi_kHz": [32.05, 0.18], "rotation_factor": [0.84, 0.02], "baseline": [0.4689, 0.0019], "tunneling_J_over_2pi_Hz": 348, "wait_ms": 0.99, "nominal_beam_spacing_nm": 805, "U_over_J_from_fig2": [0.22, 0.02], "frequency_kHz": [32.6, 0.6], "minimum": [0.314, 0.014], "excursion": [0.15, 0.02], "location": "Fig. 3A, main text, supplement I.H/Fig. S4, Table S1"},
+    {"id": "3B", "protocol": "both spins driven, relative spin coherence lost during 25 ms", "Rabi_kHz": [32.3, 0.3], "rotation_factor": [0.90, 0.03], "baseline": [0.4669, 0.0016], "tunneling_J_over_2pi_Hz": 262, "wait_ms": 0.45, "nominal_beam_spacing_nm": 808, "U_over_J_from_fig2": [0.44, 0.04], "frequency_kHz": [65.5, 1.2], "minimum": [0.296, 0.010], "excursion": [0.085, 0.015], "location": "Fig. 3B, main text, Table S1, supplement I.E for well sequence"}
+  ],
+  "box_widths": [1, 2],
+  "scope": "Single-particle Rabi calibration and two-atom held-out spatial response from different measurements on one apparatus. A single effective contrast is fixed by the off-protocol two-atom data point 3C. Data are published fitted summaries and one tabulated data point, no figure digitization or individual shots."
+}

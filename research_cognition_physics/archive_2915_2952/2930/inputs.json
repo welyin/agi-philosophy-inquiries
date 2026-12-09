@@ -1,0 +1,44 @@
+{
+  "reference": "2928 pulse and 2929 ladder are synthetic; 2930 uses common hopping and clock units, hbar=1",
+  "source_total": 32,
+  "central_counts": [
+    2,
+    8,
+    12,
+    8,
+    2
+  ],
+  "training_ordered_DW": 0.0234375,
+  "dt_outer_ramsey": 1,
+  "synthetic_outer_X": 0.24740395925452294,
+  "synthetic_outer_Y": 0,
+  "outer_XY_component_halfwidth": 1e-7,
+  "pulse_duration": 0.125,
+  "vertical": [
+    0.2,
+    0.3,
+    0.35
+  ],
+  "meter_hop": 0.015,
+  "exposure": 1500,
+  "port_setting_launches": 100000,
+  "port_family_failure": 0.01,
+  "aggregate_other_H_error": 2e-7,
+  "extra_joint_meter_error": 2e-7,
+  "port_input_output_error_each": 0.0003,
+  "clock_error": 0.00001,
+  "thermal_v": 0.3,
+  "thermal_beta_hot": 0.5,
+  "thermal_beta_cold": 3,
+  "thermal_beta_error_each": 0.000001,
+  "thermal_trace_distance_each": 0.00001,
+  "thermal_energy_meter_bias_each": 0.00002,
+  "thermal_energy_abs_bound": 3,
+  "thermal_launches_per_endpoint": 1000000000,
+  "thermal_family_failure": 0.01,
+  "resources": "One 32-token source, source location and spin conserved; switches real-hopping/source/vertical/probe, phase-locked transverse X,Y readout, finite-time signed generator SELECT, ordered 2928 energy lift and 8-position phase clock, static dressed-energy meter, Gibbs preparation with matched heat reservoirs; these are declared permissions.",
+  "baseline_files": [
+    "../2928/inputs.json",
+    "../2929/inputs.json"
+  ]
+}

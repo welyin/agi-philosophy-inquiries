@@ -1,0 +1,40 @@
+{
+  "round": 3908,
+  "reed": {
+    "paper": "https://doi.org/10.1038/nphys4251",
+    "supplement": "https://arxiv.org/pdf/1703.02548",
+    "locations": "Body page 2; supplement table S2, Fig S4 (thermal g0 calibration); table S4 mechanical matrices, labels 3,4. Offdiagonals below are the real parts of upper entries (01,12).",
+    "al_thickness_nm": 100,
+    "bias_V": 5.83,
+    "carrier_MHz": 7283.360,
+    "mechanical_MHz": 9.345,
+    "zero_point_fm": 6.4,
+    "coupling_Hz": 283,
+    "quoted_coupling_error_Hz": 14,
+    "tomography_dimension": 16,
+    "mechanical_preparations": [
+      {"label": 3, "phase_over_pi": 0.0, "p012": [0.763, 0.197, 0.036], "real_01_12": [0.180, 0.024]},
+      {"label": 4, "phase_over_pi": 0.5, "p012": [0.759, 0.234, 0.004], "real_01_12": [0.000, 0.019]}
+    ],
+    "half_digit_for_entries_used": 0.0005
+  },
+  "planar_test_design": {
+    "candidate_gaps_nm": [40.0, 60.0],
+    "one_sided_displacement_nm": 1.0,
+    "per_setting_absolute_displacement_error_nm": 0.001,
+    "per_point_carrier_error_MHz": 0.015,
+    "assumptions": "q is the calibrated closing displacement, fixed effective area plus fixed parallel parasitic, constant L; distinct static states used for curvature calibration."
+  },
+  "andrews_2015": {
+    "paper": "https://doi.org/10.1038/ncomms10021",
+    "supplement": "https://arxiv.org/pdf/1506.02296",
+    "locations": "Published text and Figs 1-3; supplement table S3, section 3a and Figs S5-S6. Same design family; physical identity with 2017 apparatus unverified.",
+    "microwave_input_GHz": 7.07815,
+    "microwave_output_GHz": 7.34160,
+    "approx_mechanical_frequency_change_MHz": 0.300,
+    "model_inferred_gap_zero_bias_nm": 40,
+    "simulated_capacitive_participation": 0.65,
+    "sideband_coupling_zero_bias_Hz": 270
+  },
+  "planck_J_s": 6.62607015e-34
+}

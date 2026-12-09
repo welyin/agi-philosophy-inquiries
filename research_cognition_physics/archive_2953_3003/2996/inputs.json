@@ -1,0 +1,123 @@
+{
+  "sources": {
+    "article": "https://doi.org/10.1126/science.1178139",
+    "full_article_and_supplement": "https://poggiolab.unibas.ch/full/2009BleszynskiPersistentCurScience.pdf",
+    "coauthor_thesis": "https://harrislab.yale.edu/files/thesis/Shanks_Thesis.pdf",
+    "metrology_pdf_page": 272,
+    "canonical_readout": "Table 1 and Eq. (2) of Science. Shanks thesis Ch.7 pp.248-254 (PDF pp.272-278): explicit SEM provenance, textual descriptions and captions Figs.7.20-7.25, square root of background-subtracted spectral area. Same experiment, not an independent replication."
+  },
+  "constants": {
+    "h": 6.62607015e-34,
+    "e": 1.602176634e-19,
+    "kB": 1.380649e-23
+  },
+  "wire": {
+    "D_cm2_s": 260,
+    "width_D": 12,
+    "width_nm": 115,
+    "thickness_nm": 90
+  },
+  "samples": {
+    "CL17": {
+      "r_nm": 308,
+      "w_nm": 115,
+      "N": 1680,
+      "D_fit_cm2_s": 271,
+      "width_D_fit": 2.6
+    },
+    "CL15": {
+      "r_nm": 418,
+      "w_nm": 85,
+      "N": 990,
+      "D_fit_cm2_s": 214,
+      "width_D_fit": 3.3
+    },
+    "CL14": {
+      "r_nm": 418,
+      "w_nm": 85,
+      "N": 1,
+      "D_fit_cm2_s": 215,
+      "width_D_fit": 4.6
+    },
+    "CL11": {
+      "r_nm": 793,
+      "w_nm": 85,
+      "N": 242,
+      "D_fit_cm2_s": 205,
+      "width_D_fit": 6.5
+    }
+  },
+  "holdouts": [
+    {
+      "sample": "CL17",
+      "angle_deg": 45,
+      "T_K": 0.365,
+      "p": 1,
+      "rms_pA": 653,
+      "quoted_error_pA": null,
+      "thesis_figure": "7.20"
+    },
+    {
+      "sample": "CL17",
+      "angle_deg": 45,
+      "T_K": 0.365,
+      "p": 2,
+      "rms_pA": 27,
+      "quoted_error_pA": 9,
+      "thesis_figure": "7.20"
+    },
+    {
+      "sample": "CL17",
+      "angle_deg": 6,
+      "T_K": 0.323,
+      "p": 1,
+      "rms_pA": 693,
+      "quoted_error_pA": null,
+      "thesis_figure": "7.22"
+    },
+    {
+      "sample": "CL15",
+      "angle_deg": 45,
+      "T_K": 0.365,
+      "p": 1,
+      "rms_pA": 131,
+      "quoted_error_pA": null,
+      "thesis_figure": "7.21"
+    },
+    {
+      "sample": "CL15",
+      "angle_deg": 6,
+      "T_K": 0.323,
+      "p": 1,
+      "rms_pA": 133,
+      "quoted_error_pA": null,
+      "thesis_figure": "7.23"
+    },
+    {
+      "sample": "CL14",
+      "angle_deg": 45,
+      "T_K": 0.365,
+      "p": 1,
+      "rms_pA": 116,
+      "quoted_error_pA": null,
+      "thesis_figure": "7.24"
+    },
+    {
+      "sample": "CL11",
+      "angle_deg": 6,
+      "T_K": 0.323,
+      "p": 1,
+      "rms_pA": 1.7,
+      "quoted_error_pA": null,
+      "thesis_figure": "7.25"
+    }
+  ],
+  "limits": {
+    "rel_T": 0.07,
+    "global_fit_D_scale": 0.06,
+    "angle_estimate_deg": 1,
+    "clear_peaks_approx_frequency_fraction": 0.9,
+    "raw_period_approximate_mT": 20
+  },
+  "example_B_T": 5.5
+}

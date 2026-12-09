@@ -1,0 +1,15 @@
+{
+  "U": 1.25,
+  "K1": 0.8,
+  "main_V": 0.75,
+  "cubic_torus_side": 5,
+  "skew_quotient_sites": 5,
+  "skew_V": [0.75, 4, 16],
+  "skew_basis_half_widths": [2, 3],
+  "cubic_V": [2, 4, 8],
+  "holdout_V": 4,
+  "bias": "E*=(net endpoint E)/2 implemented as the fixed external term -U <E,E*>. All four local operations preserve Gauss.",
+  "skew_protocol": "s=x+z mod 5, D_y=0. Enable only X_yx,X_yz at the origin. Full integer shifts. Prepare a=b=0 and predict time for a=1,b=-1.",
+  "cubic_protocol": "Four local, reversible, individually tagged two-state ports, with orientations: +X_yx at +z, -X_yx at 0, -X_yz at +x, +X_yz at 0. Disable independent double-curl exchange and other ports. Prepare 0000 and read 1111.",
+  "phase_units": "hbar=1"
+}

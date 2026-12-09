@@ -1,0 +1,22 @@
+{
+  "profile_solver": "../3308/check.py",
+  "mesh_and_scales": "../3316/window_inputs.json",
+  "gravity_and_samples": "../3316/window_results.json",
+  "r_for_calibration_and_holdout": 12,
+  "calibration_bar_Q": 2000,
+  "heldout_bar_Q": 4000,
+  "calibration_fifth_force_over_unscreened": 0.2,
+  "beta_squared": 0.16666666666666666,
+  "induced_Mpl_species": 10000000000,
+  "physical_source": "First order trace coupling on the original unperturbed profiles. Improvement restricted to the three binding fields' scalar source; any common tensor improvement requires rematching.",
+  "probe_radii": [
+    3,
+    6,
+    12,
+    18
+  ],
+  "sources": [
+    "https://doi.org/10.1103/PhysRevD.79.064036",
+    "https://doi.org/10.1016/0003-4916(70)90394-5"
+  ]
+}

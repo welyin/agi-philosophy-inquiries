@@ -1,0 +1,25 @@
+{
+  "original_solver": "../3308/check.py",
+  "mesh_source": "../3316/window_inputs.json",
+  "screening_source": "../3319/results.json",
+  "scale_operation": "Only m,M,v are multiplied by exp(u) at every position; dimensionless m/v, the kinetic terms, physical position, and total charge are held fixed.",
+  "bar_charges": [
+    2000,
+    4000
+  ],
+  "source_wavenumbers": [
+    0,
+    0.25,
+    0.6
+  ],
+  "finite_differences": [
+    0.004,
+    0.002
+  ],
+  "direct_box": 32,
+  "intervals": [
+    800,
+    1600
+  ],
+  "derivative_operator_coefficient": 0.25
+}

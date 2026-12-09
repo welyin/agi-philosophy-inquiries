@@ -1,0 +1,73 @@
+{
+  "constants_from": "../3044/inputs.json",
+  "spectroscopy": {
+    "pulse_chemical_potential_hz": [
+      1910,
+      90
+    ],
+    "sound_mm_s": [
+      2,
+      0.1
+    ],
+    "bragg_excitation_hz": [
+      1750,
+      20
+    ],
+    "structure_amplitude_rescale": 2.3,
+    "reference": "https://arxiv.org/pdf/cond-mat/0111438",
+    "excitation_locator": "1750(20) is quoted as the previous spectroscopy result in Ozeri et al. after Fig. 3."
+  },
+  "tomography": {
+    "inverse_healing_um": 4.3,
+    "scaled_k": 0.96,
+    "release_ms": 38,
+    "pulse_ms": [
+      1,
+      3
+    ],
+    "energy_total_hz": [
+      1675,
+      290
+    ],
+    "energy_released_excess_hz": [
+      1840,
+      100
+    ],
+    "weakest_scaled_k": 0.32,
+    "reference": "https://arxiv.org/pdf/cond-mat/0112496",
+    "locator": "Experimental setup; Figs. 2, 3 and 5, including release systematics. No image digitization."
+  },
+  "standing_wave": {
+    "mu_hz": 2340,
+    "minimum_phase_speed_mm_s": [
+      1.91,
+      0.01
+    ],
+    "reported_lda_min_mm_s": 2.22,
+    "rescale": 1.5,
+    "reference": "https://arxiv.org/pdf/1207.3440",
+    "locator": "Main text following Fig. 2; measured dispersion minimum and lower limit of LDA phase velocity."
+  },
+  "examples": {
+    "frequencies_a": [
+      0.5,
+      1.5
+    ],
+    "weights_a": [
+      0.5,
+      0.5
+    ],
+    "frequencies_b": [
+      0.25,
+      1.125
+    ],
+    "weights_b": [
+      0.14285714285714285,
+      0.8571428571428571
+    ],
+    "phase_rad": 3.141592653589793,
+    "probe_error_each_normalized": 0.02,
+    "goal_normalized_error": 0.05,
+    "hold_periods": 2
+  }
+}

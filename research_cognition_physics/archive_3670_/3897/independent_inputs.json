@@ -1,0 +1,22 @@
+{
+  "paper": "https://doi.org/10.1103/PhysRevLett.133.023602",
+  "table_and_methods": "https://arxiv.org/html/2402.13257#A1.SS4",
+  "repository_revision": "33d31f2f294605db90b155298c84909195d47fb7",
+  "notebook": "analyze_alpha_data_20231017.ipynb",
+  "notebook_sha256": "736603f6ab3d28b646165df0b48b36640723949458af2a087c81332af5b1bdeb",
+  "bead_utils_py_sha256": "ae5497357a5e21c7c75761daef0c4baf87bc207af4a8421d8a8e95028b502de1",
+  "source": "Resonator poles are the Table I example, imaging-mode coefficients are signed numeric stdout of notebook cell 29 (zero based). The same notebook cell 27 prints 38.7/5.2, 72.4/5.9, 274.1/78.7 Hz; use published rounded fits below.",
+  "axes": ["x","y","z"],
+  "f0_Hz": [38.72,72.41,274.1],
+  "f0_width_Hz": [0.02,0.16,1.6],
+  "gamma_over_2pi_Hz": [5.2,5.9,79.0],
+  "gamma_over_2pi_width_Hz": [0.1,0.2,2.0],
+  "strong_pulse_width_s": 0.001,
+  "drive_frequencies_Hz": [111,151],
+  "physical_monitor_field_range_V_m": [8,16],
+  "example_step_force_elementary_charges_times_V_m": 80,
+  "c_m_s": 299792458,
+  "measured_cross_imaging_rows_readout_cols_excited_mode": [[1,-0.31963756,0.09248224],[-0.60638544,1,0.14774645],[-0.22766899,0.03444766,1]],
+  "example_drive_timing_error_s": 0.001,
+  "scope": "Cross-frequency and cross-electrode step transfer assumes the same calibrated single-mode poles and equal electric force step. The 111 Hz / 151 Hz operating choices were made for different spheres. No measured stepped-sine fit is extracted."
+}

@@ -1,0 +1,74 @@
+{
+  "primary_article": "https://doi.org/10.1103/PhysRevLett.108.133601",
+  "accepted_version": "https://link.aps.org/accepted/10.1103/PhysRevLett.108.133601",
+  "same_group_methods": "https://escholarship.org/content/qt9jk7t3qw/qt9jk7t3qw.pdf",
+  "values": {
+    "h_Js": 6.62607015e-34,
+    "kB_J_K": 1.380649e-23,
+    "N_Rb87": 4000,
+    "frequency_Hz": 110000,
+    "cavity_HWHM_Hz": 1820000,
+    "native_linewidth_Hz": 460,
+    "broadened_FWHM_Hz": [
+      3000,
+      4000
+    ],
+    "initial_T_uK": 2.9,
+    "thesis_initial_T_uK": 2.85,
+    "reported_TOF_occupancy": [
+      0.54,
+      0.02
+    ],
+    "measured_weak_sideband_ratio": [
+      3,
+      0.8
+    ],
+    "measured_optical_occupancy": [
+      0.49,
+      0.1
+    ],
+    "sideband_illustration_C": [
+      0.4,
+      1.9,
+      9.6
+    ],
+    "heating_illustration_C": [
+      1.6,
+      3.2,
+      9.6
+    ],
+    "heat_capacity_in_NkB": [
+      2.8,
+      3
+    ],
+    "heterodyne_efficiency": [
+      0.16,
+      0.02
+    ],
+    "duration_s": [
+      0.005,
+      0.009
+    ]
+  },
+  "design": {
+    "frequency_splitting_Hz": 3000,
+    "delay_jitter_s": 5e-06,
+    "fractional_split_error": 0.05,
+    "homogeneous_linewidth_Hz": [
+      400,
+      520
+    ],
+    "occupancy_for_ordered_counts": 0.5,
+    "ratio_readout_halfwidth": 0.1,
+    "phase": "Equal bright amplitudes, symmetric frequencies around 110 kHz. Split is a stress-test design, not inferred from the inhomogeneous FWHM.",
+    "readout": "Hypothetical balanced red/blue counter, or heterodyne with validated ordered-jump reconstruction. Irrecoverable path tags define the incoherent alternative.",
+    "hypothetical_counting": {
+      "C": 0.05,
+      "live_gate_s": 5e-06,
+      "efficiency_each_color": 0.16,
+      "relative_D0_standard_error": 0.1,
+      "notes": "Counter efficiency conditional, not a specification transferred from the heterodyne receiver. One gate pair per prepared sample; constant n, weak pulses; no background. Baseline and timing response assumed known."
+    }
+  },
+  "scope": "Same experiment for weak spectra and independently prepared same-apparatus TOF measurements. Not pair-resolved, no raw pulse table. This is a retrospective analysis. The second-order protocol is new and unperformed."
+}

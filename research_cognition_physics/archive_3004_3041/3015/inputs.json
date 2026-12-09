@@ -1,0 +1,22 @@
+{
+  "single_plaquette_calibration": "../3014/inputs.json",
+  "electric": 1.1,
+  "magnetic": 0.8,
+  "plaquette_flux_limit": 1,
+  "site_counts": [4, 6],
+  "scale": 1.25,
+  "kick": 1.5707963267948966,
+  "physical_time_windows": [2.3, 6.1],
+  "weak_b_over_e": [0.05, 0.025],
+  "cutoff_stress_test": {"sites": 4, "plaquette_flux_limit": 2},
+  "original_seven_level_test": {"sites": 4, "plaquette_flux_limit": 3},
+  "optional_total_one_point_read_error": {
+    "preparation_trace_distance": 0.0003,
+    "kick_angle": 0.0001,
+    "hamiltonian_operator_norm": 0.00015,
+    "time_halfwidth": 0.0001,
+    "measurement_and_sampling": 0.0015
+  },
+  "units": "hbar and undeformed plaquette spacing are 1; energies and inverse times use the same registered energy unit J",
+  "geometry": "Open on the transverse top/bottom edges, periodic along the row, zero net through-flow; flux labels discarded at their endpoints, no cyclic wrap of the flux ladder."
+}

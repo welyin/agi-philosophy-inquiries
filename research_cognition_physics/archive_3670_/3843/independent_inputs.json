@@ -1,0 +1,38 @@
+{
+  "aalto_source": "../3840/inputs.json",
+  "energy_keV": 77.343,
+  "atomic_mass_u": 196.96657,
+  "u_c2_eV": 931494103.72,
+  "kB_eV_per_K": 0.00008617333262,
+  "absorber_T_K": [
+    4.2,
+    100
+  ],
+  "extracted_recoilless_fraction": [
+    0.189,
+    0.0097
+  ],
+  "internal_conversion_for_fraction": 4.3,
+  "natural_width_mm_s": 0.923,
+  "other_theta_K_bounds": [
+    163,
+    179
+  ],
+  "nist_energy_keV": [
+    60,
+    80
+  ],
+  "nist_mu_over_rho_cm2_g": [
+    4.528,
+    2.185
+  ],
+  "gold_density_g_cm3": 19.3,
+  "references": [
+    "https://doi.org/10.1103/PhysRevB.3.2180",
+    "https://doi.org/10.1515/zna-1963-0602",
+    "https://physics.nist.gov/PhysRefData/XrayMassCoef/ElemTab/z79.html",
+    "https://arxiv.org/html/2611.08619v1",
+    "https://www.medc.dicp.ac.cn/Resources/Au.htm"
+  ],
+  "design": "Continuum attenuation uses log-log interpolation below Au K edge, no nuclear resonance. Input T_m is the receiver oscillator mode, not a thermometer for source lattice: using same value is hypothetical. Two collimated rays at b=±R/2; centered optical speed is held fixed in rigid rotation countermodel."
+}

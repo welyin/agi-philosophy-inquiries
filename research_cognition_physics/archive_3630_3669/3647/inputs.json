@@ -1,0 +1,32 @@
+{
+  "source": {
+    "title": "Position-Squared Coupling in a Tunable Photonic Crystal Optomechanical Cavity",
+    "doi": "10.1103/PhysRevX.5.041024",
+    "article": "https://doi.org/10.1103/PhysRevX.5.041024",
+    "published_pdf": "https://pure.mpg.de/pubman/item/item_2370470_4/component/file_3151325/PhysRevX.5.041024.pdf"
+  },
+  "linear_calibration_fig7a": {
+    "V1_V": 1, "V2_V": 1, "input_uW": 10,
+    "optical_fwhm_GHz": 12.5, "transmission_dip_approx": 0.10,
+    "linear_vacuum_MHz": 1.72
+  },
+  "static_holdout_fig7b": {
+    "V1_V": 10.8, "V2_V": 1, "input_uW": 50,
+    "optical_fwhm_GHz": 26, "transmission_dip_approx": 0.25,
+    "upper_quadratic_vacuum_Hz": 46,
+    "comment": "Separate mechanical noise-peak scan at a deliberately offset working point. Fitted coefficient; no joint uncertainties of the two spring calibrations reported."
+  },
+  "optical_fig4": [
+    {"V2_V": 1, "signed_center_gap_GHz": 50},
+    {"V2_V": 15, "signed_center_gap_GHz": 12},
+    {"V2_V": 18, "signed_center_gap_GHz": -25}
+  ],
+  "optical_fig5": {"center_gap_GHz": 12.2, "fit_95_halfwidth_GHz": 1.1},
+  "mechanical_noise_fig6": {
+    "fundamental_MHz": 8.73, "double_frequency_approx_MHz": 17.5,
+    "readout_operating_point": "blue probe at kappa/(2 sqrt(3)) for a Lorentzian through-port dip"
+  },
+  "illustrative_competitor_abs_bare_separation_over_center_gap": 0.1,
+  "indicative_zpf_fm_section_IVC": 16,
+  "planck_J_s": 6.62607015e-34
+}

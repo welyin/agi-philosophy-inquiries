@@ -1,0 +1,148 @@
+{
+  "size": [
+    12,
+    12
+  ],
+  "transmission_line_units": "length=Lprime=Cprime=Z0=tau=1",
+  "identical_shunt_node_capacitance": 0.5,
+  "port_orientations": [
+    "A minus B",
+    "C minus D"
+  ],
+  "states": {
+    "AB_connected": {
+      "static": {
+        "effective_inductance_AB_CD": [
+          0.3310185185185185,
+          0.42904848774413973
+        ],
+        "cross_port_inductance": -2.92825713799091e-17,
+        "energy_at_unit_port_flux": [
+          1.5104895104895106,
+          1.1653694495671352
+        ],
+        "energy_at_unit_port_current": [
+          0.16550925925925924,
+          0.2145242438720698
+        ]
+      },
+      "alternating_current": [
+        {
+          "omega": 0.12,
+          "point_extra_capacitance": 0.0,
+          "normalized_inductance_AB_CD": [
+            0.33487885282341234,
+            0.4373361428848455
+          ],
+          "cross_port": 2.9441018877512055e-17,
+          "second_DtN_eigenvalue": 0.48673479025531075
+        },
+        {
+          "omega": 0.28,
+          "point_extra_capacitance": 0.0,
+          "normalized_inductance_AB_CD": [
+            0.35934639880014685,
+            0.4945117835400485
+          ],
+          "cross_port": 8.013131252705309e-17,
+          "second_DtN_eigenvalue": 0.2670165892508955
+        },
+        {
+          "omega": 0.34,
+          "point_extra_capacitance": 0.0,
+          "normalized_inductance_AB_CD": [
+            0.3930485163903553,
+            0.5830550019432452
+          ],
+          "cross_port": -9.103215404374185e-17,
+          "second_DtN_eigenvalue": 0.13838441035001758
+        }
+      ],
+      "unsymmetric_capacitor_test": {
+        "omega": 0.28,
+        "point_extra_capacitance": 0.5,
+        "normalized_inductance_AB_CD": [
+          0.3594912794766639,
+          0.4945796984731174
+        ],
+        "cross_port": -9.9194563604098e-05,
+        "second_DtN_eigenvalue": 0.2653696070602484
+      }
+    },
+    "CD_connected": {
+      "static": {
+        "effective_inductance_AB_CD": [
+          0.4948096885813148,
+          0.30023368095887715
+        ],
+        "cross_port_inductance": -2.7593030163831054e-17,
+        "energy_at_unit_port_flux": [
+          1.0104895104895104,
+          1.6653694495671347
+        ],
+        "energy_at_unit_port_current": [
+          0.24740484429065734,
+          0.15011684047943857
+        ]
+      },
+      "alternating_current": [
+        {
+          "omega": 0.12,
+          "point_extra_capacitance": 0.0,
+          "normalized_inductance_AB_CD": [
+            0.5031814127711094,
+            0.3043796838237558
+          ],
+          "cross_port": 1.0021981597367986e-17,
+          "second_DtN_eigenvalue": 0.4752019237303757
+        },
+        {
+          "omega": 0.28,
+          "point_extra_capacitance": 0.0,
+          "normalized_inductance_AB_CD": [
+            0.558855268046401,
+            0.3316029607637938
+          ],
+          "cross_port": 2.341622945290693e-18,
+          "second_DtN_eigenvalue": 0.25564485626550115
+        },
+        {
+          "omega": 0.34,
+          "point_extra_capacitance": 0.0,
+          "normalized_inductance_AB_CD": [
+            0.643555672888801,
+            0.3696239881808697
+          ],
+          "cross_port": -7.94718350258885e-17,
+          "second_DtN_eigenvalue": 0.12710465089678613
+        }
+      ],
+      "unsymmetric_capacitor_test": {
+        "omega": 0.28,
+        "point_extra_capacitance": 0.5,
+        "normalized_inductance_AB_CD": [
+          0.559205744492768,
+          0.33163350470349673
+        ],
+        "cross_port": -0.00010346463862176206,
+        "second_DtN_eigenvalue": 0.2547928503127897
+      }
+    }
+  },
+  "flip_at_unit_port_flux_delta_stored_energy": [
+    -0.5,
+    0.4999999999999991
+  ],
+  "flip_at_unit_current_delta_stored_energy": [
+    0.08189558503139815,
+    -0.06440740339263129
+  ],
+  "flip_at_unit_current_external_current_source_work": [
+    0.1637911700627963,
+    -0.12881480678526258
+  ],
+  "flip_at_unit_current_reversible_latch_work": [
+    -0.08189558503139815,
+    0.06440740339263129
+  ]
+}

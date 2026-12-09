@@ -1,0 +1,37 @@
+{
+  "round": 3886,
+  "date": "2026-12-09",
+  "status": "ACCEPTED_CONDITIONAL_SCOPE",
+  "new_axioms": 0,
+  "scope": "镱离子荧光读出后的反冲能量及红蓝失谐留出，含钙双离子的有号位移与独立红边带读数。",
+  "python_checks": [
+    {
+      "interpreter": "D:/workspace/agi-soca/.venv/Scripts/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check"
+      ]
+    },
+    {
+      "interpreter": "C:/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "check.py --check --verify-pdf <published Rasmusson PDF>",
+        "independent_check.py --check --source <Hempel author PDF>"
+      ]
+    }
+  ],
+  "sha256": {
+    "archive_3670_/3886/check.py": "0507f9d39dc08bff80f1487a23a5131950437fe871e5dc3423fb564355ae69ed",
+    "archive_3670_/3886/independent_check.py": "5ae91ffa5bcedf44eb6a7cf5d579f07156b3e2f642d135d4be810e7e3298efa0",
+    "archive_3670_/3886/independent_inputs.json": "37716d3a1a93553f559e05d93f05fa44c61980981e5bacfef6ac33c52fc632e0",
+    "archive_3670_/3886/independent_results.json": "46b1d388831f8ddf178010eb897465b42fb26489f18b5d52d4797dad5d1793c5",
+    "archive_3670_/3886/independent_review.md": "4c11b7c724ff6fd6c75d05e56856881eeeb1108dfd5e6041de192a32f2c36883",
+    "archive_3670_/3886/inputs.json": "5471cb0abb5c99859db22d668f3e2552cee0d109b59348ee0d556e299a901ed1",
+    "archive_3670_/3886/proof.md": "c07cda75595ad4bdc2c0229b7164b72461fa60c086fcc9a6486a81c54e865d72",
+    "archive_3670_/3886/protocol.md": "766ea968abe1467880618b9b0eb9bfc914e281030d0470eafd0cadfc7d0e9356",
+    "archive_3670_/3886/results.json": "775a62f8eb559a35d72e9f5efdf3f010e4f6f323681ebee0fed9f38e09181968",
+    "archive_3670_/research_note_3886.md": "d88c30f19779110ad8b5f8c1e2617a01973f3b313baaf1ca4f54383ef4decdab"
+  }
+}

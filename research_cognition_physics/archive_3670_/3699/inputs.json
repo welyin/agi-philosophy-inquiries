@@ -1,0 +1,15 @@
+{
+  "round": 3699,
+  "instrument": "../3692/inputs.json",
+  "source": "../3695/inputs.json",
+  "old_size": 6,
+  "new_size": 12,
+  "face_calibration_harmonics_on_new_size": [2, 4],
+  "new_optical_holdout_harmonic": 3,
+  "full_new_calibration_harmonics": [1, 3, 5],
+  "competing_strain_filters": ["g(v)=1", "g(v)=1+(v-1)(v-3)(v-4)"],
+  "resources": "Uniform measured travel and thermal preparation on all cells, same bonds and filters across the eight tiles including seams. Isolate the three Nyquist cargo modes and keep their preparation identical across bath temperatures. Independent ability to address the stated lines; all other modes are thermally counted.",
+  "cost": "Eight times the cells plus paid seam wiring, full-volume thermal equilibration, distributed strain and number/force ports. No port identity inferred from an equality of eigenfrequencies.",
+  "calibration": "Two even face lines and the single-quantum averaged clamped force on the v=4 port set values at 1,3,4 in the actual 12-cell apparatus. First keep the new j=3 line and the 3451-mode thermal force blind; in a separate use, calibrate j=1,3,5 and hold out only the thermal force.",
+  "resolution": "Existing optical frequency, single-quantum and final force tolerances. Read the old quantum force at its first candidate nominal center for interval propagation. No numbers fitted from the total heat or held-out force."
+}

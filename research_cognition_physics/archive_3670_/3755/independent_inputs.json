@@ -1,0 +1,28 @@
+{
+  "previous_geometry": "../3692/inputs.json",
+  "previous_charge": "../3705/inputs.json",
+  "endpoint_gap_Hz": 4000000000,
+  "relative_impedance": 0.36,
+  "cold_hot_kelvin": [
+    0.12,
+    0.55
+  ],
+  "pulse_times_ps": [
+    2,
+    125,
+    250
+  ],
+  "strain_example": 0.001,
+  "slope_examples_Hz": [
+    20000000000,
+    40000000000
+  ],
+  "target_false_decision": 0.05,
+  "calibration": "Use localized charge at 125 ps to set the squared hopping slope for each candidate. Reserve 250 ps and its temperature dependence. 2 ps tests the inclusive short-time expansion; it is not assumed practically resolved.",
+  "edge_paths": [
+    "x plus no curl",
+    "x plus oriented elementary yz curl at its end"
+  ],
+  "quantity": "lim_{x->0}P_R(x,t)/x^2, initial localized L and thermal transverse field; same fixed Gauss endpoints and winding change per hop",
+  "finite_strain_scope": "Conditional examples require fixed diagonal generator over the offset, or independent bounds on its measured changes, as well as a certified linear coupling; the full strained device is otherwise covered only by the zero-position derivative."
+}

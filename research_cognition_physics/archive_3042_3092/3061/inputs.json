@@ -1,0 +1,92 @@
+{
+  "round": 3061,
+  "model": "Local Gaussian sector of a three-spatial-dimensional symmetric rank-two U(1) gauge theory, canonical symmetric A,E; vector-charge Gauss constraint, optional trace constraint. No charged current through the boundary of the operation.",
+  "sources": {
+    "constraints": "https://doi.org/10.1103/PhysRevB.96.035119",
+    "classification": "https://arxiv.org/abs/1604.05329",
+    "qubit_comparison": "https://arxiv.org/abs/0907.1203",
+    "soft_spin_two_prior": "../../archive_301_341/research_note_326.md",
+    "orbital_calibration": "../3058/inputs.json"
+  },
+  "test_vectors": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      3,
+      -2,
+      1
+    ]
+  ],
+  "wave_number_ratio": 2,
+  "normalization": "Canonical Gaussian electric and magnetic stiffness = 1 in separate model units; only dimensionless exponent comparisons between models.",
+  "loads": {
+    "p": [
+      1,
+      0,
+      0
+    ],
+    "d_parallel": [
+      1,
+      0,
+      0
+    ],
+    "d_orthogonal": [
+      0,
+      1,
+      0
+    ],
+    "d_oblique": [
+      1,
+      1,
+      0
+    ],
+    "trial_displacement": [
+      2,
+      3,
+      5
+    ]
+  },
+  "clock": {
+    "couplings": [
+      0,
+      1,
+      2
+    ],
+    "tensor_mode_A": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "isotropic_analyzer_diagonal": [
+      1,
+      1,
+      1
+    ]
+  },
+  "direct_identification_under_test": [
+    "ordinary matter is assumed to carry only this vector monopole",
+    "no unseen source along the path of an isolated rigid transport",
+    "universal linear coupling of isotropic rest energy via this local E clock term"
+  ],
+  "human_cognition_scope": "The proposed shared operation is local exchange with a common source balance. The specific canonical sector, spatial symmetry, gauge generators, local quadratic Hamiltonians and readout instruments are extra physical hypotheses."
+}

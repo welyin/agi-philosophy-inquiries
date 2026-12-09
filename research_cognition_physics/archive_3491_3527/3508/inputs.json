@@ -1,0 +1,20 @@
+{
+  "material": "../3503/inputs.json",
+  "plain_sea": "../3503/independent_results.json",
+  "reconnected": "../3505/results.json",
+  "interacting_rings": "../3506/results.json",
+  "U": 8,
+  "directions": [[1,0,0],[1,1,0],[1,1,1]],
+  "ray_scan_intervals": 3000,
+  "emitter": {"mass": 0.8, "direction": [1,1,1], "radius": 0.84, "normal_plane_vector": [1,-1,0]},
+  "test_q_magnitudes": [0.024,0.012],
+  "box_side": 2048,
+  "observation_time": 4000.0,
+  "flat_transition": {"mass": 0.25, "q_y": [0.012, 0.006]},
+  "global_speed_bound": 1.1,
+  "heavy_axis_speed_bound": 0.69,
+  "soft_window_speed_bound": 0.5,
+  "soft_window_radius": 0.05,
+  "bounded_rounding": "IEEE float64 interval bounds enlarged by 1e-12*(1+abs(x)) after each operation",
+  "units": "J=t=a=hbar=|e|=1; continuous time. The photon kernel is a conditional low-frequency dynamical input; all emitters are actual single charges above the occupied negative sea."
+}

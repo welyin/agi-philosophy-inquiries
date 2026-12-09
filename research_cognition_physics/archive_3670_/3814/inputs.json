@@ -1,0 +1,27 @@
+{
+  "base": "../3692/inputs.json",
+  "gap": "../3757/results.json",
+  "mechanics": "../3776/inputs.json",
+  "earlier_supply": "../3811/results.json",
+  "earlier_routing": "../3811/inputs.json",
+  "addressed_return": "../3812/independent_inputs.json",
+  "p_flag_ranges": [
+    [
+      0,
+      0.01
+    ],
+    [
+      0,
+      0.02
+    ]
+  ],
+  "q_half_error": 0.00025,
+  "signed_bin_half_error": 2e-05,
+  "temperature_role": "prepare all six non-record cells and the work bit independently at the same original thermal reference; flag defects independent; condition on true split with untouched rail partner",
+  "competitor": "independent left/right cells with exactly the sorted one-cell marginals",
+  "number_pairs": 2,
+  "absolute_bin_follow_up": {
+    "max_relative_return_kernel_error": 0.01,
+    "reason": "ratio-only intervals overlap after the registered single-bin errors; an independently calibrated addressing kernel permits an absolute-frequency test"
+  }
+}

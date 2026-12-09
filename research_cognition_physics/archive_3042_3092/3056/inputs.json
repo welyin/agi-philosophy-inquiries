@@ -1,0 +1,110 @@
+{
+  "round": 3056,
+  "constants": {
+    "earth_radius_m": 6371000,
+    "standard_gravity_m_s2": 9.80665,
+    "c_m_s": 299792458,
+    "M2_period_h": 12.4206012
+  },
+  "gravity": {
+    "source": "Boy et al. (2003), Tables 2 and A7, https://doi.org/10.1029/2002JB002050",
+    "site_deg": [
+      30.5159,
+      114.4898
+    ],
+    "epochs": "December 1997 to February 2000",
+    "observable": "M2 complex admittance normalized to rigid-Earth tide; phase relative to local tide",
+    "observed_factor": 1.17633,
+    "fit_error_factor": 0.00004,
+    "phase_deg": -0.546,
+    "fit_error_phase_deg": 0.002,
+    "rigid_reference_microGal": 55.7341,
+    "table_solid_model_factor_for_normalization_check": 1.16179,
+    "table_ocean_residual_microGal": 1.021,
+    "model_loads_amp_microGal_and_deg": {
+      "CSR30": [
+        0.5948,
+        330.73
+      ],
+      "CSR40": [
+        0.7636,
+        318.33
+      ],
+      "GOT99": [
+        0.7435,
+        327.87
+      ],
+      "GOT00": [
+        0.7695,
+        328.63
+      ],
+      "TPX0.5": [
+        0.8194,
+        332.03
+      ],
+      "SCW79": [
+        0.6357,
+        353.87
+      ],
+      "FES95": [
+        0.8644,
+        303.86
+      ],
+      "FES98": [
+        0.5959,
+        327.23
+      ],
+      "FES99": [
+        0.4452,
+        317.54
+      ],
+      "NAO99": [
+        0.744,
+        323.69
+      ]
+    }
+  },
+  "displacement": {
+    "source": "Herring and Dong (1994), VLBI semidiurnal global M2 fit, https://doi.org/10.1029/94JB00341",
+    "h2_real": 0.604,
+    "h2_imag_abs": 0.005,
+    "quoted_error": 0.002
+  },
+  "clock": {
+    "source": "Hou et al. (2026), author preprint v2, Fig. 1c, Table 1, SM1–3, SM7 and Table S2b, https://arxiv.org/html/2611.14293v2",
+    "shanghai_sr_deg": [
+      31.13,
+      121.57
+    ],
+    "wuhan_yb_deg": [
+      30.529,
+      114.357
+    ],
+    "total_model_amp_e18": 4.77,
+    "model_ocean_amp_e18": 1.42,
+    "model_ocean_phase_vs_body_deg": 20,
+    "author_model_body_amp_e18": 3.41,
+    "free_M2_cos_e18": -1.667,
+    "free_M2_sin_e18": -4.185,
+    "empirical_M2_SNR": 7.02,
+    "phase_origin_utc": "2025-09-06 16:05",
+    "dates_span_days": 353.3889,
+    "exposure_h": 545.9,
+    "bin_seconds": 600,
+    "bins": 3299,
+    "segments": 54,
+    "lunar_group_gain": [
+      1.01,
+      0.13
+    ],
+    "full_gain": [
+      0.95,
+      0.11
+    ],
+    "local_normalization": "Yb/Sr; observed and predicted magnitudes only"
+  },
+  "counterexample": {
+    "delta_k2": 0.03
+  },
+  "assumption": "Leading in-phase spherical degree/order 2 tide; include the moving vertical support acceleration. Adopt the normalized M2 constituent, uniform body transfer, and published independent astronomical geometry. Use an external clock-baseline ocean-load prediction. No year-specific injection or correlated site uncertainty is fitted."
+}

@@ -1,0 +1,54 @@
+{
+  "parent": "../3793/inputs.json",
+  "construction": "../3793/check.py",
+  "old_support": "../3790/inputs.json",
+  "tunnel_MHz": 100,
+  "pulse_ns": 2.5,
+  "wait_pairs_ns": [
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      8
+    ]
+  ],
+  "phase_steps": 5,
+  "temperature_K": [
+    0.001,
+    0.55
+  ],
+  "quartet_phases_rad": [
+    0,
+    3.141592653589793
+  ],
+  "local_phase_slopes": [
+    0,
+    1
+  ],
+  "calibration_wait_pair": [
+    2,
+    8
+  ],
+  "holdout_wait_pair": [
+    8,
+    2
+  ],
+  "primary_compare": [
+    "four_0",
+    "four_1"
+  ],
+  "position_halfwidth": 0.005,
+  "individual_phase_error_rad": 0.002,
+  "simultaneous_failure": 0.05,
+  "mark": "Three identical physical pulses and two opposite scalar biases, complete clamped Gibbs prepared at L, count support R only. Alternative local links listed as controls."
+}

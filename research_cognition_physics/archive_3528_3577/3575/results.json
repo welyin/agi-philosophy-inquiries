@@ -1,0 +1,183 @@
+{
+  "inputs": {
+    "node_lattice_spacing": 0.25,
+    "node_hop": "exp(15/32)",
+    "original_fermion_energy_lower_per_pair": -2.068,
+    "localized_original_dimer_upper": -0.11,
+    "rigorous_node_hop_upper": 1.6,
+    "groups": [
+      {
+        "single_capture_energy": 8,
+        "ligand_detuning": 16
+      },
+      {
+        "single_capture_energy": 8,
+        "ligand_detuning": 1024
+      },
+      {
+        "single_capture_energy": 256,
+        "ligand_detuning": 32768
+      }
+    ],
+    "crowding_thresholds": [
+      2,
+      3,
+      4,
+      8,
+      32,
+      128
+    ]
+  },
+  "devices": [
+    {
+      "single_capture_b": 8,
+      "ligand_detuning": 16,
+      "g": 13.856406460551018,
+      "single_node_hop_ratio": 0.75,
+      "two_site_kinetic_penalty_upper": 3.2,
+      "separated_dimer_trial_total_upper": -12.91,
+      "strictly_below_two_isolated_dressed_nodes": false,
+      "extra_cost_two": 2.833989511483275,
+      "extra_cost_three": 6.701778718652965,
+      "gap_one": 32.0,
+      "gap_two": 42.33202097703345,
+      "asymptotic_low_occupancy_Hubbard": 8.0,
+      "density_crossing_estimate": 3.5521736529596684,
+      "certified_exclusion_above_per_site": 3.553,
+      "size_biased_tail_ceiling": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 0.9247381974759012,
+        "8": 0.64475,
+        "32": 0.4455935656081942,
+        "128": 0.3772584981384144
+      },
+      "marker_hop_tests": [
+        {
+          "source_occupancy": 1,
+          "target_occupancy": 0,
+          "projected_hop_ratio": 0.7500000000000001,
+          "sudden_hop_leak_probability": 0.4374999999999998
+        },
+        {
+          "source_occupancy": 1,
+          "target_occupancy": 1,
+          "projected_hop_ratio": 0.7932940434852822,
+          "sudden_hop_leak_probability": 0.37068456057077115
+        },
+        {
+          "source_occupancy": 3,
+          "target_occupancy": 1,
+          "projected_hop_ratio": 0.8607079736313971,
+          "sudden_hop_leak_probability": 0.2591817841273343
+        },
+        {
+          "source_occupancy": 4,
+          "target_occupancy": 3,
+          "projected_hop_ratio": 0.9076460135409353,
+          "sudden_hop_leak_probability": 0.17617871410324826
+        }
+      ]
+    },
+    {
+      "single_capture_b": 8,
+      "ligand_detuning": 1024,
+      "g": 90.86253353280438,
+      "single_node_hop_ratio": 0.9923076923076923,
+      "two_site_kinetic_penalty_upper": 0.09846153846153811,
+      "separated_dimer_trial_total_upper": -16.01153846153846,
+      "strictly_below_two_isolated_dressed_nodes": true,
+      "extra_cost_two": 0.12122603764413153,
+      "extra_cost_three": 0.35832873085761,
+      "gap_one": 1040.0,
+      "gap_two": 1055.7575479247118,
+      "asymptotic_low_occupancy_Hubbard": 0.125,
+      "density_crossing_estimate": 22.978297370176833,
+      "certified_exclusion_above_per_site": 22.979,
+      "size_biased_tail_ceiling": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "8": 1.0,
+        "32": 0.7740184252598092,
+        "128": 0.33959433030486413
+      },
+      "marker_hop_tests": [
+        {
+          "source_occupancy": 1,
+          "target_occupancy": 0,
+          "projected_hop_ratio": 0.9923076923076921,
+          "sudden_hop_leak_probability": 0.01532544378698264
+        },
+        {
+          "source_occupancy": 1,
+          "target_occupancy": 1,
+          "projected_hop_ratio": 0.9923935822398944,
+          "sudden_hop_leak_probability": 0.015154977929069946
+        },
+        {
+          "source_occupancy": 3,
+          "target_occupancy": 1,
+          "projected_hop_ratio": 0.9925612407847514,
+          "sudden_hop_leak_probability": 0.014822183291834823
+        },
+        {
+          "source_occupancy": 4,
+          "target_occupancy": 3,
+          "projected_hop_ratio": 0.9927988859132879,
+          "sudden_hop_leak_probability": 0.014350372129334321
+        }
+      ]
+    },
+    {
+      "single_capture_b": 256,
+      "ligand_detuning": 32768,
+      "g": 2907.60107304974,
+      "single_node_hop_ratio": 0.9923076923076923,
+      "two_site_kinetic_penalty_upper": 0.09846153846153811,
+      "separated_dimer_trial_total_upper": -512.0115384615384,
+      "strictly_below_two_isolated_dressed_nodes": true,
+      "extra_cost_two": 3.879233204612209,
+      "extra_cost_three": 11.46651938744352,
+      "gap_one": 33280.0,
+      "gap_two": 33784.24153359078,
+      "asymptotic_low_occupancy_Hubbard": 4.0,
+      "density_crossing_estimate": 1.3606558719383206,
+      "certified_exclusion_above_per_site": 1.361,
+      "size_biased_tail_ceiling": {
+        "2": 0.5301206269364035,
+        "3": 0.2690173193332074,
+        "4": 0.18196432217754632,
+        "8": 0.08240194056155635,
+        "32": 0.02418807578936904,
+        "128": 0.010612322822027004
+      },
+      "marker_hop_tests": [
+        {
+          "source_occupancy": 1,
+          "target_occupancy": 0,
+          "projected_hop_ratio": 0.9923076923076921,
+          "sudden_hop_leak_probability": 0.01532544378698264
+        },
+        {
+          "source_occupancy": 1,
+          "target_occupancy": 1,
+          "projected_hop_ratio": 0.9923935822398944,
+          "sudden_hop_leak_probability": 0.015154977929069946
+        },
+        {
+          "source_occupancy": 3,
+          "target_occupancy": 1,
+          "projected_hop_ratio": 0.9925612407847514,
+          "sudden_hop_leak_probability": 0.014822183291834823
+        },
+        {
+          "source_occupancy": 4,
+          "target_occupancy": 3,
+          "projected_hop_ratio": 0.9927988859132879,
+          "sudden_hop_leak_probability": 0.014350372129334321
+        }
+      ]
+    }
+  ]
+}

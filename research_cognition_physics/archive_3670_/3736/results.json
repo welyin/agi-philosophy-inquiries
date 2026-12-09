@@ -1,0 +1,130 @@
+{
+  "model": {
+    "unrestricted_intensity_cap": 0.7358649584426703,
+    "matched_write_cap": 0.7307650114894594,
+    "matched_cap_one_width_corners": [
+      0.7030957946005971,
+      0.7536527563812324
+    ],
+    "cap_optimal_read_A_fraction": 0.6491291247540103,
+    "observed_visibility": 0.740948715386932,
+    "visibility_delta_quadrature_if_uncorrelated": 0.03603269466318467,
+    "observed_half_sum": 4.17144238279216,
+    "conditional_read_A_share_locked": 0.644324625825044,
+    "model_half_sum_proxy_box": [
+      3.3191746835435265,
+      4.29591247696155
+    ],
+    "observed_half_sum_marginal_box": [
+      3.881949648702495,
+      4.460935116881824
+    ],
+    "conditional_read_A_share_unlocked": 0.6069033713420475,
+    "conditional_read_A_one_width": [
+      0.5792792792792792,
+      0.7007115584866366
+    ],
+    "matched_locked_prediction_half_sum": 3.7858285410161487,
+    "matched_locked_prediction_visibility_no_extra_phase_noise": 0.7307246180339002,
+    "if_lock_visibility_transfers_to_pair": [
+      1.0387952132423166,
+      6.532861868789981
+    ],
+    "maximal_allowed_phase_coherence_lower_ratio_at_centers": 1.0139356752681905,
+    "pair_visibility_minimum_in_one_width_input_output_box": 0.9193596205059485
+  },
+  "intensity_entanglement_witness": {
+    "required_read_A_share_below": 0.9113364259972896,
+    "worst_case_critical_share_single_width_box": 0.6866714430159727,
+    "sample_size_one_sided_Hoeffding_if_future_empirical_share_equals_proxy": 836,
+    "physical_proxy_center_czz_plus_cxx": 1.3163407450458795,
+    "worst_proxy_box_excess_above_separable_bound": -0.014412270766638596
+  },
+  "source_table_checks": {
+    "per_input": {
+      "H": {
+        "n_source_fraction": 109,
+        "correct": 90,
+        "caption": 110,
+        "p_two_sided_fixed_model": 0.023276656926786234,
+        "residual": 0.0968160932833817
+      },
+      "V": {
+        "n_source_fraction": 102,
+        "correct": 85,
+        "caption": 102,
+        "p_two_sided_fixed_model": 0.6809369773860782,
+        "residual": -0.013085353685328482
+      },
+      "D": {
+        "n_source_fraction": 100,
+        "correct": 69,
+        "caption": 100,
+        "p_two_sided_fixed_model": 0.6587756496865933,
+        "residual": -0.022023680998310535
+      },
+      "L": {
+        "n_source_fraction": 99,
+        "correct": 70,
+        "caption": 99,
+        "p_two_sided_fixed_model": 0.9118353932874769,
+        "residual": -0.00495297392760341
+      }
+    },
+    "H_caption_alternatives": {
+      "90/110": 0.04085270420225582,
+      "91/110": 0.01833506728484767
+    },
+    "four_rail_values_with_published_formula": {
+      "f_obs": 0.7421938034782071,
+      "f_model": 0.7372308985205028
+    },
+    "deposited_average_row": {
+      "f_obs": 0.7490782050351292,
+      "se_obs": 0.01719364969367108,
+      "f_model": 0.737230898520503,
+      "lo_model": 0.737230898520503,
+      "hi_model": 0.737230898520503
+    },
+    "H_two_sided_at_model_upper": 0.04870554548384252,
+    "four_tests_Bonferroni_H_fixed_model": 0.09310662770714494,
+    "F_obs_minus_model_weighted": 0.011847306514626177
+  },
+  "matched_four_fidelities_qubit_maps": {
+    "EB_prep": [
+      [
+        0.3799999999999999,
+        0.41414141414141414,
+        0.6513761467889909
+      ],
+      [
+        0.3799999999999999,
+        0.41414141414141414,
+        -0.6666666666666667
+      ]
+    ],
+    "EB_prep_norms": [
+      0.8603510885171956,
+      0.871984836652275
+    ],
+    "coherent_diagonal_scaling": [
+      0.3799999999999999,
+      0.41414141414141414,
+      0.6590214067278288
+    ],
+    "coherent_displacement_z": -0.007645259938837912,
+    "coherent_two_choi_block_determinants_times_16": [
+      2.121632992327127,
+      0.11504231491076078
+    ],
+    "Choi_Bell_overlap_EB": 0.4147553516819572,
+    "Choi_Bell_overlap_other": 0.6132907052173107
+  },
+  "resources": {
+    "control_energy_per_fired_cycle_J": 1.3e-13,
+    "control_energy_per_detected_threefold_mean_J": 3.0232558139534886e-05,
+    "hours_per_accepted_event_from_probability_and_period": 1.2919896640826873,
+    "expected_threefold_in_effective_days": 427.24800000000005,
+    "mean_rail_energy_from_reported_lock_population_J": 1.1827044888558898e-24
+  }
+}

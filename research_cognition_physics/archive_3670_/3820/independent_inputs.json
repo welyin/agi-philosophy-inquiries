@@ -1,0 +1,13 @@
+{
+  "main": "inputs.json",
+  "readout_sigma": "readout→band_limited_pointer_independent_gaussian_sd_rad",
+  "orientation_of_qnd": "U=exp(-i G_j P_j), Y_j=Q_j+G_j; in free modal convention x(s)=x*cos+z*p*sin/nu",
+  "symmetric_QP_covariances": [
+    0.5,
+    -0.5
+  ],
+  "known_control": "both conditional electronic occupations fixed 0, field thermal at 0.55K, both pointer modes independently prepared",
+  "advance_of_second_quadrature_ps": 20,
+  "statistic": "no discarded outcomes: E[(Y_A^2/VarY_A-1)*mean_shear_force_window] in aN",
+  "uniform_comparison": "optional new conjugate X changes the whole field Hamiltonian by factor 1-X/ell to first order, all modes and both terms; only for registered strain law"
+}

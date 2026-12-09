@@ -1,0 +1,12 @@
+{
+  "old_pulse_budget": "../2986/inputs.json",
+  "onsite_and_curvature": "../2983/inputs.json",
+  "hopping_and_radius": "../2982/inputs.json",
+  "bridge": "In the eight-site line, sites 4 and 5 have two individually selectable tunnelling arms. The original straight arm is used outbound. On return the selected alternate arm carries exp(-i gamma sigma_z/2) from site 5 to 4, with the reciprocal inverse from 4 to 5. One arm is open at a time. Four other spectator spins, unknown entangled partners, switch work and isolation must be included in on-load acceptance.",
+  "settings": ["straight_return", "one_alternate_positive", "one_alternate_negative", "all_alternate_positive"],
+  "simultaneous_observables": 4,
+  "old_family_size_reserved": 8,
+  "extra_direct_spin_projector": "Optional calibrated phase layer with down-relative-to-up phases [pi/2,0,pi/2,pi] before transport and its inverse afterwards. At each of the three addressed sites, each physical z angle may err by at most the named cap below. This additional material is only used in the direct S=2 return instrument.",
+  "extra_z_error_per_site_per_layer": 0.00002,
+  "closed_channel_and_control": "The old numerical error caps are reimposed, not presumed verified, on all eight sites with the second arm closed or selected and through the entire 38-gate experiment. One fixed alignment offset per compiled gate. The idle/routing entry bounds the new aggregate over both blocks and both passes, not each switch. Every other spin or charge mode and control record must satisfy the corresponding Hamiltonian/isolation budget."
+}

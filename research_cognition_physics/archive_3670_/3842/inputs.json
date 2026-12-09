@@ -1,0 +1,74 @@
+{
+  "prior_gold": "../3840/inputs.json",
+  "prior_results": "../3840/results.json",
+  "tableV": {
+    "range_um": [
+      4,
+      6,
+      10,
+      18,
+      34,
+      66
+    ],
+    "smullin_day1_full_set_mean": [
+      38000000,
+      690000,
+      23000,
+      2100,
+      510,
+      280
+    ],
+    "smullin_day1_limit95": [
+      150000000,
+      2000000,
+      51000,
+      3700,
+      840,
+      440
+    ],
+    "geraci_limit95": [
+      31000000,
+      460000,
+      14000,
+      1100,
+      250,
+      150
+    ]
+  },
+  "design": {
+    "offaxis_m": 0.0006,
+    "extra_gap_m": 0.00014,
+    "source_density_gold_kg_m3": 19300,
+    "source_density_silicon_kg_m3": 2330,
+    "source_silicon_Z": 14,
+    "source_silicon_A": [
+      28,
+      29,
+      30
+    ],
+    "source_silicon_relative_masses": [
+      27.97692653465,
+      28.9764946649,
+      29.973770136
+    ],
+    "source_silicon_fractions": [
+      0.92223,
+      0.04685,
+      0.03092
+    ],
+    "gold_Z": 79,
+    "gold_A": 197,
+    "gold_relative_mass": 196.96656879,
+    "normalization": "one gold axial readout; nominal value from 3840 verified axial fit used for sensitivity; a real single-point calibration requires its uncertainty",
+    "calibrated_force_aN_source": "axial_fit_calibration_aN"
+  },
+  "references": [
+    "https://arxiv.org/pdf/hep-ph/0508204",
+    "https://arxiv.org/pdf/0802.2350",
+    "https://arxiv.org/pdf/2002.11761",
+    "https://arxiv.org/html/2611.08619v1",
+    "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=Si",
+    "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=Au",
+    "https://physics.nist.gov/cgi-bin/Star/compos.pl?matno=014"
+  ]
+}

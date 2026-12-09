@@ -1,0 +1,27 @@
+{
+  "source": "https://doi.org/10.1063/9.0000106",
+  "author_supplement": "https://arxiv.org/pdf/2011.01463",
+  "same_sample": {
+    "material": "CoO/NiFe bilayer on a single-clamped silicon paddle",
+    "frequency_MHz_xyz": [1.886, 4.194, 0.953],
+    "resonant_torque_per_voltage_aNm_per_mV_xyz": [16.50, 67.72, 48.23],
+    "first_z_transition_approx_aNm": 1.0,
+    "simulation_disk_diameter_um": 1.44,
+    "deposited_thickness_nm_CoO_NiFe": [20, 20],
+    "deposition_assumed_bulk_densities_kg_m3_CoO_Ni_Fe": [6440, 8910, 7860],
+    "locator": "Fig. 2 caption and Sec. III.A (frequencies and approximate z transition), Sec. III.B (modeled magnetic disk diameter), S1 (film and deposition densities), S2 (optical phase), S3 (independently calibrated coefficients)."
+  },
+  "conditional_tests": {
+    "example_Q_each_axis_not_measured": 1000,
+    "single_reference_bath_K": 300,
+    "hidden_baths_K": [240, 360],
+    "bath_damping_weights": [0.5, 0.5],
+    "frequency_divided_by_resonance": [0, 0.5, 0.99, 1, 1.01, 2],
+    "newton_point_mass_kg": 1,
+    "point_mass_to_film_com_m": 0.01,
+    "hypothetical_offset_between_axes_m": 0.000001,
+    "shape_assumption": "Concentric uniform bilayer disks in prescribed static Newtonian potential; nominal radius from the author's magnetic simulation; film alone. Mode support, substrate and permanent magnet are not inventoried."
+  },
+  "k_B_J_K_exact": 1.380649e-23,
+  "gravity_model_G_m3_kg_s2": 6.67430e-11
+}

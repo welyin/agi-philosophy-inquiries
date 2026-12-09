@@ -1,0 +1,40 @@
+{
+  "round": 3669,
+  "model": "free planar square, central links and latched identical extension cartridges",
+  "side_m": 0.4,
+  "node_mass_kg": 0.5,
+  "materials": "one axial two-position spring seat per link, identical active span, different passive rigid extensions; ends are pin joints",
+  "calibration": {
+    "kind": "constructed horizontal-only calibration summary; benchmark, not experimental data",
+    "rectangle_rad_s": 8.48528,
+    "breathing_rad_s": 10,
+    "shared_frequency_halfwidth_rad_s": 0.01,
+    "initial_width_accel_m_s2": 0.0012,
+    "accel_halfwidth_m_s2": 0.000012
+  },
+  "holdout": {
+    "direction": "activate only ascending diagonal; D=its marked length minus descending diagonal length",
+    "clock_s": 0.5,
+    "clock_halfwidth_s": 0.001,
+    "differential_ruler_halfwidth_m": 8e-7,
+    "decision_threshold_m": 0.00006,
+    "alternate_release_s": 0.6
+  },
+  "alternative": {
+    "differential_stiffness_N_m": 3.5,
+    "energy": "kappa*(l_plus-l_minus)^2/2"
+  },
+  "source": {
+    "seat_travel_m": 0.0001,
+    "excitation_count_calibration": 2,
+    "excitation_count_holdout": 1,
+    "store_gap_J": 0.000001,
+    "record": "passive stroboscopic lengths at the registered clock; at .5 s release if D>=threshold, otherwise at .60 s; write latch, clock and differential record"
+  },
+  "references": [
+    "../3668/proof.md",
+    "../../archive_3329_3386/3373/proof.md",
+    "../../archive_3528_3577/3559/proof.md",
+    "../../archive_3528_3577/3563/proof.md"
+  ]
+}

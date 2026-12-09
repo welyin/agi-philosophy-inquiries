@@ -1,0 +1,20 @@
+{
+  "previous": "../3298/inputs.json",
+  "U_tensor_electric": 1.25,
+  "V_partner_density": 0.75,
+  "K1_single_curl": 0.8,
+  "K2_double_curl": 0.8,
+  "integer_update": "L_X=C(D) X + (C(D) X)^T; X=e_a e_b^T; n shifts by -div L_X",
+  "single_cosine_weight": 0.25,
+  "double_cosine_weights_xx_yy_zz_xy_xz_yz": [1,1,1,0.5,0.5,0.5],
+  "test_size": 16,
+  "indices": [[0,0,1],[1,0,1],[1,2,3],[6,3,1]],
+  "box_sizes": [12,24,48,96],
+  "active_gate_ab": [1,2],
+  "mixed_direction": [1,0,1],
+  "read_times": [0,1.5,4,7,9,12],
+  "time_window": [3.5,4.5],
+  "compact_axis_quotient_length": 5,
+  "compact_symmetric_cutoffs": [1,2],
+  "energy_units": "hbar and spacing one; positive definite Frobenius tensor and Euclidean partner metrics"
+}

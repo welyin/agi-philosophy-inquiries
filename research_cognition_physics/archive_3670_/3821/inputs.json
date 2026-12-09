@@ -1,0 +1,43 @@
+{
+  "source_publication": "https://doi.org/10.1088/1681-7575/ad844b",
+  "source_edition": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=956950",
+  "source_authors": "B. J. Simonds, G. Shaw, P. A. Williams, J. H. Lehman (2024)",
+  "source_locations": "§2.1 capacitor, displacement and electrical standards; §2.2 timings; §3.1 ABA; §3.3 two metrologically independent standards with simultaneous exposure through the exit, mean and expanded widths, Data availability statement",
+  "legacy_balance": "../3765/proof.md",
+  "legacy_mirror": "../../archive_2416_2450/2449/proof.md",
+  "measured": {
+    "mechanical_power_W": 1973.8,
+    "mechanical_expanded_width_W": 3.9,
+    "thermal_power_W": 1958.8,
+    "thermal_expanded_width_W": 21.2,
+    "passes": 14,
+    "angle_deg": 44.8,
+    "wavelength_nm": 1070,
+    "thermal_groups": 3,
+    "pulses_per_group": 100,
+    "authors_Doe_percent": [
+      0.78,
+      1.12
+    ],
+    "dark_s": 60,
+    "plateau_s": 30,
+    "ramp_s": 10
+  },
+  "constants": {
+    "c_m_s": 299792458,
+    "h_J_s": 6.62607015e-34
+  },
+  "conditional_optics": "Unattenuated specular passes with corrected common incidence angle; evaluate the difference against the exit transfer standard. Any loss or extra forces are part of this residual; no independent allocation assumed.",
+  "candidate_dynamics": {
+    "tau_s": [
+      5,
+      40
+    ],
+    "fast_bias_microN_at_nominal_plateau": 0.2,
+    "initial_fraction": 0,
+    "mid_split_s": 15,
+    "ramp_shape": "linear, with 10 s each up/down; first block starts dark and relaxed; shared 60 s off interval between successive pulses",
+    "contrast": "late half minus early half of plateau; for the same stable beam conditional on exit power or ABA-subtracted normalized input; no change of free parameters"
+  },
+  "test_width_microN_for_time_contrast": 0.1
+}

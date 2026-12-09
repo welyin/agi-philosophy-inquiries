@@ -1,0 +1,43 @@
+{
+  "sources": {
+    "time": "https://doi.org/10.1038/s41467-021-26627-8",
+    "rates": "https://doi.org/10.1103/PhysRevLett.129.207703",
+    "publication_copy": "https://acris.aalto.fi/ws/portalfiles/portal/93167067/Local_and_Nonlocal_Two_Electron_Tunneling_Processes_in_a_Cooper_Pair_Splitter.pdf"
+  },
+  "rates_mHz": {
+    "ec_LtoR": 25,
+    "ec_RtoL": 96,
+    "car_in": 14,
+    "heldout_car_out": 140
+  },
+  "conditions": {
+    "bath_base_mK": 10,
+    "twoelectron_saturation_electronic_mK": 50,
+    "rounding_sensitivity_mHz": 0.5,
+    "car_slope_per_ueV_s": [
+      0.009,
+      0.001
+    ],
+    "ec_slope_per_ueV_s": [
+      0.008,
+      0.001
+    ],
+    "kB_ueV_per_K": 86.17333262145
+  },
+  "time_readout": {
+    "pooled_area_ms": 210,
+    "detector_jitter_ms": 0.46,
+    "detector_rise_ms": 4,
+    "adc_kHz": 20,
+    "cut_sigmas": [
+      1,
+      2,
+      3
+    ],
+    "cell_interval_s": null,
+    "source": "2021 pooled delay spectrum; distinct from the 2022 four directional conditional rates"
+  },
+  "planning": {
+    "normal_95_z": 1.96
+  }
+}

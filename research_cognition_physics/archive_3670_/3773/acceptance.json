@@ -1,0 +1,45 @@
+{
+  "round": 3773,
+  "date": "2026-12-08",
+  "status": "ACCEPTED_CONDITIONAL_SCOPE",
+  "new_axioms": 0,
+  "scope": "真实石墨烯分流器两端温标、原刊驱动曲线及热电电流与热功率的可辨范围。",
+  "python_checks": [
+    {
+      "interpreter": "D:/workspace/agi-soca/.venv/Scripts/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check"
+      ]
+    },
+    {
+      "interpreter": "C:/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+      "passed": [
+        "check.py --check",
+        "independent_check.py --check",
+        "check.py --check --pdf <verified published Tan et al. PDF>"
+      ]
+    }
+  ],
+  "sha256": {
+    "archive_3670_/3772/independent_review.md": "87c9650e92d5c5626599475826892da0c66ef141f180c6d25f137098f0ae2684",
+    "archive_3670_/3773/check.py": "c2d97d77160b3062152527912d4076f63321206aea642133e2dcb58255b7afe1",
+    "archive_3670_/3773/independent_check.py": "2d21c631d1f667cad9f7e82c72c52e834575bc53a774aa476cf5022fd1a1e4ec",
+    "archive_3670_/3773/independent_inputs.json": "795fa595be7f954ab1587860c008ef9339930ea70e8228f615b77f8dc329dab9",
+    "archive_3670_/3773/independent_protocol.md": "8707b39fbdfa776b0f134e6a2c5f828da32240e9e62765ff82b2f93da3507973",
+    "archive_3670_/3773/independent_results.json": "f88855df6bab055531564f3ec3bc298f69f1fc41d057ce36cfe0cd0d3da3cf8a",
+    "archive_3670_/3773/independent_review.md": "e28fec81a88ddd3b663d58e898f5c176d3b1eae8660f4ee814ea4971be27f51f",
+    "archive_3670_/3773/inputs.json": "1b0cc53bbd66f14e1554f1dc09602c0536f92c05fb5ed3bc88bcc2b0048fdd4f",
+    "archive_3670_/3773/proof.md": "ab70d145d0121d03c5980aa29b73131cbba5c6e07fe920bffd1e7b8b6bef9a41",
+    "archive_3670_/3773/protocol.md": "7fa7fefd3563bb3e6e721486f6e24b972fce5538bddcbb749f9f210166bfa0c8",
+    "archive_3670_/3773/results.json": "c016d927646385115a38755d7768f27fa702896d8b483d6c440a7ce423430d24",
+    "archive_3670_/research_note_3772.md": "c5378e956b2ba252d2a0baf33e99629fba1df76e56a650d410e23b0928e86e3d",
+    "archive_3670_/research_note_3773.md": "9b40de80c49804bc1d4c38044e08c1914f689255e72d5daba7b6d8bc25e882ed"
+  },
+  "source_replay": {
+    "artifact_sha256": "dc2508e87f9e580a2991249ebb4b0485a31d5eaf68ba9cf3684118df25d8ca4f",
+    "reader": "PyMuPDF 1.28.2 in the Python 3.14 user site-packages, explicit path for bundled interpreter",
+    "additional_interpreter": "C:/Users/admin/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+    "passed": "check.py --pdf <published PDF> --check"
+  }
+}

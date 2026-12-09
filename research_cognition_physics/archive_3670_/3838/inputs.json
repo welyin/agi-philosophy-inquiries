@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "screen_2026": "https://meetings-archive.aps.org/smt/2026/vir-h02/2/",
+    "screen_2025": "https://meetings-archive.aps.org/smt/2025/vir-s04/10/",
+    "screen_2024": "https://meetings-archive.aps.org/apr/2024/dd02/6/",
+    "icu_2025": "https://doi.org/10.5162/Ultrasonic2025/PL3.2",
+    "rotors_2023": "https://doi.org/10.1038/s42005-023-01389-5",
+    "data_2023": "https://doi.org/10.3929/ethz-b-000618524"
+  },
+  "historical_data": "../3837/independent_inputs.json",
+  "temperature_fit": "../3837/independent_results.json",
+  "previous_sigma_target": "../3837/results.json",
+  "intervention": {
+    "brass_m": 0.09,
+    "lead_m": 0.1,
+    "fractional_magnitude_window": 0.01,
+    "phase_window_deg": 0.5,
+    "quantity": "Each material's own normalized beam on/off response. Approximate bounds in the authors' conference summary; no individual X/Y points or confidence level."
+  },
+  "design": {
+    "grav_fraction_in_phase_min": 0.8,
+    "differential_other_force_bound": 0.002,
+    "test_attenuation": 0.05,
+    "hidden_fraction": 0.15,
+    "thickness_allowance_m": 0.001,
+    "half_dwell_s": [
+      60,
+      300,
+      900
+    ],
+    "previous_step_s": 4500,
+    "previous_tail_window_s": 960,
+    "alias_search_count": 18
+  }
+}

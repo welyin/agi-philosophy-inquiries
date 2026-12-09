@@ -1,0 +1,103 @@
+{
+  "prior": "../3816/independent_review.md",
+  "fast2021": {
+    "paper": "https://doi.org/10.1063/9.0000106",
+    "full": "https://arxiv.org/pdf/2011.01463",
+    "sample": "ambient CoO/Py disk, Fig. 2 major ascending branch and section IIIA",
+    "axes_MHz": [
+      1.886,
+      4.194,
+      0.953
+    ],
+    "dc_angle_deg": 104.4,
+    "x_transitions_kA_per_m": [
+      -4,
+      -1
+    ],
+    "z_return_to_negligible_kA_per_m": 6,
+    "first_z_magnitude_approx_aNm": 1
+  },
+  "dunsmore2022": {
+    "paper": "https://doi.org/10.1063/9.0000345",
+    "full": "https://arxiv.org/pdf/2202.02386",
+    "axis_order": [
+      "x",
+      "y",
+      "z"
+    ],
+    "warm_table_S1_temperature_K": 295,
+    "cold_table_S1_temperature_K": 69,
+    "warm_C_aNm_per_mV": [
+      [
+        8.6,
+        0.4
+      ],
+      [
+        5,
+        0.5
+      ],
+      [
+        11.1,
+        0.6
+      ]
+    ],
+    "cold_C_aNm_per_mV": [
+      [
+        2.67,
+        0.05
+      ],
+      [
+        2.9,
+        0.09
+      ],
+      [
+        6.4,
+        0.4
+      ]
+    ],
+    "whole_scale_systematic_fraction": 0.2,
+    "diameter_measured_um": 1.36,
+    "magnetic_thickness_nm": [
+      16,
+      1
+    ],
+    "Ms_68K_kA_per_m": [
+      801,
+      8
+    ],
+    "Hall_min_field_kA_per_m": 17.7,
+    "Hall_azimuth_deg": 93,
+    "coil_modeled_perA_Am": [
+      [
+        270,
+        20
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        350,
+        20
+      ]
+    ],
+    "evidence_locations": "main Fig 1 and S2-S5; reported 68 K magnetic run, calibration table header 69 K"
+  },
+  "test": {
+    "train_axis": "x",
+    "tested_axes": [
+      "y",
+      "z"
+    ],
+    "extra_azimuthal_stiffness_as_fraction_H": [
+      0,
+      1
+    ],
+    "prescribed_tilt_deg": [
+      1,
+      5,
+      30
+    ],
+    "phase_and_units": "physical torque per ampere of coil current, common frequency/quasistatic material response required for projection"
+  }
+}

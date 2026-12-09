@@ -1,0 +1,17 @@
+{
+  "prior": "../3782/inputs.json",
+  "chirality": 1,
+  "durations_ns": [90.0, 140.0],
+  "initial_temperatures_K": [0.001, 0.55],
+  "fixed_transverse_twists": ["0", "pi"],
+  "x_twist_law": "sign*pi*(1-cos(pi*t/duration))",
+  "direction": [1,-1],
+  "elapsed_analysis_allowance_ns": 40,
+  "hold_budget_ns": 200,
+  "mesh_steps": [48,96,192],
+  "transverse_derivative_offset_rad": 0.000002,
+  "work_convergence_extension": [384,768,1536],
+  "transverse_offset_crosscheck_rad": 0.00002,
+  "charge_target_numerical_agreement_e": 0.002,
+  "laboratory_implemented": false
+}

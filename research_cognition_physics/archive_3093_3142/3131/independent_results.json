@@ -1,0 +1,91 @@
+{
+  "group": {
+    "Raman_channels_arbitrary_scale": [
+      {
+        "fixed_z_input": -1,
+        "fixed_z_output": -1,
+        "orthogonal_mode_sum": 0.0
+      },
+      {
+        "fixed_z_input": -1,
+        "fixed_z_output": 1,
+        "orthogonal_mode_sum": 2.0
+      },
+      {
+        "fixed_z_input": 1,
+        "fixed_z_output": -1,
+        "orthogonal_mode_sum": 2.0
+      },
+      {
+        "fixed_z_input": 1,
+        "fixed_z_output": 1,
+        "orthogonal_mode_sum": 0.0
+      }
+    ],
+    "character_gap_plus2_minus1": {
+      "3": 0.0,
+      "6": 2.0
+    }
+  },
+  "graphene": [
+    {
+      "strain_percent": 2.3,
+      "fit_Gplus_extinction_deg": 165.3,
+      "predicted_Gminus_extinction_deg": 75.3,
+      "observed_Gminus_extinction_deg": 75.8,
+      "signed_residual_deg": 0.5
+    },
+    {
+      "strain_percent": 1.9,
+      "fit_Gplus_extinction_deg": 53.6,
+      "predicted_Gminus_extinction_deg": 143.6,
+      "observed_Gminus_extinction_deg": 140.0,
+      "signed_residual_deg": -3.6
+    }
+  ],
+  "hBN": {
+    "source": "https://doi.org/10.5281/zenodo.17339273",
+    "member": "Data Repository/Figure 3/a/exp_data.txt",
+    "member_sha256": "298b3ba017f686a341006f183cac828816b4d05b3dd1c7f628c3ddb5a678f593",
+    "scan_count": 24,
+    "even_train_odd_holdout_order": [
+      1,
+      2,
+      3
+    ],
+    "fits": {
+      "1": {
+        "test_rmse": 6.19919261,
+        "offset_cos_sin": [
+          0.15407017,
+          -0.04983523,
+          -0.23368508
+        ],
+        "train_rank": 3,
+        "test_sign_hits": 7
+      },
+      "2": {
+        "test_rmse": 6.19380314,
+        "offset_cos_sin": [
+          0.15407017,
+          0.60244792,
+          -0.27654428
+        ],
+        "train_rank": 3,
+        "test_sign_hits": 6
+      },
+      "3": {
+        "test_rmse": 0.80009764,
+        "offset_cos_sin": [
+          0.15407017,
+          8.86070233,
+          -0.55294767
+        ],
+        "train_rank": 3,
+        "test_sign_hits": 12,
+        "design_prediction_45deg": -6.50238558,
+        "withheld_measured_45deg": -8.023337
+      }
+    }
+  }
+}

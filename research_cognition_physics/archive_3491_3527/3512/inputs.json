@@ -1,0 +1,13 @@
+{
+  "masses": [0.25, 0.8, 1.6],
+  "r_s": 1, "r_t": 1, "zeta": 1, "spacing": 1, "charge": 1,
+  "clover_coefficients": [0, 1],
+  "calibration_mass": 0.8,
+  "magnetic_periods": [128, 512, 2048, 8192],
+  "dense_reference_period": 64,
+  "momentum_steps": [0.012, 0.006],
+  "actuator": {"strip_width": 161, "recheck_width": 129, "B_at_zero": 0.016, "dB_du": 0.002,
+               "field_step": 0.0002, "spring": 1},
+  "geometry": "Four Dirac components at each site, a=1. Spatial links x,z unity and U_y=exp(-iBx); temporal links unity, p_y=p_z=0. Clover F=-Im of the equally averaged four oriented plaquettes. For weak spatial fields this convention makes the spin-aligned state lower.",
+  "resource": "Static prescribed Abelian background; cold one-unit-charge sector relative to identical vacuum and compensating charge. Spin gap compares two preparations in the same flux, spin-independent actuator energy subtracted."
+}

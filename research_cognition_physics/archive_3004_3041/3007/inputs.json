@@ -1,0 +1,40 @@
+{
+  "round": 3007,
+  "units": "Tokyo dimensionless frequency differences are in 1e-18; all alpha values are dimensionless; one-sigma published uncertainties unless specified.",
+  "c_m_s": 299792458,
+  "galileo": {
+    "ground_to_orbit_source": "Earth, fixed standard velocity time dilation",
+    "delva_potential_alpha": [0.0000019, 0.0000248],
+    "spacecraft": ["GSAT0201", "GSAT0202"],
+    "usable_satellite_days": [359, 649],
+    "herrmann_same_satellites_potential_only_alpha": [0.000045, 0.000031],
+    "herrmann_same_satellites_combined_alpha": [0.000022, 0.000016],
+    "primary": "https://doi.org/10.1103/PhysRevLett.121.231101",
+    "equations_and_tables": "https://arxiv.org/pdf/1812.03711",
+    "shared_platform_other_analysis": "https://doi.org/10.1103/PhysRevLett.121.231102"
+  },
+  "tokyo": {
+    "clock_tower_mjd": [58571, 58577],
+    "laser_height_m": [452.596, 0.013],
+    "mean_effective_gravity_m_s2": [9.797248, 0.000024],
+    "tower_measured_fraction": [49337.8, 4.3],
+    "geodetic_fraction": [49337.1, 1.4],
+    "reported_effective_alpha": [0.000014, 0.000091],
+    "earlier_laser_heights_m": [452.632, 452.631],
+    "earlier_laser_mjds": [[58414, 58417], [58420, 58422]],
+    "return_same_height_mjd": [58599, 58623],
+    "return_same_height_fraction": [-0.3, 4.7],
+    "primary": "https://doi.org/10.1038/s41566-020-0619-8",
+    "primary_table_1_and_methods": "https://materias.df.uba.ar/l5a2022v/files/2022/02/TEP-Grupo-8-Relojes-opticos-transportables.pdf"
+  },
+  "rotation_upper_model": {
+    "omega_rad_s": 0.000073,
+    "radius_including_tower_m": 6400000,
+    "effective_g_lower_m_s2": 9.79,
+    "meaning": "Conservative rotation correction bound for the practically vertical, co-rotating tower; not a fitted Tokyo latitude."
+  },
+  "extra_surface_clock_gradient": 0.0004,
+  "surface_support_relative_altitude_m": [500, 20000],
+  "box_reported_widths": 2,
+  "model": "fixed independent survey/ephemerides and motion/clock-transfer corrections; probe-only clock-anomaly counterexample independent of apparatus calibrations"
+}

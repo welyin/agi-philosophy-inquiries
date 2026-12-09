@@ -1,0 +1,107 @@
+{
+  "exposure": {
+    "mean_geometric_factor_cm_minus2": 3.5414725069897486e-06,
+    "flux_at_day_3p95_cm_minus2_s": 215270432511.47192,
+    "fluences_cm_minus2": {
+      "2p27h": 1757110021603616.0,
+      "1_half_life": 3.716802385324003e+17,
+      "all_remaining_decays": 7.433604770648006e+17
+    }
+  },
+  "kinematics": {
+    "endpoints_eV_by_atom_in_the_6_line_order": {
+      "Al": [
+        45.05775464172117,
+        44.98592299573963,
+        44.35389868258414,
+        14.87488127250414,
+        14.833620194198732,
+        14.471636085732756
+      ],
+      "O": [
+        76.00476794709162,
+        75.88360266755407,
+        74.81750679802111,
+        25.091833639047803,
+        25.022232821092057,
+        24.41162357008245
+      ]
+    },
+    "ideal_zero_threshold_target_area_cm2": 3.3971649844645224e-21,
+    "folded_target_area_cm2_per_flux_high_low": [
+      1.284655350856153e-21,
+      2.5009700177052784e-24
+    ],
+    "high_low_weight_of_two_extra_windows": [
+      [
+        0.9942227882233334,
+        0.005777211776666581
+      ],
+      [
+        0.999999106465273,
+        8.935347269745828e-07
+      ]
+    ],
+    "extra_windows_unosc_half_life_counts": [
+      0.00013759666779078862,
+      0.00015429645480974648
+    ]
+  },
+  "signals": {
+    "A_zero_threshold_max": {
+      "2p27h": 5.969192639243505e-06,
+      "1_half_life": 0.0012626590917596918,
+      "all_remaining_decays": 0.0025253181835193836
+    },
+    "A_sharp_threshold": {
+      "2p27h": 2.227700801835081e-06,
+      "1_half_life": 0.00047122397301520145,
+      "all_remaining_decays": 0.0009424479460304029
+    },
+    "A_Gaussian_reconstruction": {
+      "2p27h": 2.261675270777896e-06,
+      "1_half_life": 0.00047841056837088245,
+      "all_remaining_decays": 0.0009568211367417649
+    },
+    "B_Gaussian_reconstruction": {
+      "2p27h": 1.905037170583085e-06,
+      "1_half_life": 0.0004029711635980534,
+      "all_remaining_decays": 0.0008059423271961068
+    },
+    "A_half_life_range_threshold_noise_corners": [
+      0.00045224511710802607,
+      0.0005054854789441821
+    ],
+    "equal_prior_minimum_error_1crystal_half_life": 0.4999622969166708,
+    "equal_prior_minimum_error_1crystal_all_decays": 0.4999246270567756,
+    "P_any_accepted_A_in_all_remaining": 0.0009563635293590155
+  },
+  "ideal_5_percent": {
+    "classify_A_if_n_at_least": 368,
+    "A_mean_min": 400.11196788591394,
+    "B_mean": 337.01927994094643,
+    "false_B_when_A": 0.049999999999832866,
+    "false_A_when_B": 0.04996799934551188,
+    "equivalent_kg_same_kernel_halflife": 409.80462645655535,
+    "equivalent_kg_same_kernel_until_exhaustion": 204.90231322827768,
+    "max_single_relative_scale_half_width_strict": 0.08559220373708389,
+    "max_remaining_scale_half_width_with_daughter_error": 0.04848901004209623
+  },
+  "joint": {
+    "optional_3728_group_dependent_alt_over_point_NC": 1.0001642700752589,
+    "training_ES_other_over_e": 0.21156209999999953,
+    "holdout_ES_other_over_e": 0.20835295750265012,
+    "held_ES_prediction_weights_on_ES_train_and_NC": [
+      1.0040702539760575,
+      -0.004070253976057477
+    ],
+    "held_ES_pure_e_normalized_A_B": [
+      0.84167059150053,
+      0.84231242
+    ],
+    "conditional_Ga_scale_from_cr2_for_A_B": [
+      1.0786140089418779,
+      1.024431299675603
+    ]
+  }
+}

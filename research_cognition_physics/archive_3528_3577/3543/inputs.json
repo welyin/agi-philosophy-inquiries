@@ -1,0 +1,17 @@
+{
+  "spacing": 1.0,
+  "hbar": 1.0,
+  "hopping_at_unit_spacing": 1.0,
+  "onsite_repulsion": 4.0,
+  "hopping_exponential_slope": 1.0,
+  "core_repulsion_exponential_slope": 4.0,
+  "core_repulsion_per_copy_at_unit_spacing": 0.3535533905932738,
+  "bead_mass_per_copy": 8.0,
+  "dimer_copies_per_bond": 64,
+  "periodic_bonds": 1024,
+  "remote_bonds": [64, 128, 256],
+  "Ramsey_duration": 4.0,
+  "integration_steps": [0.125, 0.0625],
+  "units": "t(a)=a=hbar=1. The spacing is varied through the physical distance r=a+s. Cold single-orbital channels at fixed two fermions per dimer; a positive core repulsion is a separate pair interaction.",
+  "preparation": "One dark dimer per source bond, either the triplet T0 or odd doublon. Relax at fixed circumference. Return it at t=0 to the local even ground state at the current spacing. All other bonds initially in their local even ground states; mean bead velocities vanish."
+}

@@ -1,0 +1,15 @@
+{
+  "detector_primary": "https://doi.org/10.1016/j.nima.2013.06.024",
+  "thesis": "https://repositum.tuwien.at/handle/20.500.12708/194164",
+  "thesis_pdf_sha256": "de3a62f4b46a5119de0f8506fcdb2331cb4834a82e3ced50e75a8cf0d700d79d",
+  "pulse_peaks_channels": {"Li_I": 320, "alpha_I": 720, "alpha_II": 920},
+  "peak_source": "Bosina Appendix A.3.2, Figure A.9 and its accompanying text. Combined main detector spectrum, beam time 184-18/3; approximate positions in text, no pointwise uncertainties used.",
+  "branches": [
+    {"label": "I", "fraction": 0.94, "alpha_MeV": 1.47, "Li_MeV": 0.84, "gamma_MeV": 0.48, "alpha_range_um": 3.55, "Li_range_um": 1.84},
+    {"label": "II", "fraction": 0.06, "alpha_MeV": 1.78, "Li_MeV": 1.01, "gamma_MeV": 0.0, "alpha_range_um": 4.39, "Li_range_um": 2.06}
+  ],
+  "source_branch_model": "Jenke et al., §2 eqs. (1)-(2) and Table 1. Gamma energy rounded as in source. Ranges in pure 10B, from the authors' cited stopping simulation.",
+  "foil": {"nominal_thickness_um": 0.220, "rho_g_cm3": 2.17, "A_g_mol": 10.013, "v0_m_s": 2200, "thermal_cross_section_barn": 3840, "avogadro_mol_inv": 6.02214076e23, "selected_mono_speeds_m_s": [5,6.5,9,9.1,13]},
+  "counting_example": {"gate_coincidences": 1000, "example_capture_rate_s": 1.0, "eV_J": 1.602176634e-19},
+  "source_layer_role": "97% enriched practical end converter with low reflection; pure effective 10B absorption approximation of Jenke §2, fixed thickness and monochromatic velocities here. Separate from BK7/BSL7 and rough ceiling."
+}

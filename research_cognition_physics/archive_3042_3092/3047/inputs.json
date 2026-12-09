@@ -1,0 +1,27 @@
+{
+  "columns": ["n", "H", "Ho0", "Dy0", "Dy66", "Ho66", "electron", "nu", "antinu"],
+  "composition": {"A": 163, "Z_Ho": 67, "Z_Dy": 66},
+  "two_station_scope": "Additive energy offsets after common reference, kinetic terms, charge-state work, radiative losses, reservoirs and recoil are accounted for. Momentum-independent within each admitted neutrino sector only.",
+  "source_energetics": {
+    "neutral_Ho_EC_Q_keV": [2.8632, 0.0006],
+    "Ga71_neutral_mass_gap_keV": [232.443, 0.093],
+    "historical_bare_Dy_K_Q_keV": [50.3, 1.0],
+    "stored_Dy_gamma": 1.316,
+    "URLs": ["https://doi.org/10.1038/s41567-024-02461-9", "https://doi.org/10.1016/j.ijms.2016.05.019", "https://doi.org/10.1103/PhysRevLett.69.2164"]
+  },
+  "rate_comparison": {
+    "units": "71Ge atoms per day at each exposure series reference time. Expected rows are [center, minus, plus]. Measured rows are [center, minus statistical, plus statistical, systematic]. Separate published one-width envelopes, no joint confidence assigned.",
+    "train_SAGE_Ar37": {
+      "reference": "https://doi.org/10.1103/PhysRevC.73.045805",
+      "location": "Eq. 2 and 5, Table XI, April to September 2004; 409(2) kCi",
+      "measured": [11.0, 0.9, 1.0, 0.6],
+      "expected": [13.9, 0.4, 1.0]
+    },
+    "held_BEST_Cr51": {
+      "reference": "https://doi.org/10.1103/PhysRevLett.128.232501",
+      "location": "Abstract and Table I, two-zone exposure in 2019; 3.414(8) MCi",
+      "inner": {"measured": [54.9, 2.4, 2.5, 1.4], "expected": [69.41, 2.0, 2.5]},
+      "outer": {"measured": [55.6, 2.6, 2.7, 1.4], "expected": [72.59, 2.1, 2.6]}
+    }
+  }
+}

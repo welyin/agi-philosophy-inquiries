@@ -1,0 +1,20 @@
+{
+  "round": 3410,
+  "source": "F. Leroux et al., Nature Communications 9, 3580 (2018), doi:10.1038/s41467-018-05865-3; author manuscript arXiv:1802.08418v2",
+  "isotope_mass_approx_u": 87,
+  "wavelength_nm": 689,
+  "temperature_microK": 0.5,
+  "temperature_uncertainty_microK": 0.1,
+  "single_leg_microseconds": 4,
+  "one_beam_rabi_over_2pi_kHz": 450,
+  "excited_linewidth_over_2pi_kHz": 7.5,
+  "loop_excursion_pi": 1,
+  "control_increments_in_phi1_phi2_units_of_excursion": {"a":[0,1],"b":[1,0],"c":[-1,-1]},
+  "second_input_d1_d2_moduli": [0.6,0.8],
+  "second_input_d2_relative_phase_pi": 0.15,
+  "reported_gate_distance": {"reconstructed":1.27,"parenthesized_error":0.25,"pinned_theory":1.09,"thermal_theory":1.14},
+  "reported_pinned_population_discrepancy": {"pi":0.04,"zero":0.19,"parenthesized_error":0.05},
+  "reported_D2_preparation_fidelity": 0.95,
+  "sequences": ["abc","cab","abccab","cababc"],
+  "model_notes": "Ideal straight triangle based on the control schematic Fig.3a and timing in the text, no digitized population or matrix entries. Both two-loop sequences are predictions with phase offsets translated to a common base. Within each shot, velocity is retained for all legs. Four-level sensitivity calculation assumes instantaneous changes of ramp slope, equal leg strengths and electronic resonance."
+}

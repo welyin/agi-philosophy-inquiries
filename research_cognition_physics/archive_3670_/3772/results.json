@@ -1,0 +1,75 @@
+{
+  "logmeans_mHz": {
+    "EC": 52.76957131378014,
+    "CAR": 54.72110471980972,
+    "CAR_over_EC": 1.0369821728212516
+  },
+  "reverse_holdout": {
+    "predicted_mHz": 132.66768930281233,
+    "observed_mHz": 140,
+    "observed_minus_predicted_mHz": 7.3323106971876655,
+    "min_common_relative_perturbation_of_four_rates": 0.018155373824421256,
+    "prediction_from_0p5mHz_boxes": [
+      128.27055757571424,
+      137.20406516218424
+    ],
+    "observed_box_mHz": [
+      139.5,
+      140.5
+    ],
+    "reverse_only_live_hours_for_95_halfwidth_equal_residual": 2.7787914819637565
+  },
+  "joint_thermal": {
+    "EC_energy_release_magnitude_over_kBT": 1.3454723665996355,
+    "CAR_energy_release_magnitude_over_kBT": 2.302585092994046,
+    "energy_release_magnitudes_at_50mK_ueV": [
+      5.797191888997996,
+      9.921071555388416
+    ],
+    "EC_slope_implied_T": {
+      "mK": 76.54568082215044,
+      "slope_only_one_sigma_box_mK": [
+        68.04060517524485,
+        87.48077808245766
+      ]
+    },
+    "CAR_slope_implied_T": {
+      "mK": 70.5568945946983,
+      "slope_only_one_sigma_box_mK": [
+        63.50120513522849,
+        79.3765064190356
+      ]
+    },
+    "base_zero_rates_at_fixed_50mK_mHz": [
+      34.469333048580005,
+      38.7779996796525
+    ],
+    "slope_difference_per_ueV_s": 0.0009999999999999992,
+    "rss_slope_difference_u_if_independent": 0.001414213562373095
+  },
+  "detector": {
+    "g2_pooled_zero_delay": 183.12582366152364,
+    "cuts": {
+      "1": {
+        "full_width_ms": 0.92,
+        "correlated_acceptance": 0.6826894921370857,
+        "pooled_correlated_purity": 0.9936237216781673
+      },
+      "2": {
+        "full_width_ms": 1.84,
+        "correlated_acceptance": 0.9544997361036417,
+        "pooled_correlated_purity": 0.9909039201913701
+      },
+      "3": {
+        "full_width_ms": 2.7600000000000002,
+        "correlated_acceptance": 0.9973002039367398,
+        "pooled_correlated_purity": 0.9869929760032052
+      }
+    }
+  },
+  "same_charge_different_spin": {
+    "incoherent_antiparallel_mixture_XX": 0,
+    "singlet_XX": -1,
+    "both_ZZ": -1
+  }
+}

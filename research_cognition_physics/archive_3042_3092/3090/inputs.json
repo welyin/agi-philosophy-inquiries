@@ -1,0 +1,31 @@
+{
+  "round": 3090,
+  "si": {"electron_charge_C": 1.602176634e-19, "planck_J_s": 6.62607015e-34},
+  "bretheau": {
+    "source": "https://arxiv.org/pdf/1311.3540",
+    "journal": "https://doi.org/10.1103/PhysRevX.3.041034",
+    "calibration": {
+      "gap_ueV": 180,
+      "transmissions_from_IV": [0.985, 0.37],
+      "switch_phase_shift_over_pi_approx": 0.4,
+      "large_junction_critical_uA_approx": 1.06,
+      "pulse_width_us": 1.0,
+      "rise_time_us_approx": 0.1
+    },
+    "comparisons": {
+      "pair_gaps_over_delta_approx": [0.25, 1.6],
+      "source_current_shift_at_pi_nA_approx": -40.0,
+      "sign_crossover_over_pi_approx": 0.6
+    },
+    "locations": "Sec. II, Fig. 2 (I-V transmission calibration, gap and pulse); III.A, Fig. 3 (minimum pair gaps); III.B, supplement Fig. 7 and text (switching sign/ground current); III.C and Fig. 4 (state resolution). Source prints approximate point estimates, without errors for these comparisons."
+  },
+  "nichele": {
+    "source": "https://arxiv.org/pdf/1912.08893",
+    "journal": "https://doi.org/10.1103/PhysRevLett.124.226801",
+    "kinetic_inductance_pH_approx": 290,
+    "critical_currents_uA": [0.240, 2.9],
+    "period_uT": 265,
+    "aligned_offset_uT": 170,
+    "locations": "Main text Figs. 2-3 and Eq. (4); the second critical current is the reported mean SQUID current and branch scale. The manually aligned offset is not a zero-parameter prediction."
+  }
+}

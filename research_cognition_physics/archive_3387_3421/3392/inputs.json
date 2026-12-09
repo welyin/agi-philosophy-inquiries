@@ -1,0 +1,40 @@
+{
+  "crystal": "Ce2Zr2O7",
+  "sources": {
+    "2026_published_field_summary": "https://doi.org/10.1103/svt2-m3pp",
+    "2026_author_full_text_appendices_A_B_C_D_and_captions": "https://arxiv.org/html/2601.03202v1",
+    "2019_independent_CEF_measurement": "https://arxiv.org/abs/1903.09207",
+    "2022_calibration_discussion": "https://doi.org/10.1038/s41535-022-00458-2",
+    "2025_zero_field_polarized_comparison": "https://doi.org/10.1038/s41567-025-02922-9"
+  },
+  "reported_experiment": {
+    "crystal_mass_g_approx": 2.0,
+    "temperature_K_approx": 0.05,
+    "field_direction": [1, 1, 1],
+    "field_T": [0.0, 0.10, 0.15, 0.20, 3.0],
+    "reference_T": 3.0,
+    "incident_neutron_energy_meV": 3.32,
+    "elastic_FWHM_meV_approx": 0.10,
+    "energy_windows_meV": [[-0.05, 0.0], [0.0, 0.05], [0.05, 0.10], [0.10, 0.15]],
+    "raw_near_zero_arb_approx": 1000,
+    "zero_field_excess_near_zero_arb_approx_range": [20, 30],
+    "field_weakening_low_window_T_approx": 0.15,
+    "field_with_residual_intermediate_window_T": 0.20
+  },
+  "local_calibration": {
+    "J": 2.5,
+    "L": 3,
+    "S": 0.5,
+    "absolute_mJ_doublet": 1.5,
+    "muB_meV_per_T": 0.05788382,
+    "kB_meV_per_K": 0.08617333,
+    "local_axis_directions": [[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]]
+  },
+  "analysis_assumptions": {
+    "resolution": "Gaussian, centered, locally energy independent",
+    "fixed_weight_null": "Initially positive intrinsic spectral measure. Each line is displaced by at most g_parallel muB B, with its area unchanged. No change of instrumental or acceptance factors.",
+    "intrinsic_halfwidth_options_meV": [0.0, 0.05],
+    "illustrative_retained_fraction_for_sensitivity": 0.5,
+    "representative_ED_angle_over_pi": 0.2
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "two_shifts_mV": [
+    8.161362099277266,
+    13.161362099277266
+  ],
+  "gated_detuning_mV": -19.5,
+  "single_inputs": {
+    "barrier_cut": [
+      [
+        14.49804039613318,
+        -4.31892370510118
+      ],
+      [
+        14.90521816861252,
+        -5.199858622787246
+      ]
+    ],
+    "power_cut": [
+      [
+        15.05650692676941,
+        0.4589926212701778
+      ],
+      [
+        15.16574670839598,
+        -4.187104076178095
+      ]
+    ]
+  },
+  "shift_one_width_sum_mV": 1.634243937660654,
+  "individual_query_radius": 0.010286696135651339,
+  "pair_statistical_radius": 0.014802071873007984,
+  "single_query_voltage_centers_mV": [
+    {
+      "source": "lower",
+      "relative_detuning_mV": -11.338637900722734
+    },
+    {
+      "source": "lower",
+      "relative_detuning_mV": -27.661362099277266
+    },
+    {
+      "source": "upper",
+      "relative_detuning_mV": -11.338637900722734
+    },
+    {
+      "source": "lower",
+      "relative_detuning_mV": -6.338637900722734
+    },
+    {
+      "source": "lower",
+      "relative_detuning_mV": -32.66136209927727
+    },
+    {
+      "source": "upper",
+      "relative_detuning_mV": -6.338637900722734
+    }
+  ],
+  "rehearsal": {
+    "barrier_cut": {
+      "nominal_P11": [
+        0.530322471737297,
+        0.6136166293004518
+      ],
+      "low_interval": [
+        0.5143456825466752,
+        0.5462043601689593
+      ],
+      "high_interval": [
+        0.5982769573705192,
+        0.6288778752518196
+      ],
+      "gap_before_pair_readout": 0.05207259720155988,
+      "log_P20_over_P02_change": 0.009421204347151019,
+      "conditional_same_rail_fraction_difference_ceiling": 0.002355296731497746,
+      "spectator_shift_halfwidth_mV": {
+        "0.000000": 0.05207259720155988,
+        "0.500000": 0.035455163593246186,
+        "1.000000": 0.01880403175359624,
+        "2.000000": -0.014563279972439891,
+        "3.000000": -0.047956838762563514,
+        "1.634244": -0.002352099725864698
+      },
+      "higher_if_Nsplit_at_least": 5723,
+      "model_error_max_given_statistics": 0.0062342267277719545,
+      "pair_resource_by_model_error": [
+        {
+          "eta": 0,
+          "sufficient_Npair": 4952
+        },
+        {
+          "eta": 0.005,
+          "sufficient_Npair": 8520
+        },
+        {
+          "eta": 0.01,
+          "sufficient_Npair": 17989
+        },
+        {
+          "eta": 0.02,
+          "sufficient_Npair": 2040212
+        },
+        {
+          "eta": 0.04,
+          "sufficient_Npair": null
+        }
+      ]
+    },
+    "power_cut": {
+      "nominal_P11": [
+        0.49641834916839184,
+        0.5784918140001366
+      ],
+      "low_interval": [
+        0.47990875330979066,
+        0.5128231347208555
+      ],
+      "high_interval": [
+        0.5625689714657398,
+        0.5943355995340672
+      ],
+      "gap_before_pair_readout": 0.04974583674488431,
+      "log_P20_over_P02_change": 0.002392008954157643,
+      "conditional_same_rail_fraction_difference_ceiling": 0.000598002167256223,
+      "spectator_shift_halfwidth_mV": {
+        "0.000000": 0.04974583674488431,
+        "0.500000": 0.03337227690432942,
+        "1.000000": 0.01696553379536414,
+        "2.000000": -0.015912451370004188,
+        "3.000000": -0.04881760914705435,
+        "1.634244": -0.0038802428797661825
+      },
+      "higher_if_Nsplit_at_least": 5377,
+      "model_error_max_given_statistics": 0.00507084649943417,
+      "pair_resource_by_model_error": [
+        {
+          "eta": 0,
+          "sufficient_Npair": 5548
+        },
+        {
+          "eta": 0.005,
+          "sufficient_Npair": 9905
+        },
+        {
+          "eta": 0.01,
+          "sufficient_Npair": 22478
+        },
+        {
+          "eta": 0.02,
+          "sufficient_Npair": null
+        },
+        {
+          "eta": 0.04,
+          "sufficient_Npair": null
+        }
+      ]
+    }
+  },
+  "experimental_barrier_cut_summary": {
+    "d_forecast_mV": 16.91140704,
+    "n": 51,
+    "rms_pp": 2.8818326641369554,
+    "max_abs_pp": 5.425205918016097,
+    "mean_signed_pp": -0.5004961302872847,
+    "nearest_to_design": {
+      "detuning_mV": -19.49999999999985,
+      "split_pct": 66.2858475169037,
+      "cross_gate_forecast_pct": 67.22497321743377,
+      "unclassified_pct": 0.20983912333878152,
+      "reported_error_pct": 1.5269400167902019
+    }
+  },
+  "experimental_barrier_cut_only": [
+    {
+      "detuning_mV": -107.49999999999993,
+      "split_pct": 2.684703433922997,
+      "cross_gate_forecast_pct": 0.5821645429844717,
+      "unclassified_pct": 0.37460978147762436,
+      "reported_error_pct": 1.4426245016127675
+    },
+    {
+      "detuning_mV": -103.49999999999993,
+      "split_pct": 3.032820938928126,
+      "cross_gate_forecast_pct": 0.7625426803850163,
+      "unclassified_pct": 0.39468217698379204,
+      "reported_error_pct": 1.4412753434733405
+    },
+    {
+      "detuning_mV": -99.49999999999991,
+      "split_pct": 2.8019925280199254,
+      "cross_gate_forecast_pct": 0.9982615435931557,
+      "unclassified_pct": 0.26982150269820626,
+      "reported_error_pct": 1.440676931430326
+    },
+    {
+      "detuning_mV": -95.49999999999991,
+      "split_pct": 3.4497090606816294,
+      "cross_gate_forecast_pct": 1.3059046340347122,
+      "unclassified_pct": 0.41562759767248614,
+      "reported_error_pct": 1.4415748292622301
+    },
+    {
+      "detuning_mV": -91.49999999999991,
+      "split_pct": 4.821540388227928,
+      "cross_gate_forecast_pct": 1.7067438215043604,
+      "unclassified_pct": 0.27134209977039614,
+      "reported_error_pct": 1.4447307435334762
+    },
+    {
+      "detuning_mV": -87.49999999999991,
+      "split_pct": 5.840485660456354,
+      "cross_gate_forecast_pct": 2.227866634570411,
+      "unclassified_pct": 0.4186728072011743,
+      "reported_error_pct": 1.4468462378586957
+    },
+    {
+      "detuning_mV": -83.49999999999991,
+      "split_pct": 6.032677000418936,
+      "cross_gate_forecast_pct": 2.903433742170205,
+      "unclassified_pct": 0.3979891076665254,
+      "reported_error_pct": 1.4473007683388939
+    },
+    {
+      "detuning_mV": -79.4999999999999,
+      "split_pct": 7.214554579673776,
+      "cross_gate_forecast_pct": 3.775972403427245,
+      "unclassified_pct": 0.27185278126306633,
+      "reported_error_pct": 1.4460896377767019
+    },
+    {
+      "detuning_mV": -75.4999999999999,
+      "split_pct": 9.787859693341735,
+      "cross_gate_forecast_pct": 4.897513262833313,
+      "unclassified_pct": 0.3150598613736667,
+      "reported_error_pct": 1.4492753623188406
+    },
+    {
+      "detuning_mV": -71.4999999999999,
+      "split_pct": 10.618534937724299,
+      "cross_gate_forecast_pct": 6.3302283758337925,
+      "unclassified_pct": 0.37998733375554317,
+      "reported_error_pct": 1.4529420990137016
+    },
+    {
+      "detuning_mV": -67.49999999999989,
+      "split_pct": 12.79290690310323,
+      "cross_gate_forecast_pct": 8.146023543918124,
+      "unclassified_pct": 0.44331855604812553,
+      "reported_error_pct": 1.4529420990137016
+    },
+    {
+      "detuning_mV": -63.499999999999886,
+      "split_pct": 15.321042593769866,
+      "cross_gate_forecast_pct": 10.42429803490858,
+      "unclassified_pct": 0.2966730239457474,
+      "reported_error_pct": 1.4557104891371557
+    },
+    {
+      "detuning_mV": -59.499999999999886,
+      "split_pct": 18.425568425568425,
+      "cross_gate_forecast_pct": 13.246881056532764,
+      "unclassified_pct": 0.30030030030030014,
+      "reported_error_pct": 1.4645825838791557
+    },
+    {
+      "detuning_mV": -55.499999999999886,
+      "split_pct": 22.114347357065803,
+      "cross_gate_forecast_pct": 16.689141439049706,
+      "unclassified_pct": 0.345199568500545,
+      "reported_error_pct": 1.4688421641307725
+    },
+    {
+      "detuning_mV": -51.49999999999988,
+      "split_pct": 25.434404865334493,
+      "cross_gate_forecast_pct": 20.80669202839633,
+      "unclassified_pct": 0.34752389226759717,
+      "reported_error_pct": 1.4737789273403454
+    },
+    {
+      "detuning_mV": -47.49999999999987,
+      "split_pct": 28.786556089044087,
+      "cross_gate_forecast_pct": 25.61824380092045,
+      "unclassified_pct": 0.3055434308162342,
+      "reported_error_pct": 1.4773127892422915
+    },
+    {
+      "detuning_mV": -43.49999999999987,
+      "split_pct": 34.64931627701808,
+      "cross_gate_forecast_pct": 31.087085592379438,
+      "unclassified_pct": 0.48522276135862963,
+      "reported_error_pct": 1.4851121190588819
+    },
+    {
+      "detuning_mV": -39.49999999999987,
+      "split_pct": 40.37267080745342,
+      "cross_gate_forecast_pct": 37.10591800075341,
+      "unclassified_pct": 0.2218278615794147,
+      "reported_error_pct": 1.4893886718362483
+    },
+    {
+      "detuning_mV": -35.499999999999865,
+      "split_pct": 45.05519261094841,
+      "cross_gate_forecast_pct": 43.4911447285262,
+      "unclassified_pct": 0.3379139445821078,
+      "reported_error_pct": 1.500919594964174
+    },
+    {
+      "detuning_mV": -31.49999999999986,
+      "split_pct": 49.58734525447043,
+      "cross_gate_forecast_pct": 49.99164228701981,
+      "unclassified_pct": 0.5043558000916992,
+      "reported_error_pct": 1.5141090991250223
+    },
+    {
+      "detuning_mV": -27.499999999999858,
+      "split_pct": 55.82479030754893,
+      "cross_gate_forecast_pct": 56.31276611753624,
+      "unclassified_pct": 0.535880708294501,
+      "reported_error_pct": 1.5264062771816589
+    },
+    {
+      "detuning_mV": -23.499999999999854,
+      "split_pct": 62.18428437792329,
+      "cross_gate_forecast_pct": 62.15033977658238,
+      "unclassified_pct": 0.5378858746492097,
+      "reported_error_pct": 1.52925937551654
+    },
+    {
+      "detuning_mV": -19.49999999999985,
+      "split_pct": 66.2858475169037,
+      "cross_gate_forecast_pct": 67.22497321743377,
+      "unclassified_pct": 0.20983912333878152,
+      "reported_error_pct": 1.5269400167902019
+    },
+    {
+      "detuning_mV": -15.499999999999847,
+      "split_pct": 70.03350885591192,
+      "cross_gate_forecast_pct": 71.30721144832347,
+      "unclassified_pct": 0.6462422211584471,
+      "reported_error_pct": 1.5470907239054392
+    },
+    {
+      "detuning_mV": -11.499999999999844,
+      "split_pct": 71.9541910331384,
+      "cross_gate_forecast_pct": 74.22873573046618,
+      "unclassified_pct": 0.5604288499025394,
+      "reported_error_pct": 1.5609763526361569
+    },
+    {
+      "detuning_mV": -7.49999999999984,
+      "split_pct": 72.99638989169675,
+      "cross_gate_forecast_pct": 75.88116439551627,
+      "unclassified_pct": 0.361010830324906,
+      "reported_error_pct": 1.5513667744388273
+    },
+    {
+      "detuning_mV": -3.4999999999998366,
+      "split_pct": 71.527950310559,
+      "cross_gate_forecast_pct": 76.2084620886342,
+      "unclassified_pct": 0.37267080745341374,
+      "reported_error_pct": 1.5762208124782013
+    },
+    {
+      "detuning_mV": 0.500000000000167,
+      "split_pct": 70.43064596895343,
+      "cross_gate_forecast_pct": 75.19991716927169,
+      "unclassified_pct": 0.4757135703555342,
+      "reported_error_pct": 1.5823260199624396
+    },
+    {
+      "detuning_mV": 4.5000000000001705,
+      "split_pct": 67.64411027568921,
+      "cross_gate_forecast_pct": 72.88852816204555,
+      "unclassified_pct": 0.4511278195488799,
+      "reported_error_pct": 1.5831189671532588
+    },
+    {
+      "detuning_mV": 8.500000000000174,
+      "split_pct": 64.76923076923077,
+      "cross_gate_forecast_pct": 69.3558268282017,
+      "unclassified_pct": 0.3333333333333286,
+      "reported_error_pct": 1.6012815380508714
+    },
+    {
+      "detuning_mV": 12.500000000000178,
+      "split_pct": 62.22506393861893,
+      "cross_gate_forecast_pct": 64.74003320036049,
+      "unclassified_pct": 0.20460358056264738,
+      "reported_error_pct": 1.5992325525180033
+    },
+    {
+      "detuning_mV": 16.50000000000018,
+      "split_pct": 54.747736093143594,
+      "cross_gate_forecast_pct": 59.24130238867761,
+      "unclassified_pct": 0.41397153945666076,
+      "reported_error_pct": 1.6085155024444557
+    },
+    {
+      "detuning_mV": 20.500000000000185,
+      "split_pct": 50.799895095725155,
+      "cross_gate_forecast_pct": 53.11712598303272,
+      "unclassified_pct": 0.47206923682139035,
+      "reported_error_pct": 1.6194464706281597
+    },
+    {
+      "detuning_mV": 24.50000000000019,
+      "split_pct": 44.158571803623,
+      "cross_gate_forecast_pct": 46.663760831464266,
+      "unclassified_pct": 0.551325807298511,
+      "reported_error_pct": 1.6202965738208952
+    },
+    {
+      "detuning_mV": 28.500000000000192,
+      "split_pct": 39.663011500401176,
+      "cross_gate_forecast_pct": 40.185342504557674,
+      "unclassified_pct": 0.3476865472051358,
+      "reported_error_pct": 1.635393500530671
+    },
+    {
+      "detuning_mV": 32.5000000000002,
+      "split_pct": 32.430997876857745,
+      "cross_gate_forecast_pct": 33.95833509029719,
+      "unclassified_pct": 0.5573248407643234,
+      "reported_error_pct": 1.6290880311276865
+    },
+    {
+      "detuning_mV": 36.5000000000002,
+      "split_pct": 26.594594594594597,
+      "cross_gate_forecast_pct": 28.20158015342951,
+      "unclassified_pct": 0.5405405405405332,
+      "reported_error_pct": 1.6439898730535727
+    },
+    {
+      "detuning_mV": 40.5000000000002,
+      "split_pct": 23.154180238870794,
+      "cross_gate_forecast_pct": 23.059795334383242,
+      "unclassified_pct": 0.3528773072746958,
+      "reported_error_pct": 1.647556015797342
+    },
+    {
+      "detuning_mV": 44.500000000000206,
+      "split_pct": 19.846701341363264,
+      "cross_gate_forecast_pct": 18.60266246003059,
+      "unclassified_pct": 0.5201204489460736,
+      "reported_error_pct": 1.6545319722158855
+    },
+    {
+      "detuning_mV": 48.50000000000021,
+      "split_pct": 16.74418604651163,
+      "cross_gate_forecast_pct": 14.836182375615056,
+      "unclassified_pct": 0.7113543091655288,
+      "reported_error_pct": 1.6540792339471235
+    },
+    {
+      "detuning_mV": 52.50000000000021,
+      "split_pct": 12.107133096474447,
+      "cross_gate_forecast_pct": 11.72031300195639,
+      "unclassified_pct": 0.5739273025416765,
+      "reported_error_pct": 1.6531748712584435
+    },
+    {
+      "detuning_mV": 56.50000000000021,
+      "split_pct": 9.258241758241759,
+      "cross_gate_forecast_pct": 9.187268960103138,
+      "unclassified_pct": 0.30219780219781,
+      "reported_error_pct": 1.65748386032949
+    },
+    {
+      "detuning_mV": 60.50000000000022,
+      "split_pct": 6.507713884992987,
+      "cross_gate_forecast_pct": 7.156886792871695,
+      "unclassified_pct": 0.7012622720897639,
+      "reported_error_pct": 1.6748280772542135
+    },
+    {
+      "detuning_mV": 64.50000000000023,
+      "split_pct": 4.6695794647733475,
+      "cross_gate_forecast_pct": 5.5476514499756675,
+      "unclassified_pct": 0.4915346805024541,
+      "reported_error_pct": 1.6524975718631645
+    },
+    {
+      "detuning_mV": 68.50000000000023,
+      "split_pct": 3.596924766611752,
+      "cross_gate_forecast_pct": 4.283514599093411,
+      "unclassified_pct": 0.49423393739702703,
+      "reported_error_pct": 1.6570286951800781
+    },
+    {
+      "detuning_mV": 72.50000000000023,
+      "split_pct": 2.7977839335180055,
+      "cross_gate_forecast_pct": 3.297377172905206,
+      "unclassified_pct": 0.44321329639889484,
+      "reported_error_pct": 1.6643566632465154
+    },
+    {
+      "detuning_mV": 76.50000000000023,
+      "split_pct": 2.7064346865506765,
+      "cross_gate_forecast_pct": 2.532272967003564,
+      "unclassified_pct": 0.5247169290251321,
+      "reported_error_pct": 1.6618267200585897
+    },
+    {
+      "detuning_mV": 80.50000000000024,
+      "split_pct": 2.1178387184360576,
+      "cross_gate_forecast_pct": 1.9411529805478915,
+      "unclassified_pct": 0.5158837903882585,
+      "reported_error_pct": 1.6477796709963355
+    },
+    {
+      "detuning_mV": 84.50000000000024,
+      "split_pct": 1.5258855585831061,
+      "cross_gate_forecast_pct": 1.4859336559770102,
+      "unclassified_pct": 0.4087193460490397,
+      "reported_error_pct": 1.6506955020011944
+    },
+    {
+      "detuning_mV": 88.50000000000024,
+      "split_pct": 0.9246287475483329,
+      "cross_gate_forecast_pct": 1.1362447330298249,
+      "unclassified_pct": 0.7565144298122561,
+      "reported_error_pct": 1.67388927220441
+    },
+    {
+      "detuning_mV": 92.50000000000026,
+      "split_pct": 1.09151973131822,
+      "cross_gate_forecast_pct": 0.8681352217693264,
+      "unclassified_pct": 0.3358522250209859,
+      "reported_error_pct": 1.6729520440949854
+    }
+  ]
+}

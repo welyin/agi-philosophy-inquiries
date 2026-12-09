@@ -1,0 +1,22 @@
+{
+  "old_circuit": "../3178/inputs.json",
+  "old_solver": "../3178/check.py",
+  "fixed_old_ring_angles": [
+    4,
+    8
+  ],
+  "face_angles": [
+    5,
+    11
+  ],
+  "guide_hopping_in_t0": 1,
+  "illustrative_bare_support_stiffness_in_t0_per_g0_squared": 0.12,
+  "plate_baseline_gap_m": 5e-8,
+  "illustrative_t0_over_h_Hz": 1000000000,
+  "exposure_hbar_over_t0": 6,
+  "pulse_relative_displacement": "1/8",
+  "finite_difference_step": "1/20000",
+  "electrodes": "Guarded parallel plates between opposite islands (0,2) and (1,3), with gaps g0(1+x),g0(1-x); all other branches, guide hoppings and electrostatic return have fixed geometry.",
+  "preparation": "fixed charges and clamped small displacement; no voltage sources on floating nodes; independent differential gap drive with its work recorded",
+  "external_check": "https://doi.org/10.1088/0264-9381/31/20/205007"
+}

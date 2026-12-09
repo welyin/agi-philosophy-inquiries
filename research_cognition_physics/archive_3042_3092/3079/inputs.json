@@ -1,0 +1,94 @@
+{
+  "cell_amplitudes": [
+    0.8,
+    0.65,
+    0.88,
+    0.9,
+    0.76
+  ],
+  "cell_frames": [
+    "I",
+    "F",
+    "Z",
+    "X",
+    "FX"
+  ],
+  "edges": [
+    {
+      "j": 0,
+      "k": 1,
+      "bond": 0.9,
+      "B": "X"
+    },
+    {
+      "j": 1,
+      "k": 2,
+      "bond": 0.85,
+      "B": "I"
+    },
+    {
+      "j": 2,
+      "k": 0,
+      "bond": 0.82,
+      "B": "I"
+    },
+    {
+      "j": 0,
+      "k": 3,
+      "bond": 0.87,
+      "B": "Z"
+    },
+    {
+      "j": 3,
+      "k": 4,
+      "bond": 0.89,
+      "B": "I"
+    },
+    {
+      "j": 4,
+      "k": 0,
+      "bond": 0.91,
+      "B": "I"
+    }
+  ],
+  "triangle_edges": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ]
+  ],
+  "rate_f": [
+    1,
+    1
+  ],
+  "rate_g": [
+    1,
+    1.5
+  ],
+  "tau": [
+    0.12,
+    0.06,
+    0.03
+  ],
+  "counterexample_singular_values": [
+    0.55,
+    0.7,
+    0.8
+  ],
+  "counterexample_horizontal_amplitude": 0.32,
+  "dimension_checks": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "model": "One excitation; hbar and hopping energy unit scaled to one. Equal energy split across the intercell bond. Route j<-k; U_j maps B_j to A_j and V_e maps B_j to A_k.",
+  "permissions": "Same fixed U_j for all routes; switch exactly one intercell bond per pulse; all success ports and declared coherent control independently available. Loss, control resources, flags and reference phases must be accounted in any realization."
+}

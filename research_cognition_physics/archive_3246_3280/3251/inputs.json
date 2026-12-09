@@ -1,0 +1,11 @@
+{
+  "round": 3251,
+  "stationary_model": "../3249/inputs.json",
+  "inverse_temperatures": [0.0, 2.0],
+  "short_time": 1.0,
+  "timing_choice": "pi/(D_B-D_0) chosen only from B and empty switch gaps",
+  "preparation": "Prepare the switch thermal with H(0) in the selected total momentum and two-mode occupation sector, detach bath, prepare arbitrary logical cargo with its reference, suddenly enable the previously calibrated conditional cargo energy. Stop after t by disabling it. Preparation, measurement and reset may use different experimental runs.",
+  "work_convention": "Energy added to the switch by changing H(0) to H(E) in a separate pair of energy measurements; the probabilities are nonnegative, individual work values can be negative.",
+  "analysis_scope": "Exact two-state spectral model; hbar=1, fixed thermal preparation for comparing both A transitions. The random time candidate must have the same distribution independently of cargo excitation.",
+  "sources": ["https://doi.org/10.1103/PhysRevE.75.050102", "https://doi.org/10.1103/PhysRevLett.110.230601"]
+}

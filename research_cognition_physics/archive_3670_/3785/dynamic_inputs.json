@@ -1,0 +1,16 @@
+{
+  "sheet_and_local_seam": "inputs.json",
+  "model": "rank-six instantaneous projector, high band at 200 V, full two-electron evolution",
+  "seam_turns": [1, -1],
+  "ramp_duration_ns": [90, 140],
+  "endpoint_holds_ns": [0, 10],
+  "initial_states": ["triplet", 0.001, 0.55],
+  "step_counts": [64, 128, 256],
+  "refinement_if_needed": [512, 1024, 2048],
+  "charge_resolution_e": 0.01,
+  "desired_mesh_difference_e": 0.0025,
+  "work_refinement_target_MHz_after_first_charge_convergence": 0.35,
+  "mesh_gap_samples": 257,
+  "onsite_potential": 0,
+  "coupled_bath_during_ramp": false
+}

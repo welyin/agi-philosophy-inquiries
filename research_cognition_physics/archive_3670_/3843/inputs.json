@@ -1,0 +1,42 @@
+{
+  "gravity_inputs": "../3840/inputs.json",
+  "gravity_results": "../3840/results.json",
+  "nuclear_calibration": {
+    "gold_line_keV": 77.35,
+    "natural_fwhm_mm_s": 0.923,
+    "natural_fwhm_unc_mm_s": 0.006,
+    "recoilless_fraction_4p2K": 0.189,
+    "recoilless_fraction_100K": 0.0097,
+    "internal_conversion_coefficient": 4.3,
+    "paper": "https://doi.org/10.1103/PhysRevB.3.2180"
+  },
+  "heldout_lifetimes_ns": {
+    "Au_in_Pt": [
+      1.93,
+      0.03
+    ],
+    "Au_in_solution": [
+      1.98,
+      0.06
+    ],
+    "paper": "https://doi.org/10.1103/PhysRevC.7.2160"
+  },
+  "c_m_s": 299792458,
+  "h_J_s": 6.62607015e-34,
+  "e_J_eV": 1.602176634e-19,
+  "design": {
+    "inclinations_deg": [
+      -60,
+      60
+    ],
+    "tilts_deg": [
+      0,
+      0.5
+    ],
+    "effective_hwhm_mm_s": 0.923,
+    "ray_imbalance_budget_aN": 0.2,
+    "effective_absorption_rate_per_s": 100000,
+    "net_absorbed_gamma_momentum_factor": 1
+  },
+  "scope": "Thin, single, independently calibrated effective Lorentzian for a fixed external probe and the same gold source at rest. Detuning chosen relative to local isomer shift. Aalto did not use nuclear rays. Both rays in one measured plane and at one mechanical phase reference; source mass and detector mass distinct."
+}

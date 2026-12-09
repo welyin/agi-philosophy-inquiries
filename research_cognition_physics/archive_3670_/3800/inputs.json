@@ -1,0 +1,41 @@
+{
+  "electrons": "../3797/inputs.json",
+  "exchange_builder": "../3797/check.py",
+  "mechanics": "../3790/inputs.json",
+  "herald_calibration": "../3798/protocol.md",
+  "onsite_over_V": 1,
+  "position_phase_slope": 0,
+  "far_gate_over_V": 0,
+  "training_temperature_K": 0.001,
+  "holdout_temperature_K": 0.55,
+  "tunnel_MHz": [
+    100,
+    500
+  ],
+  "times_ns": [
+    1,
+    5,
+    10,
+    25
+  ],
+  "support_pauli_axes": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "allowed_repetitions": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "conditional_probability_halfwidth": 0.005,
+  "extra_bias_MHz": 0.05,
+  "source_total_trace_distance_tolerance": 0.002,
+  "anneal_rule": "each repeat resets the same electrons' orbital Gibbs state within each sector at left clamp and restores left support; nuclear or tag degrees untouched",
+  "train_rule": "lowest repetition count with a cold Pauli threshold whose lower unnormalised singlet witness exceeds 0.01; maximise that lower witness inside the count",
+  "state_preparation": "two distinct spatial input ports; each local electronic label initially maximally entangled with a different untouched two-level remote partner; no selection; no prior partner-pair entanglement",
+  "material_implemented": false
+}

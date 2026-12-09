@@ -1,0 +1,74 @@
+{
+  "input": {
+    "G": 1e-06,
+    "tension": 1.0,
+    "dust_energy_over_area": 0.5,
+    "transverse_length": 30,
+    "normal_lattice_sites": 6400,
+    "grid_spacing": 0.005,
+    "stack_centers_grid": {
+      "inner": 400,
+      "outer": 1000
+    },
+    "stack_width_grid": 80,
+    "sheets_per_stack": 8,
+    "direction_design_k2_over_omega2": 3,
+    "c": 1
+  },
+  "source_forms": {
+    "GR": -1.875,
+    "normal_x3": 0.525,
+    "dust_GR": 1.125
+  },
+  "work_per_area": {
+    "0": {
+      "offset_length": 0.0,
+      "green_each_pair": {
+        "inner_inner": 7.03705729167,
+        "inner_outer": 2.48080729167,
+        "outer_inner": 2.48080729167,
+        "outer_outer": 3.66205729167
+      },
+      "connected_green_length": 5.7375,
+      "GR_connected_work_over_area": 0.00027037331775,
+      "GR_same_energy_dust_work_over_area": -0.00016222399065,
+      "normal_x3_connected_work_over_area": -7.57045289699e-05
+    },
+    "3": {
+      "offset_length": 0.015,
+      "green_each_pair": {
+        "inner_inner": 7.03519635417,
+        "inner_outer": 2.48082135417,
+        "outer_inner": 2.48082135417,
+        "outer_outer": 3.66019635417
+      },
+      "connected_green_length": 5.73375,
+      "GR_connected_work_over_area": 0.000270196603163,
+      "GR_same_energy_dust_work_over_area": -0.000162117961898,
+      "normal_x3_connected_work_over_area": -7.56550488856e-05
+    }
+  },
+  "sensitivity": {
+    "sigma_range": [
+      0.95,
+      1.05
+    ],
+    "dust_range": [
+      0.45,
+      0.55
+    ],
+    "GR_form_bounds": [
+      -2.08,
+      -1.68
+    ],
+    "smallest_GR_work_per_area": 0.000242096156434,
+    "per_configuration_absolute_error": 2e-05,
+    "remaining_sign_margin": 0.000162096156434
+  },
+  "symmetric_plane_release": {
+    "acceleration_test_membrane": 1.57079632679e-05,
+    "acceleration_test_dust": 3.14159265359e-06,
+    "time": 10,
+    "leading_relative_displacement": 0.000628318530718
+  }
+}

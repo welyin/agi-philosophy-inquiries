@@ -1,0 +1,36 @@
+{
+  "upstream": "../2959/results.json",
+  "thermal_inputs": "../2957/inputs.json",
+  "arrival_error_source": "../2957/results.json",
+  "original_mass_source": "../../archive_2915_2952/2935/inputs.json",
+  "added_reference_mass": 100,
+  "spring_angular_frequency": 0.0125,
+  "equilibrium_signed_separation": 16,
+  "stage3_preparation": "conditional row1 to row2 using independent resonant pi/2 hopping pulse; the conditional input is row2, oscillator ground, and total momentum -K/2 (mode index -64)",
+  "terminal_spin_sources": "2957 hot and cold, unit energy gap; preserve the spectator spin or on separate runs swap into a real cold sink",
+  "two_raman_pulses_area_over_pi": 0.25,
+  "hold_in_spring_periods": [
+    0.25,
+    0.5,
+    1
+  ],
+  "first_read_without_recombination": 0.25,
+  "oscillator_number_states": 48,
+  "mounts": {
+    "original_mass": 0.5,
+    "opposite_mass": -0.5,
+    "equal_two_mass_recoil": 0
+  },
+  "split_mount_permission": "Raman exchange on the original carriage or the physical other carriage; the zero relative kick comparison needs a separately installed symmetric recoil coupler. The two one-sided mounts alone suffice for the isospectral witness.",
+  "pulse_plus_recoil_generator_error_on_certified_sector": 0.000002,
+  "dark_generator_error_on_certified_sector": 0.000002,
+  "duration_error_per_pulse": 0.0001,
+  "spring_phase_timing_error": 0.00002,
+  "preparation_trace_error_including_transfer": 0.0002,
+  "thermal_and_signed_observable_readout_bias": 0.001,
+  "geom_no_wrong_sign_near_zero_budget": "The coordinate threshold is a calibrated sign POVM at the spring equilibrium. The signed heat and port readings each include up to 0.001 mean bias after readout/threshold smearing. Raw spatial resolution must be certified against the occupied wavefunctions (near-zero probability).",
+  "shots_per_setting": 2000000,
+  "family_failure": 0.01,
+  "simultaneous": 80,
+  "acceptance": "Two finite-energy screens remain live. Optical shutter controller must realize coherent gate and return/reset costs are separate; no autonomous ideal clock. Finite-source mechanical readout all-runs. Expected bare-energy values are model predictions, external residuals for unbounded energies require an independent energy-tail bound."
+}

@@ -1,0 +1,169 @@
+{
+  "right_height_stretch": 1.36,
+  "left": {
+    "height": 0.9748459262013166,
+    "horizontal_gamma": 0.9849301751040128,
+    "diagonal_gamma": 0.9849301751040128,
+    "K_node": 1.9401748996608428,
+    "p": 2.0,
+    "mass_face_scalar": 2.8885022470484123,
+    "c_node_physical": 1.3578644616895423,
+    "c_face_physical": 0.33116085784230753,
+    "impedance_node": 1.3929016116226023,
+    "impedance_face": 1.9624821857530028
+  },
+  "right": {
+    "height": 1.3257904596337906,
+    "horizontal_gamma": 0.9849301751040128,
+    "diagonal_gamma": 0.84165197862111,
+    "K_node": 1.4167561062336587,
+    "p": 2.738897529538312,
+    "mass_face_scalar": 5.4170679960701955,
+    "c_node_physical": 1.5780560917763116,
+    "c_face_physical": 0.3447417317915807,
+    "impedance_node": 1.190275642964124,
+    "impedance_face": 2.817171278655639
+  },
+  "channel_scattering": {
+    "node": {
+      "low_frequency_reflection": 0.07844059802659413,
+      "finite_frequency_scattering": {
+        "0.04": {
+          "k_left_k_right_rad_per_row": [
+            0.028718018731751227,
+            0.03360724275065571
+          ],
+          "reflection_real_imag": [
+            0.0784595274916519,
+            -4.640194428109839e-16
+          ],
+          "phase_deg": -3.388543945527869e-13,
+          "R": 0.00615589745421328,
+          "T": 0.9938441025457869,
+          "intensity_at_extrapolated_interface_over_incoming": 1.1630749524375172
+        },
+        "0.08": {
+          "k_left_k_right_rad_per_row": [
+            0.0574419607150398,
+            0.06722397959116072
+          ],
+          "reflection_real_imag": [
+            0.07851637108404388,
+            -1.0642908554970672e-16
+          ],
+          "phase_deg": -7.766453460906571e-14,
+          "R": 0.006164820528207282,
+          "T": 0.9938351794717929,
+          "intensity_at_extrapolated_interface_over_incoming": 1.1631975626962952
+        },
+        "0.12": {
+          "k_left_k_right_rad_per_row": [
+            0.08617776020581606,
+            0.10085972877751148
+          ],
+          "reflection_real_imag": [
+            0.07861129480078542,
+            2.47751132871902e-16
+          ],
+          "phase_deg": 1.8057321558075941e-13,
+          "R": 0.0061797356702559935,
+          "T": 0.9938202643297438,
+          "intensity_at_extrapolated_interface_over_incoming": 1.1634023252718266
+        }
+      }
+    },
+    "face": {
+      "low_frequency_reflection": -0.17881821334266582,
+      "finite_frequency_scattering": {
+        "0.04": {
+          "k_left_k_right_rad_per_row": [
+            0.11777162448376882,
+            0.1538926322909594
+          ],
+          "reflection_real_imag": [
+            -0.1787474353234351,
+            0.014066791229498067
+          ],
+          "phase_deg": 175.50029850430607,
+          "R": 0.03214852025019989,
+          "T": 0.9678514797498001,
+          "intensity_at_extrapolated_interface_over_incoming": 0.6746536496033297
+        },
+        "0.08": {
+          "k_left_k_right_rad_per_row": [
+            0.23567986279425854,
+            0.3081638769044368
+          ],
+          "reflection_real_imag": [
+            -0.17853316444726153,
+            0.028313962476631448
+          ],
+          "phase_deg": 170.98838944297046,
+          "R": 0.03267577127868103,
+          "T": 0.9673242287213188,
+          "intensity_at_extrapolated_interface_over_incoming": 0.6756094423841579
+        },
+        "0.12": {
+          "k_left_k_right_rad_per_row": [
+            0.3538636268963516,
+            0.46320659984560475
+          ],
+          "reflection_real_imag": [
+            -0.17816941303465955,
+            0.042933472924751595
+          ],
+          "phase_deg": 166.45173147572888,
+          "R": 0.033587622838495486,
+          "T": 0.9664123771615043,
+          "intensity_at_extrapolated_interface_over_incoming": 0.6772487967691763
+        }
+      }
+    }
+  },
+  "bare_material_support": {
+    "empty_probe_preparation_work_per_eight_rows": 0.7252593954674875,
+    "holding_vertical_force_per_row_per_horizontal_repeat": [
+      0.8222552007275395,
+      0.007462401452329458,
+      0.0,
+      -0.007462401452329458,
+      -0.8222552007275395,
+      -0.020986076965101574,
+      0.0,
+      0.020986076965101574
+    ],
+    "normal_tension_in_each_interval": [
+      0.007462401185875932,
+      -2.6645352591003757e-10,
+      -2.6645352591003757e-10,
+      0.007462401185875932,
+      0.8297176019134155,
+      0.8507036788785171,
+      0.8507036788785171,
+      0.8297176019134155
+    ],
+    "min_radial_and_tangential_local_coefficients": [
+      0.16219782714406406,
+      2.342440101256483e-16
+    ]
+  },
+  "torus": {
+    "max_abs_CB": 2.74096829599281e-17,
+    "max_node_to_face_amplitudes": [
+      1.0857974552596148e-15,
+      1.940706029526253e-15,
+      5.501080900566864e-15
+    ],
+    "times": [
+      0.5,
+      2.0,
+      10.0
+    ],
+    "one_disabled_arm_node_to_its_face_probability": [
+      0.003906707892488912,
+      4.825982395055907e-05,
+      0.0017407740721268126
+    ],
+    "selected_source_node": 0
+  }
+}

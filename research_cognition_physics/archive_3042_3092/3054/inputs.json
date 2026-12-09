@@ -1,0 +1,75 @@
+{
+  "event": "2011-03-11 Tohoku-Oki",
+  "kimura_2021": {
+    "source_moment_Nm": 5.31e+22,
+    "source_duration_s": 140,
+    "strike_dip_rake_deg": [
+      203,
+      10,
+      88
+    ],
+    "source_depth_km": 21,
+    "source_shape": "squared half sine moment rate; hypocenter; modified AK135; coupled response",
+    "fnet_vertical": {
+      "records": 43,
+      "available": 70,
+      "obs_nm_s2": 0.68,
+      "synthetic_nm_s2": 0.75,
+      "stack_background_nm_s2": 0.05,
+      "origin_to_pick_sec": [
+        70,
+        180
+      ],
+      "passband_Hz": [
+        0.002,
+        0.03
+      ]
+    },
+    "hinet_horizontal": {
+      "records": 429,
+      "available": 1378,
+      "obs_nm_s2": 0.64,
+      "synthetic_nm_s2": 1.65,
+      "stack_background_nm_s2": 0.067,
+      "origin_to_pick_sec": [
+        49,
+        170
+      ],
+      "passband_Hz": [
+        0.002,
+        0.05
+      ]
+    },
+    "horizontal_point_source_factor_for_inversion": 0.75,
+    "fit_dip_deg": 13,
+    "fit_Mw": 8.85,
+    "primary": "https://doi.org/10.1186/s40623-021-01553-7",
+    "locator": "Source and methods; Fig. 2 and Detection of horizontal components for the four amplitudes; point source correction and Fig. 4 for inversion only."
+  },
+  "vallee_2017": {
+    "source_shape": "isosceles triangular moment rate; centroid at depth 20 km",
+    "duration_s": 140,
+    "seismic_moment_Nm": 5.31e+22,
+    "primary": "https://doi.org/10.1126/science.aao0746"
+  },
+  "static_grace": {
+    "backarc_extreme_microgal": -7,
+    "monthly_solutions": 105,
+    "spatial_average_km": 300,
+    "source": "GSI deformation solution with land and ocean-bottom positioning, seawater replacement and Earth Green functions",
+    "primary": "https://doi.org/10.1029/2011GL049018"
+  },
+  "analytic_example": {
+    "P_m_s": 6000,
+    "S_m_s": 3500,
+    "duration_s": 30,
+    "integrated_Bxz_sinv": 4e-13,
+    "integrated_Bzz_sinv": 3e-13,
+    "description": "Illustrative local field integrals; separate from Tohoku fitted instrument records."
+  },
+  "report_shape_for_last_digit_sensitivity": {
+    "amplitude_half_range_nm_s2": 0.005,
+    "noise_half_range_vertical": 0.0005,
+    "noise_half_range_horizontal": 0.0005
+  }
+}

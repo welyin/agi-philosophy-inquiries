@@ -1,0 +1,52 @@
+{
+  "sources": {
+    "experiment": "https://doi.org/10.1103/PhysRevLett.108.133601",
+    "apparatus": "https://escholarship.org/uc/item/9jk7t3qw",
+    "scan": "https://doi.org/10.1103/PhysRevLett.105.133602",
+    "preprint": "https://arxiv.org/abs/1109.5233"
+  },
+  "parent_power": "../3721/results.json",
+  "thermal": "../3720/inputs.json",
+  "calibrated_photons_low": 0.1,
+  "low_time_s": [
+    0.001999,
+    0.002001
+  ],
+  "high_time_s": [
+    0.000999,
+    0.001001
+  ],
+  "high_to_low_cavity_photon_ratio": [
+    4.98,
+    5.02
+  ],
+  "counter_efficiency_prior": [
+    0.1,
+    0.25
+  ],
+  "dark_count_rate_total_Hz": [
+    0,
+    5
+  ],
+  "bath_Hz": [
+    455,
+    465
+  ],
+  "thermal_mode_n": [
+    0.19,
+    0.197
+  ],
+  "modal_models": [
+    1,
+    2
+  ],
+  "example_training_timeout_probability": 0.425,
+  "training_halfwidth": 0.003,
+  "proposed_holdout_probability_error": 0.003,
+  "overall_error_probability": 0.05,
+  "preparation_seconds": [
+    30,
+    35
+  ],
+  "assumptions": "Rectangular coherent drives, common prospective registered count efficiency, Poisson background constrained at both powers, density/coupling from the 3721 design, independent channels with equal linear couplings and equal isotropic damping; Nb initial equals Nb bath. Timing, nuisance intervals and sample sizes are design requirements, not the measurement uncertainties of a source paper."
+}

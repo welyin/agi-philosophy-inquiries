@@ -1,0 +1,26 @@
+{
+  "h_microeV_ns": 4.135667696923859,
+  "lettner": {
+    "publication": "https://doi.org/10.1021/acs.nanolett.1c04024",
+    "where": "pp. 10503-10504, running text describing Figs. 3-4, no digitization",
+    "lifetime_ns_approximate": 2,
+    "conditions": [
+      {"name":"high","PL_microeV":[4.8,0.4],"period_ns":[0.3216,0.0013]},
+      {"name":"medium","PL_microeV":[3.7,0.1],"period_ns":[0.6328,0.0017]},
+      {"name":"low","PL_microeV":[0.4,0.1],"period_ns":[3.9,0.5]}
+    ],
+    "low_calibration": {"width_ns":0.032,"time_ns":0.096,"concurrence":[0.875,0.031],"fidelity":[0.900,0.027]},
+    "low_checks": [
+      {"width_ns":0.512,"approx_concurrence":0.80,"approx_fraction_recorded":0.30},
+      {"width_ns":2.048,"approx_concurrence":0.50,"approx_fraction_recorded":0.80}
+    ],
+    "high_and_medium_long_bin_concurrence_published_upper":0.10
+  },
+  "versteegh": {
+    "publication":"https://doi.org/10.1038/ncomms6298","author_copy":"https://arxiv.org/pdf/1405.4278",
+    "where":"Low fine-structure-splitting system, Table 1, Optical measurements",
+    "PL_microeV":1.2,"lifetime_ns":[0.50,0.01],
+    "table_columns":["gate_ns","fraction_recorded","concurrence","concurrence_width","general_Bell_fidelity","fidelity_width"],
+    "rows":[[0.13,0.10,0.80,0.02,0.859,0.006],[0.38,0.35,0.73,0.02,0.842,0.003],[0.70,0.59,0.69,0.02,0.818,0.003],[1.40,0.80,0.64,0.02,0.796,0.002],[6.02,1.00,0.57,0.02,0.765,0.002]]
+  }
+}

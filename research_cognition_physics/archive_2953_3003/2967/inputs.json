@@ -1,0 +1,32 @@
+{
+  "flux_rad_over_pi": [
+    0.5,
+    0.3333333333333333
+  ],
+  "mu_values": [
+    0.25,
+    0.55
+  ],
+  "base_temperature": 0.23,
+  "lead_hopping": 2,
+  "contact_hopping": 1,
+  "hinged_hopping": 0.45,
+  "hinged_logarithmic_derivative": -1,
+  "arm_hopping": 0.65,
+  "apex_onsite": 0.35,
+  "finite_temperature_difference_over_T": 0.04,
+  "drive_angular_frequencies": [
+    0.008,
+    0.025
+  ],
+  "nominal_peak_displacement": 0.005,
+  "per_cross_coefficient_error": 0.002,
+  "per_steady_heat_current_error": 0.00008,
+  "mechanical_force_error": 0.00004,
+  "finite_drive_heat_harmonic_absolute_error": 1.2e-7,
+  "geometry": "With lengths in d0, x=(d-d0)/d0. Active hopping J=.45 exp(-x); diagonal arms remain at constant length using a hinged connection. A localized flux tube remains enclosed so derivative is at fixed flux. Units hbar=kB=1.",
+  "sources": [
+    "https://arxiv.org/abs/1109.6043",
+    "https://doi.org/10.1103/PhysRevB.66.035306"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "band_inputs": "../3264/inputs.json",
+  "band_fit": "../3264/results.json",
+  "neutral_pole": "../3271/results.json",
+  "axial_holdout": "../3272/results.json",
+  "momentum_and_angular_orders": [[32, 3], [48, 3], [64, 3], [80, 3], [80, 5], [80, 7], [96, 7]],
+  "cone_half_angle_degrees": 30,
+  "additional_magnetic_mixed_difference_strength": 25,
+  "finite_box_sides": [96, 256, 768, 1536],
+  "gaussian_time_windows": [200, 800],
+  "angular_modes": "Midpoint link variables. The supplied transverse Maxwell vacuum has omega=c*|qhat| with qhat_i=2 sin(q_i/2). Accepted cones use physical photon group velocities around the two opposite z axes.",
+  "weak_coupling": "Large-N leading neutral matter; take the leading weak electromagnetic coefficient at fixed N with negligible photon dressing. No additional optical matching term or bath. lambda = g^2 A_field from 3264.",
+  "references": ["https://doi.org/10.1103/PhysRevD.105.036004", "https://doi.org/10.1126/science.aay6641"]
+}

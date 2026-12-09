@@ -1,0 +1,36 @@
+{
+  "description": "Weak-contact density response in two separate degenerate-gas experiments. Scattering lengths in Bohr radii. No image extraction.",
+  "Cs_Li": {
+    "source": "https://arxiv.org/html/1808.07856",
+    "publication": "https://doi.org/10.1038/s41586-019-1055-0",
+    "source_locations": "Authors' v1, eqs. 3-4, dipole oscillations Fig. 2, radius Fig. 3, methods for each protocol.",
+    "mB_u_approx": 133,
+    "mF_u_approx": 6,
+    "clock_B_Hz": 6.65,
+    "clock_F_Hz": 34,
+    "clock_slope_mHz_per_a0": [-0.22, 0.02],
+    "radius_protocol_aBF_a0": -60,
+    "held_radius_delta_a_a0_stat_sys": [-4.4, 0.3, 1.5],
+    "weak_region_a0_for_slope_fit": [-100, 500],
+    "trap_CS_transverse_dipole_Hz": [100, 140],
+    "trap_CS_transverse_radius_Hz": [130, 150]
+  },
+  "Rb_K": {
+    "source": "https://arxiv.org/html/1910.01341",
+    "publication": "https://doi.org/10.1103/PhysRevLett.124.163401",
+    "clock_frequency_source": "https://doi.org/10.1088/0026-1394/52/4/595",
+    "mB_u_approx": 87,
+    "mF_u_approx": 40,
+    "a1_a0_and_width": [-185.0, 7.0],
+    "delta_a_a0_stat_sys_from_intercept": [-5.36, 0.44, 1.43],
+    "nF_cm3_and_width": [8.6e12, 2e12],
+    "base_slope_1e14Hz_cm3": 10.77,
+    "held_slope_change_1e14Hz_cm3_stat_sys": [4.76, 0.47, 0.75],
+    "held_ratio_stat_sys": [1.45, 0.05, 0.13],
+    "unperturbed_clock_Hz": 6834682610.9,
+    "temperature_over_TF": 0.35
+  },
+  "constants": {"h_Js": 6.62607015e-34, "amu_kg": 1.66053906892e-27, "a0_m": 5.29177210544e-11, "c_m_s": 299792458},
+  "finite_window": {"q_over_kF": [0.1, 0.2], "fractional_static_tolerance": 0.1, "trial_velocity_over_vF": 0.5},
+  "alternatives": {"universal_density_energy_vertex": "g_s/g_1 = E_s/E_1", "density_critical_model": "regular gradient + collisionless Lindhard damping; not observed in these measurements"}
+}

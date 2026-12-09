@@ -1,0 +1,31 @@
+{
+  "apparatus": "Bechler et al., A passive photon–atom qubit swap operation, Nature Physics (2018), single 87Rb coupled to a fibre-fed microsphere",
+  "published": "https://doi.org/10.1038/s41567-018-0241-6",
+  "authors_published_pdf": "https://www.weizmann.ac.il/chembiophys/dayan/sites/chemphys.dayan/files/uploads/s41567-018-0241-6.pdf",
+  "sha256_authors_published_pdf": "e10e530248f625c34c18effe022e4fde1cdcf65f532c9bb12a62f022b28514a7",
+  "reference_scattering_theory": "https://doi.org/10.1103/PhysRevA.95.033814",
+  "coupling_frequencies_over_2pi_MHz": {"kex": 60, "ki": 6, "g": 27, "gamma": 3},
+  "measured_uniform_axis_mean": {
+    "fig2a_read_same_axis": [0.772, 0.021],
+    "fig2b_read_fixed_direction": [0.747, 0.017],
+    "fig3_double_heralded": [0.642, 0.034],
+    "double_unheralded": [0.600, 0.013]
+  },
+  "measured_pair_correct_fractions_and_quoted_widths": {
+    "fig2b_fixed_read": {"poles": [[0.84,0.02],[0.69,0.03]], "equator_pooled": [[0.74,0.06],[0.73,0.06]]},
+    "fig3_double_heralded": {"poles": [[0.83,0.06],[0.54,0.07]], "equator_pooled": [[0.66,0.08],[0.59,0.07]]}
+  },
+  "inferred_ideal_single_photon_only": {"fig4a_writing_same_axis": [0.756,0.046], "fig4b_writing_fixed_axis": [0.733,0.033]},
+  "write_mean": 0.8,
+  "read_mean": 0.05,
+  "hold_time_ns": 300,
+  "fig2b_fig3_overlap_range": [0.02,0.08],
+  "quoted_intrinsic_survival_approx": 0.70,
+  "external_bare_taper_transmission": 0.90,
+  "external_output_path": 0.615,
+  "detector_efficiency_range": [0.55,0.60],
+  "polarization_crosstalk_approx": 0.045,
+  "reported_fixed_axis_classical_threshold": 0.6666666666666666,
+  "double_swap_coherent_pulse_special_classical_threshold_approx": 0.57,
+  "note": "Fraction pairs use printed labels from final Fig 2b/3; only their sum is used. The equatorial rows pool x and y because the atom-dependent azimuth varies between shots. Overlap intervals are one quoted width per input with arbitrary correlations, not confidence intervals."
+}

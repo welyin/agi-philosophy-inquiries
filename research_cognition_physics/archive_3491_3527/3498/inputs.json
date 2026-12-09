@@ -1,0 +1,16 @@
+{
+  "filled_wilson_sample": "../3496/results.json",
+  "same_electric_and_magnetic_ports": "../3496/check.py",
+  "masses_including_unfitted_middle": [0.25, 0.5, 0.8],
+  "K_empty": 1,
+  "reduced_mass": 25,
+  "occupancy_coupling_first_device": 8,
+  "saturation_length": 0.02,
+  "static_probe_X": 0.005,
+  "mechanical_force_for_linear_pulse": 0.00002,
+  "nonlinear_finite_test": {"periodic_side": 8, "balanced_force": 0.0005, "steps_per_drive": [2048,4096]},
+  "positive_half_axis_meshes": [24,48,72],
+  "direction_overlap": 1,
+  "h": "X^2/[2(1+X^2/Rs^2)]; local energy -lambda*h*n_plus, true differential dipole pX",
+  "designs": ["fix lambda=8 and match only light wave speed", "match the two endpoint masses once then test middle mass and longitudinal/clamped frequencies"]
+}

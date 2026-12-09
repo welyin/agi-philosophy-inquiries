@@ -1,0 +1,70 @@
+{
+  "group_order": 12,
+  "ports": [
+    -2,
+    -2,
+    -2,
+    3,
+    3
+  ],
+  "nearest_neighbor_hopping": 1,
+  "parity_cases": [
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      12,
+      3
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      24,
+      6
+    ],
+    [
+      48,
+      12
+    ]
+  ],
+  "scan_L_inclusive": [
+    3,
+    40
+  ],
+  "strain_case": {
+    "L": 8,
+    "n": 2,
+    "weakening_fraction": 0.01,
+    "sector_ids": [
+      2,
+      3,
+      4
+    ]
+  },
+  "electric_operator": "V=-(g/2) sum_j(X_j+X_j^dagger)",
+  "electric_case": {
+    "L": 8,
+    "n": 2,
+    "g_over_J": 0.0003
+  },
+  "sources": {
+    "prior_ports": "../3161/inputs.json",
+    "positive_ring": "https://arxiv.org/abs/0804.1689"
+  },
+  "domain": "One periodic chain L>=3; five distinguishable spinless fermion species with exactly n particles each, 0<n<L; no compensating external charge, equal positive hopping; no other interactions at g=0."
+}
